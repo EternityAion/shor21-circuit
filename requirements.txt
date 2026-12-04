@@ -1,0 +1,6 @@
+# Versions used for the checks in this package (Dec 3, 2026).
+# Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026.
+# Affiliation: Eternity Aion Inc. Contact: support@eternityqai.com.
+# Verified in simulation on three independent simulators, with AI assistance. Not yet independently replicated. Nothing was run on hardware.
+numpy==2.5.5
+qiskit==2.5.2

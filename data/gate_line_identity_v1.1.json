@@ -1,0 +1,90 @@
+{
+ "attribution": "Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026.",
+ "affiliation_contact": "Affiliation: Eternity Aion Inc. Contact: support@eternityqai.com.",
+ "status_label": "Verified in simulation on three independent simulators, with AI assistance. Not yet independently replicated. Nothing was run on hardware.",
+ "comparison": "version 1 package vs version 1.1 package; non-comment, non-blank lines of every .qasm file must be byte-identical",
+ "method": "drop lines that are empty after strip, or whose strip starts with //; join remaining lines with \\n and a trailing newline; sha256 that stream",
+ "all_gate_lines_identical": true,
+ "files": [
+  {
+   "file": "qasm/a1_dec1_block_true_ccx.qasm",
+   "v1_sha256": "58b88340310ffce09732552424b1ec00a9f0eaff4e2590cb19bc73008b4fd63b",
+   "v1.1_sha256": "492ddddaa8a3bc783bcc18351563f43fbb496aeb1299eddac8c4e257c5a8b4c6",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "7998e3a55a6c4a12d220d37e11ecacbdc33fe9e11ea8672b575ec26445a4738d",
+   "gate_only_sha256_v1": "7998e3a55a6c4a12d220d37e11ecacbdc33fe9e11ea8672b575ec26445a4738d",
+   "gate_only_sha256_v1.1": "7998e3a55a6c4a12d220d37e11ecacbdc33fe9e11ea8672b575ec26445a4738d",
+   "n_gate_or_decl_lines": 76
+  },
+  {
+   "file": "qasm/rtof_x4_block.qasm",
+   "v1_sha256": "6c75532f40c283a4d229f46960c84f9a051f4d2c5855d47532087144629a86b6",
+   "v1.1_sha256": "26b86388475229eaf5a059aaf50ae12a9ae776ccefdf1f361b6047dcd03737b9",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "89fe3911969838fe99c8601ed5f4a09d9d8fa5957e0d3f4f32ed42560fb86528",
+   "gate_only_sha256_v1": "89fe3911969838fe99c8601ed5f4a09d9d8fa5957e0d3f4f32ed42560fb86528",
+   "gate_only_sha256_v1.1": "89fe3911969838fe99c8601ed5f4a09d9d8fa5957e0d3f4f32ed42560fb86528",
+   "n_gate_or_decl_lines": 124
+  },
+  {
+   "file": "qasm/rtof_x4_block_decomposed.qasm",
+   "v1_sha256": "33fb3e2d7098abc9c61f2d6593e3bb69adf6129778e18fb505078253cfad4490",
+   "v1.1_sha256": "c69947d606aab47162facb671fe392a4b52edae3e8966cb66cc71ce640760f04",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "88cd8e7c9779951fdd1991ff75bd55a1a13d490e2fa20fc4e23fafe27b90e1e8",
+   "gate_only_sha256_v1": "88cd8e7c9779951fdd1991ff75bd55a1a13d490e2fa20fc4e23fafe27b90e1e8",
+   "gate_only_sha256_v1.1": "88cd8e7c9779951fdd1991ff75bd55a1a13d490e2fa20fc4e23fafe27b90e1e8",
+   "n_gate_or_decl_lines": 586
+  },
+  {
+   "file": "qasm/rtof_x16_block.qasm",
+   "v1_sha256": "d904e742595dce5da2294bd4f62c762c44d0ddb5e0721c9c3500f4c226569d88",
+   "v1.1_sha256": "218b704562f4120e08cb59de31e9cca51635512818452f4b79bdb2cf1234c458",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "74bace7f2963506e16f94e19d1d2ecf354a6b75eedf8cf05a59f296f33211077",
+   "gate_only_sha256_v1": "74bace7f2963506e16f94e19d1d2ecf354a6b75eedf8cf05a59f296f33211077",
+   "gate_only_sha256_v1.1": "74bace7f2963506e16f94e19d1d2ecf354a6b75eedf8cf05a59f296f33211077",
+   "n_gate_or_decl_lines": 124
+  },
+  {
+   "file": "qasm/rtof_x16_block_decomposed.qasm",
+   "v1_sha256": "b1127e0a0bdf95249535291bcec137faee6911606def8c310f7dcce940bf6b1e",
+   "v1.1_sha256": "10688da68e2a6dc1e4b57943ae5fc847f8af6ac1812d326c61f3686ae2c1849a",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "7279dba55a597a959da7df4529dc6cf7bbd06046ee31dd6dcd45bc3637dabeff",
+   "gate_only_sha256_v1": "7279dba55a597a959da7df4529dc6cf7bbd06046ee31dd6dcd45bc3637dabeff",
+   "gate_only_sha256_v1.1": "7279dba55a597a959da7df4529dc6cf7bbd06046ee31dd6dcd45bc3637dabeff",
+   "n_gate_or_decl_lines": 586
+  },
+  {
+   "file": "qasm/shor21_rtof_full_ccx.qasm",
+   "v1_sha256": "e8134f73de27e0a90fccb9e848138d8af84d38c8a2ffcd456616365f2930e956",
+   "v1.1_sha256": "6ccfdda4609f8a1f390a7d742b4e348ea94fda6d4252e50e586535fec85bd8e7",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "631314ec22281436ca8f389cfaffeee4af6917a759bc237f00f249906b29983c",
+   "gate_only_sha256_v1": "631314ec22281436ca8f389cfaffeee4af6917a759bc237f00f249906b29983c",
+   "gate_only_sha256_v1.1": "631314ec22281436ca8f389cfaffeee4af6917a759bc237f00f249906b29983c",
+   "n_gate_or_decl_lines": 1149
+  },
+  {
+   "file": "qasm/shor21_rtof_full_decomposed.qasm",
+   "v1_sha256": "f696fa31ba88d48709b0f31cab2e1eb2e26c07a9317014b95553a8fc371d4174",
+   "v1.1_sha256": "64096bb56bc5d6a1784e6566300d193ef9c062fd3864507b25a1ddb17a962f99",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "18854762a447a4035dac990cd0ebbe7bcbb998784505b732cec79e4e5dd3aabf",
+   "gate_only_sha256_v1": "18854762a447a4035dac990cd0ebbe7bcbb998784505b732cec79e4e5dd3aabf",
+   "gate_only_sha256_v1.1": "18854762a447a4035dac990cd0ebbe7bcbb998784505b732cec79e4e5dd3aabf",
+   "n_gate_or_decl_lines": 5307
+  },
+  {
+   "file": "sources/factor21.qasm",
+   "v1_sha256": "1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068",
+   "v1.1_sha256": "1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068",
+   "non_comment_nonblank_identical": true,
+   "gate_only_sha256": "a51ce53531a5fac8bf8e61428c7bcd3d79ebba9df8378632fc7ddaa5d563c0c9",
+   "gate_only_sha256_v1": "a51ce53531a5fac8bf8e61428c7bcd3d79ebba9df8378632fc7ddaa5d563c0c9",
+   "gate_only_sha256_v1.1": "a51ce53531a5fac8bf8e61428c7bcd3d79ebba9df8378632fc7ddaa5d563c0c9",
+   "n_gate_or_decl_lines": 735
+  }
+ ]
+}

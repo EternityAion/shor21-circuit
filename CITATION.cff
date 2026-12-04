@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata in this file. Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026."
+title: "Eternity Aion Shor-21 RTOF package"
+type: software
+version: "1.1"
+date-released: "2026-12-03"
+license: Apache-2.0
+authors:
+  - name: "Eternity Aion Inc."
+    email: support@eternityqai.com
+contact:
+  - name: "Eternity Aion Inc."
+    email: support@eternityqai.com
+abstract: "A factoring-21 circuit with 2,171 two-qubit gates, compared with 2,405 in Craig Gidney's published construction. Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026."
+keywords:
+  - "quantum computing"
+  - "Shor's algorithm"
+  - "relative-phase Toffoli"
+references:
+  - type: article
+    title: "Advantages of using relative-phase Toffoli gates with an application to multiple control Toffoli optimization"
+    authors:
+      - given-names: Dmitri
+        family-names: Maslov
+    journal: "Physical Review A"
+    volume: 93
+    number: "022311"
+    year: 2016
+    doi: 10.1103/PhysRevA.93.022311
+  - type: blog
+    title: "Why haven't quantum computers factored 21 yet?"
+    authors:
+      - given-names: Craig
+        family-names: Gidney
+    year: 2025
+    month: 8
+    date-published: "2025-08-30"
+    url: "https://algassert.com/post/2500"
+    license: CC-BY-4.0

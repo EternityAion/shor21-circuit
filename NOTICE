@@ -1,0 +1,27 @@
+Eternity Aion Shor-21 RTOF package, version 1.1
+
+Copyright 2026 Eternity Aion Inc.
+
+Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026.
+Affiliation: Eternity Aion Inc. Contact: support@eternityqai.com.
+
+Eternity Aion's own files in this package are licensed under the Apache
+License, Version 2.0. See the file LICENSE.
+
+-------------------------------------------------------------------------------
+
+This package includes Craig Gidney's factoring-21 circuit as
+sources/factor21.qasm, unchanged.
+
+That circuit was published in the post "Why haven't quantum computers
+factored 21 yet?" (https://algassert.com/post/2500, 30 August 2025), with
+the OpenQASM 2 file at:
+
+    https://algassert.com/assets/2025-08-30-why-no-factor-21/factor21.qasm
+
+The post states: "This work is licensed under a Creative Commons
+Attribution 4.0 International License"
+(https://creativecommons.org/licenses/by/4.0/).
+
+sha256 of the included copy of sources/factor21.qasm:
+1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068
