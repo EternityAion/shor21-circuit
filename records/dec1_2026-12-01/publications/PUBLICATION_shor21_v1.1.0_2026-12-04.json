@@ -1,0 +1,56 @@
+{
+  "schema": "eternity.qjr.publication.v1",
+  "title": "Eternity Aion Shor-21 RTOF package",
+  "version": "v1.1.0",
+  "publisher": "Eternity Aion Inc.",
+  "credit": "Eternity Aion Quantum Lab (Sterling Delano, founder)",
+  "contact": "support@eternityqai.com",
+  "license": "Apache-2.0",
+  "authorized_by": [
+    "t1197u"
+  ],
+  "logged_et": "2026-12-04",
+  "repository": {
+    "url": "https://github.com/EternityAion/shor21-circuit",
+    "owner": "[removed]",
+    "owner_type": "organization",
+    "not_personal_account": true,
+    "created_at_utc": "2026-12-04T11:39:34Z",
+    "created_at_et": "2026-12-04 6:39:34 AM ET"
+  },
+  "commit": {
+    "sha": "bd93e8f0d76e273d99c52f5f9eece03918ac5e9d",
+    "at_utc": "2026-12-04T11:41:15Z",
+    "at_et": "2026-12-04 6:41:15 AM ET",
+    "author_name": "Sterling Delano",
+    "author_login": "SterlingDelano",
+    "committer": "GitHub (web-flow)",
+    "note": "SterlingDelano is the commit author and the release publisher, not the repository owner."
+  },
+  "release": {
+    "tag": "v1.1.0",
+    "url": "https://github.com/EternityAion/shor21-circuit/releases/tag/v1.1.0",
+    "published_at_utc": "2026-12-04T12:01:19Z",
+    "published_at_et": "2026-12-04 7:01:19 AM ET",
+    "published_by_login": "SterlingDelano",
+    "published_on": "EternityAion organization repository"
+  },
+  "doi": "10.5281/zenodo.24829919",
+  "doi_url": "https://doi.org/10.5281/zenodo.24829919",
+  "concept_doi": "10.5281/zenodo.24829918",
+  "zenodo": {
+    "record": "https://zenodo.org/records/24829919",
+    "created_at_utc": "2026-12-04T12:01:25Z",
+    "created_at_et": "2026-12-04 7:01:25 AM ET",
+    "version": "v1.1.0",
+    "creator": "Eternity Aion Inc."
+  },
+  "local_zip": "research/shor21_2026-12-01/rtof_full_2026-12-03/package_v1.1_2026-12-04/eternity_shor21_rtof_package_v1.1_2026-12-04_0622ET.zip",
+  "zip_sha256": "d9f8b33f7c04661385df7dbafb40480a99a1d65f5ae75cd0e18f1d758a7ab58d",
+  "zip_bytes": 54007,
+  "file_identity": {
+    "n_files": 24,
+    "github_tag_archive_and_zenodo_archive_byte_identical_to_local_zip_contents": true,
+    "public_manifest_ok": true
+  }
+}

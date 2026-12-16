@@ -1,0 +1,66 @@
+[
+ {
+  "seed": 0,
+  "iterations": 408838,
+  "best_counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  }
+ },
+ {
+  "seed": 1,
+  "iterations": 408548,
+  "best_counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  }
+ },
+ {
+  "seed": 2,
+  "iterations": 406606,
+  "best_counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  }
+ },
+ {
+  "seed": 3,
+  "iterations": 403920,
+  "best_counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  }
+ },
+ {
+  "seed": 4,
+  "iterations": 410991,
+  "best_counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  }
+ },
+ {
+  "seed": 5,
+  "iterations": 409008,
+  "best_counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  }
+ },
+ {
+  "seed": 6,
+  "iterations": 409194,
+  "best_counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  }
+ }
+]
+best {'x': 8, 'cx': 19, 'ccx': 41}

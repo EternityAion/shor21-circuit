@@ -1,0 +1,129 @@
+{
+ "record": "x4_echo_ibm_fez_2026-12-11",
+ "authority": "Sterling t1238u, Fri Dec 11 2026 5:20 PM ET: 'Q, GO. Run plan v2 (sha256 178c5daa...) exactly as written. Keep the pre-submit model rerun dropped. All guards stay on...'",
+ "job_id": "dce7ft8m0k8s738m4b9g",
+ "status": "DONE",
+ "machine": "ibm_fez",
+ "manifest": {
+  "name": "manifest_frozen_2026-12-11_172212ET.json",
+  "sha256": "46b7df90234ded94ca3740a7c1c634322017a0bdbbb81c3c7ab5eaf0973a6c88"
+ },
+ "plan": {
+  "path": "/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_2026-12-11/PLAN_X4_ECHO_IBM_FEZ_2026-12-11_v2.md",
+  "sha256": "178c5daad0a4b079fceccfad5f4cbc54501f115e11b29c38ca8054f5bcddfbf4"
+ },
+ "prediction": {
+  "path": "/workspace/eternity-qjr/research/shor21_2026-12-01/stage_b_2026-12-04/X4_ECHO_PREDICTION_2026-12-04.md",
+  "sha256": "527a70b60537ade7fd0431c5f03b9d7b0e85942cb93574ed244e4fcbd04d770d"
+ },
+ "physical_qubits": [
+  101,
+  116,
+  120,
+  121,
+  122,
+  123
+ ],
+ "measure_map": {
+  "c[0]": 116,
+  "c[1]": 101,
+  "c[2]": 122,
+  "c[3]": 120,
+  "c[4]": 123,
+  "c[5]": 121
+ },
+ "shots": 2048,
+ "options": {
+  "dynamical_decoupling": false,
+  "twirling_gates": false,
+  "twirling_measure": false,
+  "max_execution_time": 120,
+  "mitigation": "none",
+  "fire_opal": "none"
+ },
+ "counts_file": {
+  "name": "raw_counts_84.json",
+  "sha256": "f49cdb4fc6e5a08bb38fcba5ff265a29367c81d1298ce7b4611e3a3e34a971de"
+ },
+ "ibm_seconds": 60,
+ "ibm_metrics": {
+  "timestamps_utc": {
+   "created": "2026-12-11T22:23:49.907783Z",
+   "finished": "2026-12-11T22:25:06.022854Z",
+   "running": "2026-12-11T22:23:51.06495Z"
+  },
+  "usage": {
+   "qpu_charge_time_seconds": 60,
+   "value": 0.996665,
+   "unit": "resource_units",
+   "status": "complete",
+   "details": [
+    {
+     "value": 0.996665,
+     "unit": "resource_units",
+     "metric": {
+      "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+      "value": 60
+     }
+    }
+   ]
+  }
+ },
+ "usage_before": {
+  "usage_consumed_seconds": 1453,
+  "usage_limit_seconds": 10800,
+  "usage_remaining_seconds": 9347,
+  "usage_period": {
+   "start_time": "2026-10-25T13:54:22.424Z",
+   "end_time": "2027-10-25T13:54:22.424Z"
+  },
+  "read_ET": "2026-12-11 05:23:46 PM ET"
+ },
+ "usage_after": {
+  "usage_consumed_seconds": 1513,
+  "usage_limit_seconds": 10800,
+  "usage_remaining_seconds": 9287,
+  "usage_period": {
+   "start_time": "2026-10-25T13:54:22.424Z",
+   "end_time": "2027-10-25T13:54:22.424Z"
+  },
+  "read_ET": "2026-12-11 05:25:11 PM ET"
+ },
+ "remaining_before_s": 9347,
+ "remaining_after_s": 9287,
+ "submitted_ET": "2026-12-11 05:23:46 PM ET",
+ "result_back_ET": "2026-12-11 05:25:38 PM ET",
+ "calibration_before": "2026-12-11 16:07:18-05:00",
+ "pre_submit_reads": [
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00"
+ ],
+ "post_result_reads": [
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00",
+  "2026-12-11 16:07:18-05:00"
+ ],
+ "post_values_equal": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "calibration_after_newest": "2026-12-11 16:07:18-05:00",
+ "spans_more_than_one_calibration": false,
+ "guard_file": {
+  "name": "guard_output_2026-12-11_172310ET.json",
+  "sha256": "73fa300cca0dfce9864aa688d95aff3c7600d038fadbb59578985c1db292c25a"
+ },
+ "pre_cal_file": "calibration_pre_submit_2026-12-11_172346ET.json",
+ "post_cal_file": "calibration_post_result_2026-12-11_172538ET.json"
+}

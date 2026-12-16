@@ -1,0 +1,530 @@
+{
+ "tag": "MEASURED (encoder validation)",
+ "seed": 20261203,
+ "steps": {
+  "V1_identity_k0": {
+   "status": "sat",
+   "returncode": 10,
+   "wall_s": 0.011,
+   "process_s": 0.01,
+   "billed_s": 0.011,
+   "cmd": [
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/tools/cadical/build/cadical",
+    "--no-binary",
+    "--seed=20261203",
+    "-t",
+    "30",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_identity64_k0.cnf",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_identity64_k0.drat"
+   ],
+   "seed": 20261203,
+   "timeout_s": 30,
+   "tag": "identity64",
+   "k": 0,
+   "n_vars": 5886,
+   "n_clauses": 19140,
+   "cnf": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_identity64_k0.cnf",
+   "cnf_sha256": "9887efccfd3a0c1cc4c3f2e092547539da98eec89d7f44b27946f54a7763ab2c",
+   "proof": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_identity64_k0.drat",
+   "log": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/logs/val_identity64_k0.cadical.log",
+   "decoded": {
+    "layers": [
+     {
+      "A": [
+       [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ]
+      ],
+      "b": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "toffolis": []
+   },
+   "sim_check": {
+    "pairs_ok": true,
+    "pairs_fail": [],
+    "all64_is_permutation": true,
+    "all64": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63
+    ],
+    "layers_invertible": true
+   },
+   "decode_ok": true
+  },
+  "V2_toffoli_k0_should_unsat": {
+   "status": "unsat",
+   "returncode": 20,
+   "wall_s": 0.009,
+   "process_s": 0.01,
+   "billed_s": 0.009,
+   "cmd": [
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/tools/cadical/build/cadical",
+    "--no-binary",
+    "--seed=20261203",
+    "-t",
+    "30",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_toffoli64_k0.cnf",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_toffoli64_k0.drat"
+   ],
+   "seed": 20261203,
+   "timeout_s": 30,
+   "tag": "toffoli64",
+   "k": 0,
+   "n_vars": 5886,
+   "n_clauses": 19140,
+   "cnf": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_toffoli64_k0.cnf",
+   "cnf_sha256": "ec88a2c83163b510b1d0310b2206ccb56a8488bc8b3eefa5c7cd7ea1492c9061",
+   "proof": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_toffoli64_k0.drat",
+   "log": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/logs/val_toffoli64_k0.cadical.log",
+   "certificate_verified": true,
+   "verify": {
+    "verified": true,
+    "returncode": 0,
+    "wall_s": 0.106,
+    "cmd": [
+     "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/tools/drat-trim/drat-trim",
+     "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_toffoli64_k0.cnf",
+     "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_toffoli64_k0.drat",
+     "-I"
+    ]
+   },
+   "verify_log": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/logs/val_toffoli64_k0.drat-trim.log"
+  },
+  "V2_toffoli_k1_should_sat": {
+   "status": "sat",
+   "returncode": 10,
+   "wall_s": 0.059,
+   "process_s": 0.05,
+   "billed_s": 0.059,
+   "cmd": [
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/tools/cadical/build/cadical",
+    "--no-binary",
+    "--seed=20261203",
+    "-t",
+    "60",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_toffoli64_k1.cnf",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_toffoli64_k1.drat"
+   ],
+   "seed": 20261203,
+   "timeout_s": 60,
+   "tag": "toffoli64",
+   "k": 1,
+   "n_vars": 16056,
+   "n_clauses": 60403,
+   "cnf": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_toffoli64_k1.cnf",
+   "cnf_sha256": "656c7448a699c8c758bfda509b2034e665bd6b2a0ad2276de61012ee17c4017c",
+   "proof": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_toffoli64_k1.drat",
+   "log": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/logs/val_toffoli64_k1.cadical.log",
+   "decoded": {
+    "layers": [
+     {
+      "A": [
+       [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+       ],
+       [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "b": [
+       0,
+       1,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "A": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      "b": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "toffolis": [
+     [
+      3,
+      5,
+      2
+     ]
+    ]
+   },
+   "sim_check": {
+    "pairs_ok": true,
+    "pairs_fail": [],
+    "all64_is_permutation": true,
+    "all64": [
+     0,
+     1,
+     2,
+     7,
+     4,
+     5,
+     6,
+     3,
+     8,
+     9,
+     10,
+     15,
+     12,
+     13,
+     14,
+     11,
+     16,
+     17,
+     18,
+     23,
+     20,
+     21,
+     22,
+     19,
+     24,
+     25,
+     26,
+     31,
+     28,
+     29,
+     30,
+     27,
+     32,
+     33,
+     34,
+     39,
+     36,
+     37,
+     38,
+     35,
+     40,
+     41,
+     42,
+     47,
+     44,
+     45,
+     46,
+     43,
+     48,
+     49,
+     50,
+     55,
+     52,
+     53,
+     54,
+     51,
+     56,
+     57,
+     58,
+     63,
+     60,
+     61,
+     62,
+     59
+    ],
+    "layers_invertible": true
+   },
+   "decode_ok": true
+  },
+  "V3_x4mod21_k0_should_unsat": {
+   "status": "unsat",
+   "returncode": 20,
+   "wall_s": 0.007,
+   "process_s": 0.0,
+   "billed_s": 0.007,
+   "cmd": [
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/tools/cadical/build/cadical",
+    "--no-binary",
+    "--seed=20261203",
+    "-t",
+    "60",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_x4mod21_42_k0.cnf",
+    "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_x4mod21_42_k0.drat"
+   ],
+   "seed": 20261203,
+   "timeout_s": 60,
+   "tag": "x4mod21_42",
+   "k": 0,
+   "n_vars": 4038,
+   "n_clauses": 13068,
+   "cnf": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_x4mod21_42_k0.cnf",
+   "cnf_sha256": "8b0c4112a4da34db7058dc12c54d7e7dc55bcd340b522b8344be671bf2a93221",
+   "proof": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_x4mod21_42_k0.drat",
+   "log": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/logs/val_x4mod21_42_k0.cadical.log",
+   "certificate_verified": true,
+   "verify": {
+    "verified": true,
+    "returncode": 0,
+    "wall_s": 0.069,
+    "cmd": [
+     "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/tools/drat-trim/drat-trim",
+     "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/val_x4mod21_42_k0.cnf",
+     "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/val_x4mod21_42_k0.drat",
+     "-I"
+    ]
+   },
+   "verify_log": "/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/logs/val_x4mod21_42_k0.drat-trim.log"
+  }
+ },
+ "x4_not_affine_linear_algebra": {
+  "affine_fit_possible": false,
+  "affine_fit_reason": "inconsistent linear system over GF(2) (the map is not affine on these points)",
+  "basis_argument_Ae5_would_have_to_equal_4v_xor_v_for_all_v": {
+   "0": 0,
+   "1": 5,
+   "2": 10,
+   "3": 15,
+   "4": 20,
+   "5": 17,
+   "6": 5,
+   "7": 0,
+   "8": 3,
+   "9": 6,
+   "10": 25,
+   "11": 9,
+   "12": 10,
+   "13": 7,
+   "14": 0,
+   "15": 29,
+   "16": 17,
+   "17": 20,
+   "18": 27,
+   "19": 30,
+   "20": 5
+  },
+  "those_values_are_not_constant": [
+   0,
+   3,
+   5,
+   6,
+   7,
+   9,
+   10,
+   15,
+   17,
+   20,
+   25,
+   27,
+   29,
+   30
+  ],
+  "not_affine": true
+ },
+ "pass": {
+  "V1_sat_and_sim_ok": true,
+  "V2_k0_unsat_cert_verified": true,
+  "V2_k1_sat_and_sim_ok": true,
+  "V3_k0_unsat_cert_verified": true,
+  "V3_linear_algebra_not_affine": true
+ },
+ "all_passed": true
+}

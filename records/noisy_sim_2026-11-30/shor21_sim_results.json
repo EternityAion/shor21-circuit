@@ -1,0 +1,72 @@
+{
+ "ops": {
+  "u": 2583,
+  "cx": 2405,
+  "h": 758,
+  "x": 73,
+  "if_else": 45,
+  "measure": 10
+ },
+ "qubits": 15,
+ "results": {
+  "ideal": {
+   "success": {
+    "asis": 0.326,
+    "rev": 0.3205
+   },
+   "shots": 4000,
+   "p2_avg_infid": 0
+  },
+  "helios_like_2q7.9e-4": {
+   "success": {
+    "asis": 0.1525,
+    "rev": 0.142
+   },
+   "shots": 4000,
+   "p2_avg_infid": 0.00079
+  },
+  "2q1e-3": {
+   "success": {
+    "asis": 0.14025,
+    "rev": 0.1245
+   },
+   "shots": 4000,
+   "p2_avg_infid": 0.001
+  },
+  "phoenix_like_2q2.0e-3_noRouting": {
+   "success": {
+    "asis": 0.0845,
+    "rev": 0.07525
+   },
+   "shots": 4000,
+   "p2_avg_infid": 0.00203
+  },
+  "garnet_like_2q6.7e-3_noRouting": {
+   "success": {
+    "asis": 0.0825,
+    "rev": 0.07
+   },
+   "shots": 4000,
+   "p2_avg_infid": 0.0067
+  },
+  "2q3e-4": {
+   "success": {
+    "asis": 0.25,
+    "rev": 0.2265
+   },
+   "shots": 4000,
+   "p2_avg_infid": 0.0003
+  },
+  "2q1e-4": {
+   "success": {
+    "asis": 0.29475,
+    "rev": 0.28325
+   },
+   "shots": 4000,
+   "p2_avg_infid": 0.0001
+  },
+  "uniform_baseline": {
+   "asis": 0.072265625
+  }
+ }
+}

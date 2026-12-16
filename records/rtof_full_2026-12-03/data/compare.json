@@ -1,0 +1,110 @@
+{
+ "tag": "MEASURED",
+ "both_checks_passed": true,
+ "numpy": {
+  "version": "2.5.5",
+  "wall_s": 3.775,
+  "all_blocks_exact": true,
+  "full_dist_matches": true,
+  "max_abs_diff_per_outcome_vs_gidney": 1.9290125052862095e-14,
+  "tvd_vs_gidney": 5.79671918714904e-14,
+  "blocks": {
+   "a1_dec1_block.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 8.881784197001252e-16,
+    "max_relative_phase_dev_all42": 6.661338147750939e-16,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x4_block.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 8.881784197001252e-16,
+    "max_relative_phase_dev_all42": 6.661338147750939e-16,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x4_block_decomposed.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 7.438494264988549e-15,
+    "max_relative_phase_dev_all42": 3.3416394608833752e-15,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x16_block.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 8.881784197001252e-16,
+    "max_relative_phase_dev_all42": 8.881784197001252e-16,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x16_block_decomposed.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 7.66053886991358e-15,
+    "max_relative_phase_dev_all42": 3.46130640905764e-15,
+    "control_off_on_phase_disagree": false
+   }
+  }
+ },
+ "qiskit": {
+  "qiskit_version": "2.5.2",
+  "numpy_version": "2.5.5",
+  "wall_s": 1.637,
+  "all_blocks_exact": true,
+  "full_dist_matches": true,
+  "max_abs_diff_per_outcome_vs_gidney": 4.3021142204224816e-14,
+  "tvd_vs_gidney": 1.2965052028913034e-13,
+  "blocks": {
+   "a1_dec1_block.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 7.771561172376096e-16,
+    "max_relative_phase_dev_all42": 6.661338147750939e-16,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x4_block.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 7.771561172376096e-16,
+    "max_relative_phase_dev_all42": 6.661338147750939e-16,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x4_block_decomposed.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 1.5987211554602254e-14,
+    "max_relative_phase_dev_all42": 3.774758283725532e-15,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x16_block.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 8.881784197001252e-16,
+    "max_relative_phase_dev_all42": 8.881784197001252e-16,
+    "control_off_on_phase_disagree": false
+   },
+   "rtof_x16_block_decomposed.qasm": {
+    "exact_on_42": true,
+    "max_amplitude_loss": 1.6542323066914832e-14,
+    "max_relative_phase_dev_all42": 4.773959005888173e-15,
+    "control_off_on_phase_disagree": false
+   }
+  }
+ },
+ "cross_simulator": {
+  "ours_numpy_vs_ours_qiskit_max_abs": 2.373101715136272e-14,
+  "ours_numpy_vs_ours_qiskit_tvd": 7.160046381968476e-14,
+  "gidney_numpy_vs_gidney_qiskit_max_abs": 4.163336342344337e-17,
+  "gidney_numpy_vs_gidney_qiskit_tvd": 9.576893314836021e-17
+ },
+ "two_qubit_count": {
+  "parsed_quantum_2q": 2171,
+  "cx": 2171,
+  "confirms_2171": true,
+  "per_block_cx": {
+   "k=0 x2": 2,
+   "k=1 x4": 241,
+   "k=2 x16": 241,
+   "k=3 x4": 241,
+   "k=4 x16": 241,
+   "k=5 x4": 241,
+   "k=6 x16": 241,
+   "k=7 x4": 241,
+   "k=8 x16": 241,
+   "k=9 x4": 241
+  },
+  "iqft_quantum_2q": 0,
+  "iqft_classical_feedforward_U": 45
+ }
+}

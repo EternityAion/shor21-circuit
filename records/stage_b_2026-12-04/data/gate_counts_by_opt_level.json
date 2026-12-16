@@ -1,0 +1,66 @@
+{
+ "base2_mcm_opt0": {
+  "heron_fez_cz": 7259,
+  "all_to_all_cz": 2171
+ },
+ "base2_mcm_opt1": {
+  "heron_fez_cz": 4999,
+  "all_to_all_cz": 2155
+ },
+ "base2_mcm_opt2": {
+  "heron_fez_cz": 4345,
+  "all_to_all_cz": 2151
+ },
+ "base2_mcm_opt3": {
+  "heron_fez_cz": 4304,
+  "all_to_all_cz": 2151
+ },
+ "base2_deferred_opt0": {
+  "heron_fez_cz": 7619,
+  "all_to_all_cz": 2261
+ },
+ "base2_deferred_opt1": {
+  "heron_fez_cz": 5227,
+  "all_to_all_cz": 2245
+ },
+ "base2_deferred_opt2": {
+  "heron_fez_cz": 4636,
+  "all_to_all_cz": 2241
+ },
+ "base2_deferred_opt3": {
+  "heron_fez_cz": 4561,
+  "all_to_all_cz": 2241
+ },
+ "base4_mcm_opt0": {
+  "heron_fez_cz": 7037,
+  "all_to_all_cz": 2171
+ },
+ "base4_mcm_opt1": {
+  "heron_fez_cz": 4882,
+  "all_to_all_cz": 2155
+ },
+ "base4_mcm_opt2": {
+  "heron_fez_cz": 4345,
+  "all_to_all_cz": 2150
+ },
+ "base4_mcm_opt3": {
+  "heron_fez_cz": 4288,
+  "all_to_all_cz": 2150
+ },
+ "base4_deferred_opt0": {
+  "heron_fez_cz": 7487,
+  "all_to_all_cz": 2261
+ },
+ "base4_deferred_opt1": {
+  "heron_fez_cz": 5290,
+  "all_to_all_cz": 2245
+ },
+ "base4_deferred_opt2": {
+  "heron_fez_cz": 4655,
+  "all_to_all_cz": 2240
+ },
+ "base4_deferred_opt3": {
+  "heron_fez_cz": 4728,
+  "all_to_all_cz": 2240
+ }
+}

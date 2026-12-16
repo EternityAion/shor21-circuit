@@ -1,0 +1,106 @@
+{
+ "10_bins": {
+  "bins": [
+   169,
+   170,
+   171,
+   172,
+   173,
+   851,
+   852,
+   853,
+   854,
+   855
+  ],
+  "ideal_base2": 0.31299349364653406,
+  "random": 0.009765625,
+  "ideal_base4": 1.1956670657947985e-05,
+  "control_no_mult": 0.0
+ },
+ "14_bins": {
+  "bins": [
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   850,
+   851,
+   852,
+   853,
+   854,
+   855,
+   856
+  ],
+  "ideal_base2": 0.31883847986299596,
+  "random": 0.013671875,
+  "ideal_base4": 1.6741936363297345e-05,
+  "control_no_mult": 0.0
+ },
+ "18_bins": {
+  "bins": [
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   849,
+   850,
+   851,
+   852,
+   853,
+   854,
+   855,
+   856,
+   857
+  ],
+  "ideal_base2": 0.32207469023690544,
+  "random": 0.017578125,
+  "ideal_base4": 2.1529801610225444e-05,
+  "control_no_mult": 0.0
+ },
+ "post_processing": {
+  "typical_last_convergent": {
+   "random": {
+    "factors_found": 0.3134765625,
+    "exact_order_6": 0.029296875
+   },
+   "perfect_qc_base2": {
+    "factors_found": 0.49573256997016407,
+    "exact_order_6": 0.3265991964231588
+   },
+   "control_no_mult": {
+    "factors_found": 0.0,
+    "exact_order_6": 0.0
+   },
+   "base4_ideal": {
+    "factors_found": 0.002672537131934288,
+    "exact_order_6": 3.5916463685306805e-05
+   }
+  },
+  "checked_order_multiples": {
+   "random": {
+    "factors_found": 0.9990234375,
+    "exact_order_6": 0.9990234375
+   },
+   "perfect_qc_base2": {
+    "factors_found": 0.8333320617675753,
+    "exact_order_6": 0.8333320617675753
+   },
+   "control_no_mult": {
+    "factors_found": 0.0,
+    "exact_order_6": 0.0
+   },
+   "base4_ideal": {
+    "factors_found": 0.6666660308837845,
+    "exact_order_6": 0.6666660308837845
+   }
+  }
+ }
+}

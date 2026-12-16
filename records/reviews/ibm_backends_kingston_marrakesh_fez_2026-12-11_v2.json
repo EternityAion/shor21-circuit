@@ -1,0 +1,574 @@
+{
+ "note": "v2 comparison (Sterling t1244u). Replaces nothing; v1 comparison files untouched. GHZ chain scores and the calibration-stability line are dropped.",
+ "written_ET": "2026-12-11 06:27:13 PM ET",
+ "sources": {
+  "fez_saved_calibration": {
+   "path": "/workspace/eternity-qjr/weekly/2026-12-11/x4_echo_run/calibration_pre_submit_2026-12-11_172346ET.json",
+   "sha256": "c98900ff683b7bccc7dc25abde553ac39ba4db63be020038e4e5660c30af687a",
+   "read_ET": "2026-12-11 05:23:46 PM ET",
+   "last_update_date": "2026-12-11 16:07:18-05:00"
+  },
+  "live_read": {
+   "path": "/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_v3_2026-12-11/live_read_v3_readonly_2026-12-11_181936ET.json",
+   "sha256": "d89a6b8f634a988640cd7104510c421ca52a8a6901654ca1dae713e08bf5b347",
+   "read_ET": {
+    "ibm_kingston": "2026-12-11 06:19:37 PM ET",
+    "ibm_marrakesh": "2026-12-11 06:19:43 PM ET",
+    "ibm_fez": "2026-12-11 06:19:43 PM ET"
+   }
+  }
+ },
+ "fez_run_qubits": {
+  "qubits": {
+   "101": {
+    "t1_us": 274.5447658121394,
+    "t2_us": 236.85292641500934,
+    "readout_error": 0.032958984375
+   },
+   "116": {
+    "t1_us": 179.63155747331209,
+    "t2_us": 164.88682524089808,
+    "readout_error": 0.0177001953125
+   },
+   "120": {
+    "t1_us": 114.87408197762902,
+    "t2_us": 154.69419639378393,
+    "readout_error": 0.015625
+   },
+   "121": {
+    "t1_us": 135.92650083969207,
+    "t2_us": 159.75660193233216,
+    "readout_error": 0.00732421875
+   },
+   "122": {
+    "t1_us": 121.90224053264834,
+    "t2_us": 61.49866206450633,
+    "readout_error": 0.0057373046875
+   },
+   "123": {
+    "t1_us": 155.9280670323852,
+    "t2_us": 114.4601689033942,
+    "readout_error": 0.005615234375
+   }
+  },
+  "chip_medians": {
+   "t1_us": 130.7847571445908,
+   "t2_us": 91.86040450978625,
+   "readout_error": 0.0108642578125
+  },
+  "note": "from saved 4:07:18 PM ET calibration (read 5:23:46 PM ET); p(1|0)/p(0|1) not stored in that file; live 6:19:43 PM ET values for these qubits are identical and include them",
+  "live_p01_p10": {
+   "101": {
+    "p01": 0.030517578125,
+    "p10": 0.035400390625
+   },
+   "116": {
+    "p01": 0.01318359375,
+    "p10": 0.022216796875
+   },
+   "120": {
+    "p01": 0.012939453125,
+    "p10": 0.018310546875
+   },
+   "121": {
+    "p01": 0.005126953125,
+    "p10": 0.009521484375
+   },
+   "122": {
+    "p01": 0.00390625,
+    "p10": 0.007568359375
+   },
+   "123": {
+    "p01": 0.00439453125,
+    "p10": 0.0068359375
+   }
+  },
+  "live_chip_p01_p10": {
+   "p01": 0.0076904296875,
+   "p10": 0.01416015625
+  }
+ },
+ "ruleB_picks": {
+  "ibm_kingston": {
+   "read_ET": "2026-12-11 06:19:37 PM ET",
+   "last_update_ET": "2026-12-11 04:07:50 PM ET",
+   "pick": [
+    79,
+    91,
+    92,
+    93,
+    94,
+    95
+   ],
+   "score": 0.27435525366813296,
+   "qubits": {
+    "79": {
+     "t1_us": 302.9676875449875,
+     "t2_us": 102.84153032448675,
+     "readout_error": 0.00537109375,
+     "sx_error": 0.0002746238324798386,
+     "operational": true,
+     "p01": 0.001708984375,
+     "p10": 0.009033203125,
+     "readout_date_ET": "2026-12-11 07:36:54 AM ET",
+     "T1_date_ET": "2026-12-11 02:32:00 AM ET",
+     "T2_date_ET": "2026-12-11 02:35:13 AM ET"
+    },
+    "91": {
+     "t1_us": 169.1273996585331,
+     "t2_us": 121.96554868606358,
+     "readout_error": 0.0029296875,
+     "sx_error": 0.0002856653266469854,
+     "operational": true,
+     "p01": 0.001220703125,
+     "p10": 0.004638671875,
+     "readout_date_ET": "2026-12-11 07:36:54 AM ET",
+     "T1_date_ET": "2026-12-11 02:32:13 AM ET",
+     "T2_date_ET": "2026-12-11 02:33:48 AM ET"
+    },
+    "92": {
+     "t1_us": 285.18028007737587,
+     "t2_us": 304.1280346742934,
+     "readout_error": 0.032958984375,
+     "sx_error": 0.0002565524277071843,
+     "operational": true,
+     "p01": 0.03955078125,
+     "p10": 0.0263671875,
+     "readout_date_ET": "2026-12-11 07:36:54 AM ET",
+     "T1_date_ET": "2026-12-11 02:32:14 AM ET",
+     "T2_date_ET": "2026-12-11 02:35:38 AM ET"
+    },
+    "93": {
+     "t1_us": 402.82412706664843,
+     "t2_us": 142.07030491845234,
+     "readout_error": 0.0032958984375,
+     "sx_error": 0.00026436558067107147,
+     "operational": true,
+     "p01": 0.001953125,
+     "p10": 0.004638671875,
+     "readout_date_ET": "2026-12-11 07:36:54 AM ET",
+     "T1_date_ET": "2026-12-11 02:32:14 AM ET",
+     "T2_date_ET": "2026-12-11 02:33:51 AM ET"
+    },
+    "94": {
+     "t1_us": 285.59187308690525,
+     "t2_us": 204.44251115280858,
+     "readout_error": 0.031494140625,
+     "sx_error": 0.00035189525897683733,
+     "operational": true,
+     "p01": 0.031982421875,
+     "p10": 0.031005859375,
+     "readout_date_ET": "2026-12-11 07:36:54 AM ET",
+     "T1_date_ET": "2026-12-11 02:32:14 AM ET",
+     "T2_date_ET": "2026-12-11 02:35:39 AM ET"
+    },
+    "95": {
+     "t1_us": 301.3921232658788,
+     "t2_us": 345.2852543838191,
+     "readout_error": 0.007080078125,
+     "sx_error": 0.0001876428745001532,
+     "operational": true,
+     "p01": 0.005126953125,
+     "p10": 0.009033203125,
+     "readout_date_ET": "2026-12-11 07:36:54 AM ET",
+     "T1_date_ET": "2026-12-11 02:32:15 AM ET",
+     "T2_date_ET": "2026-12-11 02:33:51 AM ET"
+    }
+   },
+   "chip_medians": {
+    "t1_us": 250.5238747238668,
+    "t2_us": 146.46220222591398,
+    "readout_error": 0.0098876953125,
+    "p01": 0.005126953125,
+    "p10": 0.012939453125,
+    "cz_error_median_176_undirected": 0.0017281286986538386,
+    "cz_error_median_stageB_field": 0.0017161000177526725,
+    "readout_error_median_stageB_field": 0.0098876953125
+   }
+  },
+  "ibm_marrakesh": {
+   "read_ET": "2026-12-11 06:19:43 PM ET",
+   "last_update_ET": "2026-12-11 04:39:26 PM ET",
+   "pick": [
+    91,
+    98,
+    109,
+    110,
+    111,
+    112
+   ],
+   "score": 0.20480763095705784,
+   "qubits": {
+    "91": {
+     "t1_us": 111.91775668056634,
+     "t2_us": 170.67633856644224,
+     "readout_error": 0.044677734375,
+     "sx_error": 0.00027364972965024533,
+     "operational": true,
+     "p01": 0.051025390625,
+     "p10": 0.038330078125,
+     "readout_date_ET": "2026-12-11 09:09:08 AM ET",
+     "T1_date_ET": "2026-12-11 04:02:12 AM ET",
+     "T2_date_ET": "2026-12-11 04:04:15 AM ET"
+    },
+    "98": {
+     "t1_us": 337.9177873513655,
+     "t2_us": 77.02088833785575,
+     "readout_error": 0.0164794921875,
+     "sx_error": 0.00022619818353202708,
+     "operational": true,
+     "p01": 0.001220703125,
+     "p10": 0.03173828125,
+     "readout_date_ET": "2026-12-11 09:09:08 AM ET",
+     "T1_date_ET": "2026-12-11 04:02:20 AM ET",
+     "T2_date_ET": "2026-12-11 04:06:28 AM ET"
+    },
+    "109": {
+     "t1_us": 281.81303528380965,
+     "t2_us": 95.74593127665979,
+     "readout_error": 0.01416015625,
+     "sx_error": 0.0003405578749038072,
+     "operational": true,
+     "p01": 0.010009765625,
+     "p10": 0.018310546875,
+     "readout_date_ET": "2026-12-11 09:09:08 AM ET",
+     "T1_date_ET": "2026-12-11 04:02:29 AM ET",
+     "T2_date_ET": "2026-12-11 04:04:19 AM ET"
+    },
+    "110": {
+     "t1_us": 260.14874687005045,
+     "t2_us": 184.41499951570802,
+     "readout_error": 0.0205078125,
+     "sx_error": 0.0004951639917731344,
+     "operational": true,
+     "p01": 0.018310546875,
+     "p10": 0.022705078125,
+     "readout_date_ET": "2026-12-11 09:09:08 AM ET",
+     "T1_date_ET": "2026-12-11 04:02:30 AM ET",
+     "T2_date_ET": "2026-12-11 04:06:31 AM ET"
+    },
+    "111": {
+     "t1_us": 168.34870005591708,
+     "t2_us": 95.62154128513205,
+     "readout_error": 0.0224609375,
+     "sx_error": 0.00033945477405727416,
+     "operational": true,
+     "p01": 0.01953125,
+     "p10": 0.025390625,
+     "readout_date_ET": "2026-12-11 09:09:08 AM ET",
+     "T1_date_ET": "2026-12-11 04:02:32 AM ET",
+     "T2_date_ET": "2026-12-11 04:04:19 AM ET"
+    },
+    "112": {
+     "t1_us": 232.9020124896562,
+     "t2_us": 168.06751684792587,
+     "readout_error": 0.0198974609375,
+     "sx_error": 0.0006099917215667183,
+     "operational": true,
+     "p01": 0.020263671875,
+     "p10": 0.01953125,
+     "readout_date_ET": "2026-12-11 09:09:08 AM ET",
+     "T1_date_ET": "2026-12-11 04:02:33 AM ET",
+     "T2_date_ET": "2026-12-11 04:06:31 AM ET"
+    }
+   },
+   "chip_medians": {
+    "t1_us": 161.52863644511737,
+    "t2_us": 93.29790843098634,
+    "readout_error": 0.01910400390625,
+    "p01": 0.0145263671875,
+    "p10": 0.024658203125,
+    "cz_error_median_176_undirected": 0.0026870012312438657,
+    "cz_error_median_stageB_field": 0.0026810722249031027,
+    "readout_error_median_stageB_field": 0.01910400390625
+   }
+  }
+ },
+ "cz_error_dates": {
+  "ibm_fez": {
+   "machine": "ibm_fez",
+   "read_ET": "2026-12-11 06:19:43 PM ET",
+   "last_update_date": "2026-12-11 16:07:18-05:00",
+   "last_update_ET": "2026-12-11 04:07:18 PM ET",
+   "n_edges": 176,
+   "n_entries": 352,
+   "distinct_timestamps": 144,
+   "earliest_ET": "Dec 03 06:07:44 AM ET",
+   "latest_ET": "Dec 11 04:35:33 PM ET",
+   "edges_dated_dec11_before_last_update": 169,
+   "dec11_window_ET": [
+    "Dec 11 04:02:56 AM ET",
+    "Dec 11 04:09:01 AM ET"
+   ],
+   "edges_dated_after_last_update": [
+    {
+     "edge": "32-33",
+     "date_ET": "Dec 11 04:35:33 PM ET",
+     "value": 1
+    }
+   ],
+   "edges_older_than_dec11": [
+    {
+     "edge": "49-50",
+     "date_ET": "Dec 09 01:57:24 AM ET",
+     "value": 0.0031244503773898147
+    },
+    {
+     "edge": "54-55",
+     "date_ET": "Dec 10 01:29:49 AM ET",
+     "value": 0.0026536940960516786
+    },
+    {
+     "edge": "71-72",
+     "date_ET": "Dec 03 06:07:49 AM ET",
+     "value": 0.03798707710208471
+    },
+    {
+     "edge": "72-73",
+     "date_ET": "Dec 03 06:07:44 AM ET",
+     "value": 0.1253838957322426
+    },
+    {
+     "edge": "145-146",
+     "date_ET": "Dec 10 01:29:52 AM ET",
+     "value": 0.0016933879416842768
+    },
+    {
+     "edge": "149-150",
+     "date_ET": "Dec 06 11:20:40 PM ET",
+     "value": 0.009044977495962586
+    }
+   ],
+   "edges_directions_with_different_dates": 1,
+   "picked_edges": [
+    {
+     "edge": "122-123",
+     "n_cz": 144,
+     "cz_error": 0.0024196200731271544,
+     "date_ET": "Dec 11 04:03:57 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "121-122",
+     "n_cz": 234,
+     "cz_error": 0.002366590921899142,
+     "date_ET": "Dec 11 04:07:22 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "116-121",
+     "n_cz": 256,
+     "cz_error": 0.0014862521191524314,
+     "date_ET": "Dec 11 04:04:31 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "120-121",
+     "n_cz": 136,
+     "cz_error": 0.0020800389799571495,
+     "date_ET": "Dec 11 04:05:11 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "101-116",
+     "n_cz": 148,
+     "cz_error": 0.0018394819539719054,
+     "date_ET": "Dec 11 04:08:11 AM ET",
+     "predates_last_update": true
+    }
+   ]
+  },
+  "ibm_kingston": {
+   "machine": "ibm_kingston",
+   "read_ET": "2026-12-11 06:19:37 PM ET",
+   "last_update_date": "2026-12-11 16:07:50-05:00",
+   "last_update_ET": "2026-12-11 04:07:50 PM ET",
+   "n_edges": 176,
+   "n_entries": 352,
+   "distinct_timestamps": 157,
+   "earliest_ET": "Dec 09 06:52:47 PM ET",
+   "latest_ET": "Dec 11 04:15:26 PM ET",
+   "edges_dated_dec11_before_last_update": 170,
+   "dec11_window_ET": [
+    "Dec 11 04:04:22 AM ET",
+    "Dec 11 04:09:50 AM ET"
+   ],
+   "edges_dated_after_last_update": [
+    {
+     "edge": "112-113",
+     "date_ET": "Dec 11 04:15:25 PM ET",
+     "value": 1
+    },
+    {
+     "edge": "130-131",
+     "date_ET": "Dec 11 04:15:26 PM ET",
+     "value": 1
+    },
+    {
+     "edge": "145-146",
+     "date_ET": "Dec 11 04:15:25 PM ET",
+     "value": 1
+    },
+    {
+     "edge": "146-147",
+     "date_ET": "Dec 11 04:15:25 PM ET",
+     "value": 1
+    }
+   ],
+   "edges_older_than_dec11": [
+    {
+     "edge": "111-112",
+     "date_ET": "Dec 09 06:55:07 PM ET",
+     "value": 0.17202948301837714
+    },
+    {
+     "edge": "131-132",
+     "date_ET": "Dec 09 06:52:47 PM ET",
+     "value": 0.022957506901695568
+    }
+   ],
+   "edges_directions_with_different_dates": 4,
+   "picked_edges": [
+    {
+     "edge": "91-92",
+     "n_cz": 144,
+     "cz_error": 0.00120591923276972,
+     "date_ET": "Dec 11 04:06:31 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "92-93",
+     "n_cz": 234,
+     "cz_error": 0.0014835803402960257,
+     "date_ET": "Dec 11 04:06:54 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "93-94",
+     "n_cz": 256,
+     "cz_error": 0.0011584454787271492,
+     "date_ET": "Dec 11 04:09:06 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "79-93",
+     "n_cz": 136,
+     "cz_error": 0.001046288139912005,
+     "date_ET": "Dec 11 04:07:49 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "94-95",
+     "n_cz": 148,
+     "cz_error": 0.0016797621320011336,
+     "date_ET": "Dec 11 04:04:36 AM ET",
+     "predates_last_update": true
+    }
+   ]
+  },
+  "ibm_marrakesh": {
+   "machine": "ibm_marrakesh",
+   "read_ET": "2026-12-11 06:19:43 PM ET",
+   "last_update_date": "2026-12-11 16:39:26-05:00",
+   "last_update_ET": "2026-12-11 04:39:26 PM ET",
+   "n_edges": 176,
+   "n_entries": 352,
+   "distinct_timestamps": 141,
+   "earliest_ET": "Dec 02 01:32:57 AM ET",
+   "latest_ET": "Dec 11 04:52:39 PM ET",
+   "edges_dated_dec11_before_last_update": 169,
+   "dec11_window_ET": [
+    "Dec 11 05:55:19 AM ET",
+    "Dec 11 06:02:34 AM ET"
+   ],
+   "edges_dated_after_last_update": [
+    {
+     "edge": "113-119",
+     "date_ET": "Dec 11 04:52:39 PM ET",
+     "value": 1
+    }
+   ],
+   "edges_older_than_dec11": [
+    {
+     "edge": "21-36",
+     "date_ET": "Dec 09 07:36:33 PM ET",
+     "value": 0.004267063644534053
+    },
+    {
+     "edge": "38-49",
+     "date_ET": "Dec 09 07:37:01 PM ET",
+     "value": 0.0033291181567823014
+    },
+    {
+     "edge": "60-61",
+     "date_ET": "Dec 09 07:36:18 PM ET",
+     "value": 0.004036126328481354
+    },
+    {
+     "edge": "81-82",
+     "date_ET": "Dec 03 04:57:12 PM ET",
+     "value": 0.0977652080648172
+    },
+    {
+     "edge": "82-83",
+     "date_ET": "Dec 02 01:32:57 AM ET",
+     "value": 0.1271973094645329
+    },
+    {
+     "edge": "83-96",
+     "date_ET": "Dec 08 05:02:12 PM ET",
+     "value": 0.003973613866037701
+    }
+   ],
+   "edges_directions_with_different_dates": 1,
+   "picked_edges": [
+    {
+     "edge": "109-110",
+     "n_cz": 144,
+     "cz_error": 0.002111116987816325,
+     "date_ET": "Dec 11 06:02:01 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "110-111",
+     "n_cz": 234,
+     "cz_error": 0.0013512887640519111,
+     "date_ET": "Dec 11 06:00:49 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "98-111",
+     "n_cz": 256,
+     "cz_error": 0.0013063784961443725,
+     "date_ET": "Dec 11 06:01:07 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "111-112",
+     "n_cz": 136,
+     "cz_error": 0.0020454895246065086,
+     "date_ET": "Dec 11 06:01:24 AM ET",
+     "predates_last_update": true
+    },
+    {
+     "edge": "91-98",
+     "n_cz": 148,
+     "cz_error": 0.001429401049179685,
+     "date_ET": "Dec 11 06:00:03 AM ET",
+     "predates_last_update": true
+    }
+   ]
+  }
+ },
+ "fez_cz_values_saved_5_23PM_vs_live_6_19PM_identical": true,
+ "fez_ruleB_chip_median_from_saved_cal": {
+  "cz_median_176_lt1": 0.0024769139503063864,
+  "readout_median": 0.0108642578125,
+  "score": 0.09611884291492824,
+  "picked_score": 0.14579101092484067
+ },
+ "comparison_md": {
+  "path": "/workspace/eternity-qjr/reviews/ibm_backends_kingston_marrakesh_fez_2026-12-11_v2.md",
+  "sha256": "1e6218890c6288a8b135d4f9b9d56e05c3d4c2637ee14588bb0d60e72d8b3aaf"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "machine": "callisto",
+ "label": "C12 Callisto emulator (13 qubits, all-to-all, iSWAP)",
+ "tag": "MODELED (counts only)",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "best_seed": 1,
+ "compile_rows": [
+  {
+   "seed": 1,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 2,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 3,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 4,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 5,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 6,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 7,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 8,
+   "n2q": 448,
+   "depth": 1099,
+   "depth2q": 382,
+   "ops": {
+    "rz": 853,
+    "ry": 651,
+    "iswap": 448,
+    "rx": 249,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 0.0,
+   "phys_used": 6
+  }
+ ],
+ "logical_qubits": 6,
+ "device_qubits": 13,
+ "physical_qubits_used": 6,
+ "n2q": 448,
+ "depth": 1099,
+ "depth2q": 382,
+ "ops": {
+  "rz": 853,
+  "ry": 651,
+  "iswap": 448,
+  "rx": 249,
+  "measure": 6,
+  "barrier": 1
+ },
+ "success": "not modeled: Callisto error rates are not published as text (proprietary noise model)",
+ "meta": {
+  "source": "C12 Callisto docs https://c12qe.github.io/c12-callisto-clients/2.%20Using_the_C12_emulator.html (read Dec 2 2026): 13 qubits, all-to-all, basis rx/ry/rz + iswap (and squared_iswap), max 10 circuits per batch. Error rates are a proprietary noise model; the fidelity table on that page is an image, not text. No rate used."
+ },
+ "wall_s": 0.3,
+ "run_at_et": "2026-12-02T19:29:54.948839-05:00"
+}

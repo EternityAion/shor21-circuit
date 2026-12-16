@@ -1,0 +1,71 @@
+wrote /workspace/eternity-qjr/research/shor21_2026-12-01/data/s5_sweep_shots_rerun_2026-12-01.json
+Gidney Nov30  s=0.0000 3σ b2=0.1371 b4=0.0181 Pnl=0.5615 kept/arm/run=194 fired2=1767 HQC=9807
+Gidney Nov30  s=0.0000 5σ b2=0.1371 b4=0.0181 Pnl=0.5615 kept/arm/run=501 fired2=4574 HQC=25335
+Gidney Nov30  s=0.0500 3σ b2=0.1220 b4=0.0204 Pnl=0.2729 kept/arm/run=249 fired2=4148 HQC=22977
+Gidney Nov30  s=0.0500 5σ b2=0.1220 b4=0.0204 Pnl=0.2729 kept/arm/run=647 fired2=10773 HQC=59624
+Gidney Dec1   s=0.0833 3σ b2=0.1092 b4=0.0206 Pnl=0.1687 kept/arm/run=302 fired2=7773 HQC=43031
+Gidney Dec1   s=0.0833 5σ b2=0.1092 b4=0.0206 Pnl=0.1687 kept/arm/run=787 fired2=20234 HQC=111960
+Gidney Dec1   s=0.1250 3σ b2=0.1080 b4=0.0225 Pnl=0.0925 kept/arm/run=328 fired2=14848 HQC=82165
+Gidney Dec1   s=0.1250 5σ b2=0.1080 b4=0.0225 Pnl=0.0925 kept/arm/run=856 fired2=38742 HQC=214345
+Gidney Nov30  s=0.1667 3σ b2=0.1020 b4=0.0212 Pnl=0.0507 kept/arm/run=349 fired2=28258 HQC=156348
+Gidney Nov30  s=0.1667 5σ b2=0.1020 b4=0.0212 Pnl=0.0507 kept/arm/run=911 fired2=73733 HQC=407905
+Gidney Dec1   s=0.2500 3σ b2=0.0879 b4=0.0239 Pnl=0.0152 kept/arm/run=516 fired2=136546 HQC=755373
+Gidney Dec1   s=0.2500 5σ b2=0.0879 b4=0.0239 Pnl=0.0152 kept/arm/run=1359 fired2=359721 HQC=1989934
+A2 (1, Nov30  s=0.0000 3σ b2=0.1632 b4=0.0159 Pnl=0.6323 kept/arm/run=141 fired2=1176 HQC=4642
+A2 (1, Nov30  s=0.0000 5σ b2=0.1632 b4=0.0159 Pnl=0.6323 kept/arm/run=365 fired2=3036 HQC=11932
+A2 (1, Nov30  s=0.0500 3σ b2=0.1535 b4=0.0183 Pnl=0.3565 kept/arm/run=163 fired2=2155 HQC=8481
+A2 (1, Nov30  s=0.0500 5σ b2=0.1535 b4=0.0183 Pnl=0.3565 kept/arm/run=422 fired2=5572 HQC=21878
+A2 (1, Dec1   s=0.0833 3σ b2=0.1450 b4=0.0178 Pnl=0.2433 kept/arm/run=176 fired2=3249 HQC=12767
+A2 (1, Dec1   s=0.0833 5σ b2=0.1450 b4=0.0178 Pnl=0.2433 kept/arm/run=456 fired2=8401 HQC=32970
+A2 (1, Dec1   s=0.1250 3σ b2=0.1305 b4=0.0195 Pnl=0.1509 kept/arm/run=218 fired2=6200 HQC=24339
+A2 (1, Dec1   s=0.1250 5σ b2=0.1305 b4=0.0195 Pnl=0.1509 kept/arm/run=564 fired2=16073 HQC=63050
+A2 (1, mixed  s=0.1667 3σ b2=0.1273 b4=0.0262 Pnl=0.0936 kept/arm/run=271 fired2=12101 HQC=47476
+A2 (1, mixed  s=0.1667 5σ b2=0.1273 b4=0.0262 Pnl=0.0936 kept/arm/run=706 fired2=31565 HQC=123789
+A2 (1, Dec1   s=0.2500 3σ b2=0.1112 b4=0.0243 Pnl=0.0360 kept/arm/run=329 fired2=37176 HQC=145790
+A2 (1, Dec1   s=0.2500 5σ b2=0.1112 b4=0.0243 Pnl=0.0360 kept/arm/run=859 fired2=97129 HQC=380854
+A2 (1, Dec1   s=0.3333 3σ b2=0.1030 b4=0.0239 Pnl=0.0139 kept/arm/run=376 fired2=109224 HQC=428276
+A2 (1, Dec1   s=0.3333 5σ b2=0.1030 b4=0.0239 Pnl=0.0139 kept/arm/run=984 fired2=285926 HQC=1121087
+A2 (1, Dec1   s=0.5000 3σ b2=0.0808 b4=0.0319 Pnl=0.0021 kept/arm/run=912 fired2=1779234 HQC=6976049
+A2 (1, Dec1   s=0.5000 5σ b2=0.0808 b4=0.0319 Pnl=0.0021 kept/arm/run=2479 fired2=4834909 HQC=18956743
+crossings_5sigma {
+ "GO_35000_fired": {
+  "A2 (1,910 native 2Q)": {
+   "status": "log_linear",
+   "s": 0.17435620857750944,
+   "s_lo": 0.1667,
+   "s_hi": 0.25,
+   "fired_lo": 31564.706006932232,
+   "fired_hi": 97129.17203699835,
+   "line": 35000
+  },
+  "Gidney (2,405)": {
+   "status": "log_linear",
+   "s": 0.11847865969997706,
+   "s_lo": 0.0833,
+   "s_hi": 0.125,
+   "fired_lo": 20233.851586218185,
+   "fired_hi": 38742.35320649498,
+   "line": 35000
+  }
+ },
+ "NOGO_100000_fired": {
+  "A2 (1,910 native 2Q)": {
+   "status": "log_linear",
+   "s": 0.2522473093994305,
+   "s_lo": 0.25,
+   "s_hi": 0.3333,
+   "fired_lo": 97129.17203699835,
+   "fired_hi": 285925.65396284737,
+   "line": 100000
+  },
+  "Gidney (2,405)": {
+   "status": "log_linear",
+   "s": 0.18271598088209604,
+   "s_lo": 0.1667,
+   "s_hi": 0.25,
+   "fired_lo": 73732.75726343824,
+   "fired_hi": 359720.87828425143,
+   "line": 100000
+  }
+ }
+}

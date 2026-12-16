@@ -1,0 +1,3 @@
+2026-12-11T20:52:00.391709-05:00 prepare: cal=2026-12-11 19:52:25-05:00 pick=[79, 91, 92, 93, 94, 95] mapping={1: 91, 2: 92, 3: 93, 4: 94, 5: 95, 16: 79} manifest=manifest_frozen_2026-12-11_205144ET.json sha=d6dd1e4b41dfc4caf52d892338d9d588e042e8aea228c75fa16227609fd24fee
+2026-12-11T20:52:53.687459-05:00 x4 echo HW plain job dceahtfamn1s73ar8si0 submitted r0=9287
+2026-12-11T20:55:03.969404-05:00 x4 echo DONE job=dceahtfamn1s73ar8si0 ibm_s=62 remaining=9225 cal_before=2026-12-11 19:52:25-05:00 cal_after=2026-12-11 19:52:25-05:00

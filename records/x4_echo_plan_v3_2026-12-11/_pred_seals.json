@@ -1,0 +1,12 @@
+{
+ "ibm_kingston": {
+  "file": "X4_ECHO_PREDICTION_IBM_KINGSTON_2026-12-11.md",
+  "sha256": "edc10c212a263e7a95a2bc3bb70474eb1b1554730aaee293bfc0b804905b22ea",
+  "sealed_ET": "2026-12-11 06:30:07 PM ET"
+ },
+ "ibm_marrakesh": {
+  "file": "X4_ECHO_PREDICTION_IBM_MARRAKESH_2026-12-11.md",
+  "sha256": "f1b4e312517b97e2c9a520bcf9fc8b5bce85d7626824e5342f9b5822c955cbc0",
+  "sealed_ET": "2026-12-11 06:30:07 PM ET"
+ }
+}

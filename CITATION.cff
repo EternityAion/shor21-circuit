@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it using the metadata in this file. Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026."
 title: "Eternity Aion Shor-21 RTOF package"
 type: software
-version: "1.1"
-date-released: "2026-12-03"
+version: "1.2.0"
+date-released: "2026-12-16"
 license: Apache-2.0
 authors:
   - name: "Eternity Aion Inc."

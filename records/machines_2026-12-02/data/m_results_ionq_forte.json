@@ -1,0 +1,231 @@
+{
+ "machine": "ionq_forte",
+ "label": "IonQ Forte (published)",
+ "tag": "MODELED",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "best_seed": 1,
+ "compile_rows": [
+  {
+   "seed": 1,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 7.3,
+   "phys_used": 6
+  },
+  {
+   "seed": 2,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 7.0,
+   "phys_used": 6
+  },
+  {
+   "seed": 3,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 7.8,
+   "phys_used": 6
+  },
+  {
+   "seed": 4,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 7.3,
+   "phys_used": 6
+  },
+  {
+   "seed": 5,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 6.3,
+   "phys_used": 6
+  },
+  {
+   "seed": 6,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 6.6,
+   "phys_used": 6
+  },
+  {
+   "seed": 7,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 7.1,
+   "phys_used": 6
+  },
+  {
+   "seed": 8,
+   "n2q": 224,
+   "depth": 551,
+   "depth2q": 191,
+   "ops": {
+    "r": 682,
+    "rxx": 224,
+    "rz": 86,
+    "measure": 6,
+    "barrier": 1
+   },
+   "secs": 7.4,
+   "phys_used": 6
+  }
+ ],
+ "logical_qubits": 6,
+ "physical_qubits_used": 6,
+ "device_qubits": 36,
+ "n2q": 224,
+ "depth": 551,
+ "depth2q": 191,
+ "ops": {
+  "r": 682,
+  "rxx": 224,
+  "rz": 86,
+  "measure": 6,
+  "barrier": 1
+ },
+ "initial_layout_phys": [
+  4,
+  5,
+  0,
+  1,
+  2,
+  3
+ ],
+ "ideal_check_wrong_inputs": 0,
+ "mean_2q_error_on_used_ops": 0.004000000000000002,
+ "esp": {
+  "gates": 0.35532924709365893,
+  "readout": 0.9703725093562657,
+  "idle": 0.7495543439607014,
+  "esp_total": 0.2584476368877209,
+  "esp_no_idle": 0.3448017331499464,
+  "circuit_time_s": 0.15361499999999956,
+  "idle_time_s_by_qubit": {
+   "1": 0.0814499999999993,
+   "0": 0.09161999999999927,
+   "2": 0.10600499999999942,
+   "3": 0.09662999999999933,
+   "4": 0.07978499999999931,
+   "5": 0.1050599999999994
+  }
+ },
+ "dm_success_mean": 0.2818512178545131,
+ "dm_success_min": 0.2775197998345589,
+ "dm_success_max": 0.287618060469332,
+ "dm_success_no_idle_mean": 0.35638484301612694,
+ "dm_success_by_input": [
+  0.287618060469332,
+  0.285248236508101,
+  0.28564233073812395,
+  0.28402489643009166,
+  0.2874659221556081,
+  0.2851994724618263,
+  0.28563742906828044,
+  0.2841671773148594,
+  0.281831065492763,
+  0.2795748811174733,
+  0.2809315238801243,
+  0.27956219655468073,
+  0.28217722041560667,
+  0.2821013044569341,
+  0.28183330601999873,
+  0.28109692351351523,
+  0.28613473550566493,
+  0.28398760858413435,
+  0.2845098556630165,
+  0.28262482694016805,
+  0.2860209417819624,
+  0.2835858998977405,
+  0.2834145297566689,
+  0.28056069104368564,
+  0.2798837172972702,
+  0.28247177462909917,
+  0.282583166617174,
+  0.2781057066563871,
+  0.2775197998345589,
+  0.27895912182566873,
+  0.2776892566134759,
+  0.2784551795645831,
+  0.2783602638445648,
+  0.27785490801782237,
+  0.27913693947964247,
+  0.2791161283074624,
+  0.28037777529621166,
+  0.2819500487194719,
+  0.280400246264555,
+  0.27861407709647434,
+  0.2799487960887728,
+  0.2813732079659944
+ ],
+ "meta": {
+  "source": "IonQ Forte product page https://www.ionq.com/quantum-systems/forte (read Dec 2 2026): 1Q RB error 0.02%, 2Q DRB error 0.4%, SPAM 0.5%, T1 10-100 s, T2 ~1 s, 36 qubits all-to-all. Gate durations 135 us / 600 us from Microsoft Learn IonQ provider page (https://learn.microsoft.com/en-us/azure/quantum/provider-ionq, read Dec 2 2026; table not tied to a named system).",
+  "note": "T1 lower end (10 s) used; MS modeled as RXX"
+ },
+ "wall_s": 141.1,
+ "run_at_et": "2026-12-02T19:37:41.885070-05:00"
+}

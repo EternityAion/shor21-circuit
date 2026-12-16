@@ -1,0 +1,82 @@
+{
+ "simulator": "independent_numpy_statevector",
+ "numpy_version": "2.5.5",
+ "tag": "MEASURED (both independent simulators passed the 42-point phase checks and the full-circuit distribution check; 2q count parsed from the decomposed QASM)",
+ "endianness": "little-endian: names[q] <-> bit q",
+ "deferred_measurement": true,
+ "block_42": {
+  "a1_dec1_block.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/a1_dec1_block.qasm",
+   "const": 4,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 6.661338147750939e-16,
+   "phase_spread_control_off": 7.771561172376096e-16,
+   "phase_spread_control_on": 8.881784197001252e-16,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x4_block.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x4_block.qasm",
+   "const": 4,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 6.661338147750939e-16,
+   "phase_spread_control_off": 7.771561172376096e-16,
+   "phase_spread_control_on": 8.881784197001252e-16,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x4_block_decomposed.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x4_block_decomposed.qasm",
+   "const": 4,
+   "max_amplitude_loss": 7.438494264988549e-15,
+   "max_relative_phase_dev_all42": 3.3416394608833752e-15,
+   "phase_spread_control_off": 1.6807281802948787e-15,
+   "phase_spread_control_on": 3.41753241282357e-15,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x16_block.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x16_block.qasm",
+   "const": 16,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 8.881784197001252e-16,
+   "phase_spread_control_off": 8.881784197001252e-16,
+   "phase_spread_control_on": 7.771561172376096e-16,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x16_block_decomposed.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x16_block_decomposed.qasm",
+   "const": 16,
+   "max_amplitude_loss": 7.66053886991358e-15,
+   "max_relative_phase_dev_all42": 3.46130640905764e-15,
+   "phase_spread_control_off": 2.6469822714247505e-15,
+   "phase_spread_control_on": 3.3758615262324557e-15,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  }
+ },
+ "full_distribution": {
+  "ours_qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/shor21_rtof_full_decomposed.qasm",
+  "gidney_qasm": "/workspace/eternity-qjr/research/shor21_plan_2026-11-30/sources/factor21.qasm",
+  "index": "sum m_exp_i * 2^i",
+  "max_abs_diff_per_outcome": 1.9290125052862095e-14,
+  "total_variation_distance": 5.79671918714904e-14,
+  "ours_l1": 0.9999999999998805,
+  "gidney_l1": 0.9999999999999964,
+  "n_outcomes": 1024
+ },
+ "wall_s": 3.775,
+ "all_blocks_exact": true,
+ "full_dist_matches": true
+}

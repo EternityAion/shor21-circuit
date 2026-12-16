@@ -1,0 +1,27 @@
+{
+ "circuit": {
+  "base": 4,
+  "mode": "rp",
+  "variant": "ws"
+ },
+ "transport_scale_s": 0.125,
+ "params": {
+  "p2": 0.0006875000000000001,
+  "leak2": 0.00024,
+  "p1": 3.7500000000000003e-05,
+  "spam": 0.00048,
+  "delta": 0.0,
+  "mem_deph_per_qubit_layer": 1.25e-05,
+  "mem_leak_per_qubit_layer": 5e-05,
+  "mem_per_2q": 1.25e-05,
+  "transport_scale_s": 0.125,
+  "heralded_leakage": true,
+  "expected_leak_events": 1.8909000000000002,
+  "P_no_leak": 0.15093590537414955,
+  "n2q_native": 1910.0
+ },
+ "trajectories_with_errors": 1050,
+ "P_no_error_event": 0.1848204495216631,
+ "lobe_mass_noisy": 0.019545197782165603,
+ "seconds": 139.42818069458008
+}

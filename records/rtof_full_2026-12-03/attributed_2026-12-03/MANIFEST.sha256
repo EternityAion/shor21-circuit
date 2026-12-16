@@ -1,0 +1,33 @@
+# MANIFEST sha256  (paths relative to attributed_2026-12-03/ unless absolute)
+# Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026.
+# verified in simulation (Q and Claude, independent simulators); not externally checked
+#
+# Read-only sources (not in this folder, unchanged):
+0fd74ae8fbbd88b981df155eab92ee145431cdf17641174cd60947db6d6709c7  research/shor21_2026-12-01/data/s4_dontcare_search_run1.json
+1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068  research/shor21_plan_2026-11-30/sources/factor21.qasm
+# Delivered files kept unchanged (paths relative to the parent rtof_full_2026-12-03/):
+984e0d555cd707f1ec50731951fa0984a6f55d99c1487b0a3adfa6cf81a605e6  ../qasm/a1_dec1_block.qasm
+37c0fb77cde0b95a0fe117eecd8f3f2d59e11910c98be8de875f9a2e6c3b9a1a  ../qasm/a1_dec1_block_true_ccx.qasm
+63c8ae2cacb8bf8766aa97dca10e4d07c4dba459b59d9694b9a20d7a43d45b3e  ../qasm/rtof_x4_block.qasm
+43c6ce6cc296cc0487a0c3d10f5aa89a2b1d2d0f7de38a4a7bdce1af1a6b2d61  ../qasm/shor21_rtof_full_decomposed.qasm
+cbef0588fbcdfa2ed47ea01d53daa7f9b029a367d8608ce6bd477527f6446498  ../UNDO_PAIRS.md
+#
+# Files in this folder:
+6800747b54e02a1f7dc6dde3d8d6742c609f9ce2ac7db1a33dd47ba1753afe6d  README.md
+ec6ce89e5e27633a777232bd8730ff68e4baf8b71bd4dfedd5d0fbea83683d2e  UNDO_PAIRS.md
+64d78119ff941511bb96ddf4bf60d14a877619ca06894a4bd65bdd5c8922d793  code/make_attributed.py
+4dfe0da570947f9777fa62473ba8f74ea9144177fc58e482716988e76ea3b103  code/qasm_lib_nct_fixed.py
+50141f51ecdce2aa21aadaf7a3198dce2b73ba963d938fd245cd3c616c399779  code/verify_attributed.py
+55876b244e6f23ccc62498b6141f14701d65aeb615e63f6aa37c8a8b0b6ecf52  data/dist_gidney_numpy.npy
+6937fc087c38e62743ec2120788d90b08f9c25d0b07e14a5f8cc238982855e66  data/dist_gidney_qiskit.npy
+77aa420ff29daa50990a81394fddb6e51cfddf2dffff8586fc3d014c60d8b98e  data/dist_ours_numpy.npy
+5d4bbba565c68137da6aa9b5ad79daca90745374074e7f73f912fc813d347771  data/dist_ours_qiskit.npy
+77af581001816eb1df313ecdaf70583f6a0eac0998cd5358a0f73f9d697702fc  data/gate_line_identity.json
+0fbd1b2001d14fb2262326f80f12da6cab841a7ef2298d78fdeb2fb5b0cebbbf  data/verify_attributed.json
+58b88340310ffce09732552424b1ec00a9f0eaff4e2590cb19bc73008b4fd63b  qasm/a1_dec1_block_true_ccx.qasm
+d904e742595dce5da2294bd4f62c762c44d0ddb5e0721c9c3500f4c226569d88  qasm/rtof_x16_block.qasm
+b1127e0a0bdf95249535291bcec137faee6911606def8c310f7dcce940bf6b1e  qasm/rtof_x16_block_decomposed.qasm
+6c75532f40c283a4d229f46960c84f9a051f4d2c5855d47532087144629a86b6  qasm/rtof_x4_block.qasm
+33fb3e2d7098abc9c61f2d6593e3bb69adf6129778e18fb505078253cfad4490  qasm/rtof_x4_block_decomposed.qasm
+e8134f73de27e0a90fccb9e848138d8af84d38c8a2ffcd456616365f2930e956  qasm/shor21_rtof_full_ccx.qasm
+f696fa31ba88d48709b0f31cab2e1eb2e26c07a9317014b95553a8fc371d4174  qasm/shor21_rtof_full_decomposed.qasm

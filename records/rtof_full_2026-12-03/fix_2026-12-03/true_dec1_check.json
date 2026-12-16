@@ -1,0 +1,41 @@
+{
+ "file": "qasm/a1_dec1_block_true_ccx.qasm",
+ "sha256": "37c0fb77cde0b95a0fe117eecd8f3f2d59e11910c98be8de875f9a2e6c3b9a1a",
+ "gate_counts": {
+  "ccx": 41,
+  "cx": 19,
+  "x": 8,
+  "ry": 0,
+  "u": 0,
+  "u3": 0,
+  "h": 0,
+  "t": 0,
+  "tdg": 0
+ },
+ "matches_A1_json_gate_list": true,
+ "numpy_42": {
+  "qasm": "qasm/a1_dec1_block_true_ccx.qasm",
+  "const": 4,
+  "max_amplitude_loss": 0.0,
+  "max_relative_phase_dev_all42": 0.0,
+  "phase_spread_control_off": 0.0,
+  "phase_spread_control_on": 0.0,
+  "control_off_on_phase_disagree": false,
+  "helpers": "none (6-line block; control restored in the 42 targets)",
+  "exact_on_42": true,
+  "n_points": 42
+ },
+ "qiskit_42": {
+  "qasm": "qasm/a1_dec1_block_true_ccx.qasm",
+  "const": 4,
+  "max_amplitude_loss": 0.0,
+  "max_relative_phase_dev_all42": 0.0,
+  "phase_spread_control_off": 0.0,
+  "phase_spread_control_on": 0.0,
+  "control_off_on_phase_disagree": false,
+  "helpers": "none (6-line block; control restored in the 42 targets)",
+  "exact_on_42": true,
+  "n_points": 42,
+  "engine": "qiskit.quantum_info.Operator"
+ }
+}

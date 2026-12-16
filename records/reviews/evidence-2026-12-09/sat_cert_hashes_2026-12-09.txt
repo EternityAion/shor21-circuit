@@ -1,0 +1,4 @@
+checked_at_et: 2026-12-09T08:07:18-05:00
+334e01ec4fbebddf882c59275f4f7b9a7adbbe0fcf6b6cb69a576c4ebf9889e9  /workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/k000.drat
+7847567e9a38496d4715be3aebc18f6711f01146b294cd1c23d55f93b464a4ef  /workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/k001.drat
+k002.drat exists? no

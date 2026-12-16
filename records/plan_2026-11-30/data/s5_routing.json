@@ -1,0 +1,96 @@
+{
+ "all_to_all_cz_full": 2389,
+ "all_to_all_cz_block": 267,
+ "ibm_fez_full": {
+  "label": "Gidney arithmetic, 15 qubits, ibm_fez heavy-hex (FakeFez snapshot)",
+  "best": {
+   "seed": 0,
+   "cz": 4592,
+   "depth": 12600,
+   "ops": {
+    "sx": 8622,
+    "rz": 5808,
+    "cz": 4592,
+    "x": 292
+   }
+  },
+  "all_cz": [
+   4592,
+   4596,
+   4615,
+   4619
+  ],
+  "cz_error_assumed": 0.00226,
+  "F_gate_product_optimistic": 3.07486413521528e-05
+ },
+ "ibm_fez_block": {
+  "label": "controlled x4 mod 21 block, 6 qubits, ibm_fez",
+  "best": {
+   "seed": 1,
+   "cz": 478,
+   "depth": 1363,
+   "ops": {
+    "sx": 915,
+    "rz": 656,
+    "cz": 478,
+    "x": 28
+   }
+  },
+  "all_cz": [
+   490,
+   478,
+   484,
+   489,
+   487,
+   487
+  ],
+  "cz_error_assumed": 0.00226,
+  "F_gate_product_optimistic": 0.33908564657878015
+ },
+ "garnet_full": {
+  "label": "Gidney arithmetic, 15 qubits, IQM Garnet topology",
+  "best": {
+   "seed": 3,
+   "cz": 4102,
+   "depth": 11174,
+   "ops": {
+    "sx": 7790,
+    "rz": 5095,
+    "cz": 4102,
+    "x": 270
+   }
+  },
+  "all_cz": [
+   4175,
+   4126,
+   4142,
+   4102
+  ],
+  "cz_error_assumed": 0.005140000000000033,
+  "F_gate_product_optimistic": 6.600846723053827e-10
+ },
+ "garnet_block": {
+  "label": "controlled x4 mod 21 block, 6 qubits, IQM Garnet",
+  "best": {
+   "seed": 4,
+   "cz": 420,
+   "depth": 1233,
+   "ops": {
+    "sx": 806,
+    "rz": 559,
+    "cz": 420,
+    "x": 36
+   }
+  },
+  "all_cz": [
+   429,
+   445,
+   434,
+   429,
+   420,
+   440
+  ],
+  "cz_error_assumed": 0.005140000000000033,
+  "F_gate_product_optimistic": 0.11482257120525463
+ }
+}

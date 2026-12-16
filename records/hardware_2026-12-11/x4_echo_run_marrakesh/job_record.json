@@ -1,0 +1,129 @@
+{
+ "record": "x4_echo_ibm_marrakesh_2026-12-11",
+ "authority": "Sterling t1246u, Fri Dec 11 2026 8:49 PM ET: GO. Run plan v3 (sha256 59fba14f...) exactly as written: ibm_kingston first, then ibm_marrakesh, one job each...",
+ "job_id": "dceajft97ukc738s9740",
+ "status": "DONE",
+ "machine": "ibm_marrakesh",
+ "manifest": {
+  "name": "manifest_frozen_2026-12-11_205520ET.json",
+  "sha256": "4f4ce2d022cd088701424ab195b671265ff30677c2d168a20cca2e7dfb0ad4fb"
+ },
+ "plan": {
+  "path": "/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_v3_2026-12-11/PLAN_X4_ECHO_KINGSTON_MARRAKESH_2026-12-11_v3.md",
+  "sha256": "59fba14f29a3ccdc80dbe4427a10be26e5a7a6c8a34db8856d0a6f5d0d0c1dbd"
+ },
+ "prediction": {
+  "path": "/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_v3_2026-12-11/X4_ECHO_PREDICTION_IBM_MARRAKESH_2026-12-11.md",
+  "sha256": "f1b4e312517b97e2c9a520bcf9fc8b5bce85d7626824e5342f9b5822c955cbc0"
+ },
+ "physical_qubits": [
+  137,
+  145,
+  146,
+  147,
+  148,
+  149
+ ],
+ "measure_map": {
+  "c[0]": 148,
+  "c[1]": 149,
+  "c[2]": 146,
+  "c[3]": 137,
+  "c[4]": 145,
+  "c[5]": 147
+ },
+ "shots": 2048,
+ "options": {
+  "dynamical_decoupling": false,
+  "twirling_gates": false,
+  "twirling_measure": false,
+  "max_execution_time": 120,
+  "mitigation": "none",
+  "fire_opal": "none"
+ },
+ "counts_file": {
+  "name": "raw_counts_84.json",
+  "sha256": "f0493a2fc87202437593a49fbe1aa8aeff74aa565ac4ba1a4deea8f0e9cd30a9"
+ },
+ "ibm_seconds": 64,
+ "ibm_metrics": {
+  "timestamps_utc": {
+   "created": "2026-12-12T01:56:15.396027Z",
+   "finished": "2026-12-12T01:57:36.271562Z",
+   "running": "2026-12-12T01:56:16.511413Z"
+  },
+  "usage": {
+   "qpu_charge_time_seconds": 64,
+   "value": 1.064438,
+   "unit": "resource_units",
+   "status": "complete",
+   "details": [
+    {
+     "value": 1.064438,
+     "unit": "resource_units",
+     "metric": {
+      "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+      "value": 64
+     }
+    }
+   ]
+  }
+ },
+ "usage_before": {
+  "usage_consumed_seconds": 1575,
+  "usage_limit_seconds": 10800,
+  "usage_remaining_seconds": 9225,
+  "usage_period": {
+   "start_time": "2026-10-25T13:54:22.424Z",
+   "end_time": "2027-10-25T13:54:22.424Z"
+  },
+  "read_ET": "2026-12-11 08:56:11 PM ET"
+ },
+ "usage_after": {
+  "usage_consumed_seconds": 1639,
+  "usage_limit_seconds": 10800,
+  "usage_remaining_seconds": 9161,
+  "usage_period": {
+   "start_time": "2026-10-25T13:54:22.424Z",
+   "end_time": "2027-10-25T13:54:22.424Z"
+  },
+  "read_ET": "2026-12-11 08:57:42 PM ET"
+ },
+ "remaining_before_s": 9225,
+ "remaining_after_s": 9161,
+ "submitted_ET": "2026-12-11 08:56:11 PM ET",
+ "result_back_ET": "2026-12-11 08:58:08 PM ET",
+ "calibration_before": "2026-12-11 20:43:37-05:00",
+ "pre_submit_reads": [
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00"
+ ],
+ "post_result_reads": [
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00",
+  "2026-12-11 20:43:37-05:00"
+ ],
+ "post_values_equal": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "calibration_after_newest": "2026-12-11 20:43:37-05:00",
+ "spans_more_than_one_calibration": false,
+ "guard_file": {
+  "name": "guard_output_2026-12-11_205537ET.json",
+  "sha256": "679247d7ec216ca11a607f7c7b83d58d29af66ccb941e08fab443959b11255cd"
+ },
+ "pre_cal_file": "calibration_pre_submit_2026-12-11_205611ET.json",
+ "post_cal_file": "calibration_post_result_2026-12-11_205808ET.json"
+}

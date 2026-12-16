@@ -1,0 +1,237 @@
+{
+ "attribution": "Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026.",
+ "affiliation_contact": "Affiliation: Eternity Aion Inc. Contact: support@eternityqai.com.",
+ "status_label": "Verified in simulation on three independent simulators, with AI assistance. Not yet independently replicated. Nothing was run on hardware.",
+ "python_version": "3.13.5",
+ "numpy_version": "2.5.5",
+ "qiskit_version": "2.5.2",
+ "qiskit_available": true,
+ "bundled_factor21_sha256": "1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068",
+ "bundled_A1_json_sha256": "0fd74ae8fbbd88b981df155eab92ee145431cdf17641174cd60947db6d6709c7",
+ "nct_compile_keeps_every_ccx": true,
+ "numpy_block_42": {
+  "a1_dec1_block_true_ccx.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 0.0,
+   "max_relative_phase_dev_all42": 0.0,
+   "control_off_on_phase_disagree": false,
+   "const": 4
+  },
+  "rtof_x4_block.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 6.661338147750939e-16,
+   "control_off_on_phase_disagree": false,
+   "const": 4
+  },
+  "rtof_x4_block_decomposed.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 7.438494264988549e-15,
+   "max_relative_phase_dev_all42": 3.3416394608833752e-15,
+   "control_off_on_phase_disagree": false,
+   "const": 4
+  },
+  "rtof_x16_block.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 8.881784197001252e-16,
+   "control_off_on_phase_disagree": false,
+   "const": 16
+  },
+  "rtof_x16_block_decomposed.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 7.66053886991358e-15,
+   "max_relative_phase_dev_all42": 3.46130640905764e-15,
+   "control_off_on_phase_disagree": false,
+   "const": 16
+  }
+ },
+ "qiskit_block_42": {
+  "a1_dec1_block_true_ccx.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 0.0,
+   "max_relative_phase_dev_all42": 0.0,
+   "control_off_on_phase_disagree": false,
+   "const": 4
+  },
+  "rtof_x4_block.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 7.771561172376096e-16,
+   "max_relative_phase_dev_all42": 6.661338147750939e-16,
+   "control_off_on_phase_disagree": false,
+   "const": 4
+  },
+  "rtof_x4_block_decomposed.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 1.5987211554602254e-14,
+   "max_relative_phase_dev_all42": 3.774758283725532e-15,
+   "control_off_on_phase_disagree": false,
+   "const": 4
+  },
+  "rtof_x16_block.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 8.881784197001252e-16,
+   "control_off_on_phase_disagree": false,
+   "const": 16
+  },
+  "rtof_x16_block_decomposed.qasm": {
+   "exact_on_42": true,
+   "max_amplitude_loss": 1.6542323066914832e-14,
+   "max_relative_phase_dev_all42": 4.773959005888173e-15,
+   "control_off_on_phase_disagree": false,
+   "const": 16
+  }
+ },
+ "all_blocks_exact_numpy": true,
+ "all_blocks_exact_qiskit": true,
+ "full_vs_gidney_numpy": {
+  "max_abs_diff_per_outcome": 1.9290125052862095e-14,
+  "total_variation_distance": 5.79671918714904e-14,
+  "ours_l1": 0.9999999999998805,
+  "gidney_l1": 0.9999999999999964,
+  "matches": true
+ },
+ "full_vs_gidney_qiskit": {
+  "max_abs_diff_per_outcome": 4.3021142204224816e-14,
+  "total_variation_distance": 1.2965052028913034e-13,
+  "ours_l1": 0.9999999999997372,
+  "gidney_l1": 0.9999999999999967,
+  "matches": true
+ },
+ "two_qubit_count": {
+  "quantum_2q": 2171,
+  "cx": 2171,
+  "confirms_2171": true,
+  "per_block": [
+   {
+    "k": 0,
+    "kind": "x2",
+    "cx": 2,
+    "quantum_2q": 2
+   },
+   {
+    "k": 1,
+    "kind": "x4",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 2,
+    "kind": "x16",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 3,
+    "kind": "x4",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 4,
+    "kind": "x16",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 5,
+    "kind": "x4",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 6,
+    "kind": "x16",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 7,
+    "kind": "x4",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 8,
+    "kind": "x16",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": 9,
+    "kind": "x4",
+    "cx": 241,
+    "quantum_2q": 241
+   },
+   {
+    "k": null,
+    "kind": "iqft",
+    "cx": 0,
+    "quantum_2q": 0
+   }
+  ]
+ },
+ "independent_check": {
+  "present": true,
+  "sha256": "47bc47878c8f9a6a52d882ad511c97b5e5342baacaa83afc85cf7f18f472ae6f",
+  "sha256_ok": true,
+  "ran": true,
+  "returncode": 0,
+  "passed": true,
+  "wall_s": 1.188,
+  "result_line": "RESULT: all checks passed",
+  "checks": [
+   {
+    "passed": true,
+    "name": "a1_dec1_block_true_ccx.qasm",
+    "detail": "x4 on 42 points, largest deviation 0.0e+00; two-qubit gates 265"
+   },
+   {
+    "passed": true,
+    "name": "rtof_x4_block.qasm",
+    "detail": "x4 on 42 points, largest deviation 8.9e-16; two-qubit gates 241"
+   },
+   {
+    "passed": true,
+    "name": "rtof_x4_block_decomposed.qasm",
+    "detail": "x4 on 42 points, largest deviation 8.2e-15; two-qubit gates 241"
+   },
+   {
+    "passed": true,
+    "name": "rtof_x16_block.qasm",
+    "detail": "x16 on 42 points, largest deviation 8.9e-16; two-qubit gates 241"
+   },
+   {
+    "passed": true,
+    "name": "rtof_x16_block_decomposed.qasm",
+    "detail": "x16 on 42 points, largest deviation 8.4e-15; two-qubit gates 241"
+   },
+   {
+    "passed": true,
+    "name": "factor21.qasm",
+    "detail": "two-qubit gates 2405"
+   },
+   {
+    "passed": true,
+    "name": "factor21.qasm vs ideal order finding",
+    "detail": "total variation distance 1.8e-15"
+   },
+   {
+    "passed": true,
+    "name": "shor21_rtof_full_decomposed.qasm",
+    "detail": "two-qubit gates 2171; distance to Gidney 6.2e-14, to ideal 6.4e-14"
+   },
+   {
+    "passed": true,
+    "name": "shor21_rtof_full_ccx.qasm",
+    "detail": "two-qubit gates 2171; distance to Gidney 1.3e-16, to ideal 1.9e-15"
+   }
+  ],
+  "reason": null,
+  "stdout": "PASS a1_dec1_block_true_ccx.qasm: x4 on 42 points, largest deviation 0.0e+00; two-qubit gates 265\nPASS rtof_x4_block.qasm: x4 on 42 points, largest deviation 8.9e-16; two-qubit gates 241\nPASS rtof_x4_block_decomposed.qasm: x4 on 42 points, largest deviation 8.2e-15; two-qubit gates 241\nPASS rtof_x16_block.qasm: x16 on 42 points, largest deviation 8.9e-16; two-qubit gates 241\nPASS rtof_x16_block_decomposed.qasm: x16 on 42 points, largest deviation 8.4e-15; two-qubit gates 241\nPASS factor21.qasm: two-qubit gates 2405\nPASS factor21.qasm vs ideal order finding: total variation distance 1.8e-15\nPASS shor21_rtof_full_decomposed.qasm: two-qubit gates 2171; distance to Gidney 6.2e-14, to ideal 6.4e-14\nPASS shor21_rtof_full_ccx.qasm: two-qubit gates 2171; distance to Gidney 1.3e-16, to ideal 1.9e-15\n\nRESULT: all checks passed\n",
+  "stderr": ""
+ },
+ "passed": true,
+ "wall_s": 6.791
+}

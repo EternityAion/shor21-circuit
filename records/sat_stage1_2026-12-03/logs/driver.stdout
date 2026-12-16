@@ -1,0 +1,6 @@
+=== start k=0 remain=7200.0s at 2026-12-03T14:05:58.631193-05:00 ===
+k=0 status=unsat billed=0.008 cert=True proven_at_most=0
+=== start k=1 remain=7200.0s at 2026-12-03T14:05:58.725467-05:00 ===
+k=1 status=unsat billed=16.509 cert=True proven_at_most=1
+=== start k=2 remain=7183.5s at 2026-12-03T14:06:30.720770-05:00 ===
+=== start k=2 remain=7183.5s at 2026-12-03T14:08:16.552832-05:00 ===

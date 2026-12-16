@@ -1,0 +1,43 @@
+Echo test numbers recomputed from raw counts only (HARDWARE runs, Fri Dec 11, 2026)
+
+== ibm_fez  job dce7ft8m0k8s738m4b9g  84 circuits x 2048 shots  (records/hardware_2026-12-11/x4_echo_run/raw_counts_84.json)
+   sealed bands from records/stage_b_2026-12-04/X4_ECHO_PREDICTION_2026-12-04.md
+   DD on : mean return 0.026948  SE 0.000552  95% CI [0.025867, 0.028030]
+            check (a) line 0.017280 -> passed; p_other41 0.015456; delta_sig 0.011492, SE 0.000562, z 20.46 -> check (b) passed
+            c=1 / c=0 subsets 0.02281 / 0.03109; per-input range 0.0151 to 0.0420
+            sealed band 0.038 to 0.082 -> miss below the prediction
+   DD off: mean return 0.038295  SE 0.000651  95% CI [0.037020, 0.039570]
+            check (a) line 0.017577 -> passed; p_other41 0.016570; delta_sig 0.021726, SE 0.000663, z 32.77 -> check (b) passed
+            c=1 / c=0 subsets 0.02572 / 0.05087; per-input range 0.0127 to 0.1006
+            sealed band 0.036 to 0.092 -> pass
+   DD on - DD off: -0.011347  SE 0.000853  95% CI [-0.013019, -0.009675]  sealed -0.01 to 0.01 -> miss below the prediction
+   bootstrap SE (400, seed 42): 0.000558 / 0.000640 / 0.000831
+   whole test: not a full pass
+
+== ibm_kingston  job dceahtfamn1s73ar8si0  84 circuits x 2048 shots  (records/hardware_2026-12-11/x4_echo_run_kingston/raw_counts_84.json)
+   sealed bands from records/x4_echo_plan_v3_2026-12-11/X4_ECHO_PREDICTION_IBM_KINGSTON_2026-12-11.md
+   DD on : mean return 0.067371  SE 0.000854  95% CI [0.065697, 0.069045]
+            check (a) line 0.018187 -> passed; p_other41 0.015652; delta_sig 0.051719, SE 0.000869, z 59.50 -> check (b) passed
+            c=1 / c=0 subsets 0.06885 / 0.06589; per-input range 0.0522 to 0.0840
+            sealed band 0.077 to 0.152 -> miss below the prediction
+   DD off: mean return 0.096098  SE 0.000999  95% CI [0.094140, 0.098057]
+            check (a) line 0.018622 -> passed; p_other41 0.016031; delta_sig 0.080067, SE 0.001018, z 78.68 -> check (b) passed
+            c=1 / c=0 subsets 0.07592 / 0.11628; per-input range 0.0571 to 0.1772
+            sealed band 0.069 to 0.166 -> pass
+   DD on - DD off: -0.028727  SE 0.001314  95% CI [-0.031304, -0.026151]  sealed -0.014 to 0.02 -> miss below the prediction
+   bootstrap SE (400, seed 42): 0.000834 / 0.000934 / 0.001241
+   whole test: not a full pass
+
+== ibm_marrakesh  job dceajft97ukc738s9740  84 circuits x 2048 shots  (records/hardware_2026-12-11/x4_echo_run_marrakesh/raw_counts_84.json)
+   sealed bands from records/x4_echo_plan_v3_2026-12-11/X4_ECHO_PREDICTION_IBM_MARRAKESH_2026-12-11.md
+   DD on : mean return 0.062105  SE 0.000822  95% CI [0.060494, 0.063716]
+            check (a) line 0.018091 -> passed; p_other41 0.015696; delta_sig 0.046409, SE 0.000837, z 55.48 -> check (b) passed
+            c=1 / c=0 subsets 0.05592 / 0.06829; per-input range 0.0400 to 0.0947
+            sealed band 0.031 to 0.064 -> pass
+   DD off: mean return 0.060210  SE 0.000807  95% CI [0.058629, 0.061791]
+            check (a) line 0.018045 -> passed; p_other41 0.016413; delta_sig 0.043797, SE 0.000822, z 53.31 -> check (b) passed
+            c=1 / c=0 subsets 0.04290 / 0.07752; per-input range 0.0293 to 0.1294
+            sealed band 0.029 to 0.072 -> pass
+   DD on - DD off: +0.001895  SE 0.001152  95% CI [-0.000362, +0.004152]  sealed -0.007 to 0.01 -> pass
+   bootstrap SE (400, seed 42): 0.000823 / 0.000776 / 0.001140
+   whole test: pass

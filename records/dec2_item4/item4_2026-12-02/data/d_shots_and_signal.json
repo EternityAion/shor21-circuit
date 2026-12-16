@@ -1,0 +1,185 @@
+{
+ "doc": "Item 4 part D (MODELED).\nD1: same-compilation comparison. Fired shots (5 sigma, B=50, Student t, rho=0.2, 90% power, formula of\n    research/shor21_2026-12-01/code/s35_lab_standard_shots.py, unchanged) for A2 (1,910) and Gidney's own block compiled\n    the same way (1,928), Helios central s=1/6. Gidney rp lobes from s5run/ (Dec 2), A2 from Nov 30 data.\nD2: flower / no-flower signal model per platform: gate-only success P0 = prod(1-e_i); lobe = P0*0.31884 + (1-P0)*14/1024\n    (white error branch; conservative vs the S5 Pauli model). Kept shots per arm, one run, 5 sigma one-sided vs 14/1024,\n    90% power (matched controls need more; see S3).",
+ "D1": {
+  "A2 (1,910)": {
+   "n2q": 1910.0,
+   "lobe_b2": 0.12619567147404348,
+   "lobe_b4": 0.026166342101098874,
+   "P_no_leak": 0.09363041515927469,
+   "two_runs": {
+    "crit": 5.746776797109349,
+    "kept_per_arm_per_run": 717.2377684529829,
+    "fired_per_run": 16037.852703949953,
+    "fired_total": 32075.705407899906
+   },
+   "one_run": {
+    "crit": 5.746776797109349,
+    "kept_per_arm_per_run": 717.2377684529829,
+    "fired_per_run": 16037.852703949953,
+    "fired_total": 16037.852703949953
+   }
+  },
+  "Gidney same compile (1,928)": {
+   "n2q": 1928.0,
+   "lobe_b2": 0.1262853645309217,
+   "lobe_b4": 0.022285492095293416,
+   "P_no_leak": 0.09156373424982804,
+   "two_runs": {
+    "crit": 5.746776797109349,
+    "kept_per_arm_per_run": 642.0044705637829,
+    "fired_per_run": 14665.12128255616,
+    "fired_total": 29330.24256511232
+   },
+   "one_run": {
+    "crit": 5.746776797109349,
+    "kept_per_arm_per_run": 642.0044705637829,
+    "fired_per_run": 14665.12128255616,
+    "fired_total": 14665.12128255616
+   }
+  }
+ },
+ "D2": [
+  {
+   "platform": "IBM ibm_fez, no flower possible",
+   "terms": [
+    {
+     "count": 4592,
+     "error": 0.00226
+    }
+   ],
+   "P0_gate_only": 3.0748641352158404e-05,
+   "lobe": 0.01368125845848559,
+   "kept_per_arm_5sigma_vs_random": 6043902323.229358,
+   "note": "routed CZ count (Nov 30, FakeFez); our recorded median CZ error"
+  },
+  {
+   "platform": "IQM Garnet, no flower possible",
+   "terms": [
+    {
+     "count": 4102,
+     "error": 0.0051
+    }
+   ],
+   "P0_gate_only": 7.78440478092734e-10,
+   "lobe": 0.013671875237554039,
+   "kept_per_arm_5sigma_vs_random": 9.428845482290549e+18,
+   "note": "routed CZ count (Nov 30); our recorded CZ error"
+  },
+  {
+   "platform": "Quantinuum Helios, A2, no flower (no native multi-qubit gate)",
+   "terms": [
+    {
+     "count": 1910,
+     "error": 0.00079
+    }
+   ],
+   "P0_gate_only": 0.2210212718044357,
+   "lobe": 0.08112018611906106,
+   "kept_per_arm_5sigma_vs_random": 190.32776931147308,
+   "note": "2QRB avg infidelity 7.9e-4 (Table 2, arXiv:2511.05465); gates only, no transport/SPAM"
+  },
+  {
+   "platform": "Quantinuum Helios, Gidney same compile",
+   "terms": [
+    {
+     "count": 1928,
+     "error": 0.00079
+    }
+   ],
+   "P0_gate_only": 0.2178993653854721,
+   "lobe": 0.08016748453648594,
+   "kept_per_arm_5sigma_vs_random": 195.029960227949,
+   "note": "same"
+  },
+  {
+   "platform": "AQT IBEX Q1, ONE x4 block only (full circuit needs 15 > 12 qubits)",
+   "terms": [
+    {
+     "count": 212,
+     "error": 0.013
+    }
+   ],
+   "P0_gate_only": 0.06240743972727876,
+   "lobe": 0.03271654149976572,
+   "kept_per_arm_5sigma_vs_random": 1802.7049231283436,
+   "note": "RXX count = A2 block compile; avg 2Q error 1.3e-2 (aqt.eu IBEX Q1 spec)"
+  },
+  {
+   "platform": "Neutral atoms (Evered 2023 params), no flower: Toffoli = 6 CZ",
+   "terms": [
+    {
+     "count": 2387,
+     "error": 0.005
+    }
+   ],
+   "P0_gate_only": 6.363466176268122e-06,
+   "lobe": 0.013673816917368173,
+   "kept_per_arm_5sigma_vs_random": 141102358440.97745,
+   "note": "CZ error 0.005"
+  },
+  {
+   "platform": "Neutral atoms (Evered 2023 params), FLOWER: Toffoli = 1 native CCZ",
+   "terms": [
+    {
+     "count": 173,
+     "error": 0.005
+    },
+    {
+     "count": 369,
+     "error": 0.021
+    }
+   ],
+   "P0_gate_only": 0.00016680391682961354,
+   "lobe": 0.013722777984976743,
+   "kept_per_arm_5sigma_vs_random": 205504717.14230824,
+   "note": "CCZ error 0.021 (Evered 2023, Fig. 4d)"
+  },
+  {
+   "platform": "Neutral atoms, flower with a CCZ as good as 1 CZ (hypothetical upper bound)",
+   "terms": [
+    {
+     "count": 173,
+     "error": 0.005
+    },
+    {
+     "count": 369,
+     "error": 0.005
+    }
+   ],
+   "P0_gate_only": 0.06608604536798314,
+   "lobe": 0.033839129093769335,
+   "kept_per_arm_5sigma_vs_random": 1622.519806104563,
+   "note": "hypothetical"
+  },
+  {
+   "platform": "Helios-class errors, hypothetical GMS flower: Toffoli = 3 GMS at 2Q error",
+   "terms": [
+    {
+     "count": 1280,
+     "error": 0.00079
+    }
+   ],
+   "P0_gate_only": 0.3636368280695527,
+   "lobe": 0.12464169122513438,
+   "kept_per_arm_5sigma_vs_random": 81.8468821740775,
+   "note": "hypothetical: no cloud machine we know exposes GMS; GMS error assumed equal to 2Q error (optimistic)"
+  }
+ ],
+ "break_even": {
+  "neutral_atom_CCZ_vs_6CZ_at_0.005": 0.029627490643734378,
+  "helios_native_toffoli_vs_SW5_at_7.9e-4": 0.003943763928442645,
+  "helios_native_toffoli_vs_rp_pair_avg": 0.0040781540777963254,
+  "ibm_toffoli_6cz_at_2.26e-3": 0.013483616472560134
+ },
+ "B2_x4_MCT_decomposed_cx": {
+  "mct_gates": 39,
+  "hist": {
+   "2": 12,
+   "3": 9,
+   "4": 12,
+   "5": 6
+  },
+  "cx_if_decomposed": 1134,
+  "vs_A1_block_cx6": 265
+ }
+}

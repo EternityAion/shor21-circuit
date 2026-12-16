@@ -1,0 +1,19 @@
+{
+ "note": "READ-ONLY svc.usage(); no job submitted",
+ "read_ET": "2026-12-11 12:58:36 PM ET",
+ "usage": {
+  "usage_consumed_seconds": 1453,
+  "usage_limit_seconds": 10800,
+  "usage_remaining_seconds": 9347,
+  "usage_period": {
+   "start_time": "2026-10-25T13:54:22.424Z",
+   "end_time": "2027-10-25T13:54:22.424Z"
+  }
+ },
+ "backend_status": {
+  "operational": true,
+  "pending_jobs": 1,
+  "status_msg": "active",
+  "read_ET": "2026-12-11 12:58:36 PM ET"
+ }
+}

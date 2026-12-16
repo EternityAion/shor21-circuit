@@ -1,0 +1,29 @@
+{
+ "circuit": {
+  "base": 4,
+  "mode": "cx6",
+  "variant": "g"
+ },
+ "scenario": "optimistic",
+ "params": {
+  "p2": 0.0006875000000000001,
+  "leak2": 0.00024,
+  "p1": 3.7500000000000003e-05,
+  "spam": 0.00048,
+  "delta": 0.0,
+  "mem_deph_per_qubit_layer": 5e-06,
+  "mem_leak_per_qubit_layer": 2e-05,
+  "mem_per_2q": 5e-06,
+  "transport_scale_s": 0.05,
+  "heralded_leakage": true,
+  "expected_leak_events": 1.2987000000000002,
+  "P_no_leak": 0.2728863147541464,
+  "n2q_native": 2405.0
+ },
+ "trajectories_with_errors": 1050,
+ "P_no_error_event": 0.13982822842330703,
+ "lobe_mass_ideal": 1.674193636330171e-05,
+ "lobe_mass_noisy": 0.02041652681387222,
+ "lobe_mass_error_branch": 0.023732685137005837,
+ "seconds": 90.49988007545471
+}

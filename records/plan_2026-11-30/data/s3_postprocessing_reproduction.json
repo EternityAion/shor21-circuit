@@ -1,0 +1,20 @@
+{
+ "definition_factors": "CF expansion of y/1024; every convergent denominator r<21 is tried; success if any even r gives a nontrivial gcd(2^(r/2)+-1,21)",
+ "definition_order_brief": "some convergent denominator r<21 satisfies 2^r = 1 mod 21 (r in {6,12,18}: a verified multiple of the order)",
+ "definition_order_strict": "some convergent denominator equals exactly 6",
+ "random": {
+  "factors_found": 0.7490234375,
+  "order_multiple_verified": 0.14453125,
+  "order_exactly_6": 0.078125
+ },
+ "perfect_qc_base2": {
+  "factors_found": 0.5776217037615691,
+  "order_multiple_verified": 0.330942604369951,
+  "order_exactly_6": 0.3307486850488443
+ },
+ "base4_ideal": {
+  "factors_found": 0.15747526365253017,
+  "order_multiple_verified": 0.0003286197991738627,
+  "order_exactly_6": 9.301736542255348e-05
+ }
+}

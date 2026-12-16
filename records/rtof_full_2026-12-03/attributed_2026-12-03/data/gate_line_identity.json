@@ -1,0 +1,78 @@
+{
+ "attribution": "Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026.",
+ "status_label": "verified in simulation (Eternity Lab, independent simulators); not externally checked",
+ "all_gate_or_body_lines_identical": true,
+ "files": [
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/a1_dec1_block_true_ccx.qasm",
+   "source_sha256": "37c0fb77cde0b95a0fe117eecd8f3f2d59e11910c98be8de875f9a2e6c3b9a1a",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/a1_dec1_block_true_ccx.qasm",
+   "dest_sha256": "58b88340310ffce09732552424b1ec00a9f0eaff4e2590cb19bc73008b4fd63b",
+   "non_comment_lines_identical": true,
+   "n_non_comment_src": 76,
+   "n_non_comment_dst": 76
+  },
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x4_block.qasm",
+   "source_sha256": "63c8ae2cacb8bf8766aa97dca10e4d07c4dba459b59d9694b9a20d7a43d45b3e",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x4_block.qasm",
+   "dest_sha256": "6c75532f40c283a4d229f46960c84f9a051f4d2c5855d47532087144629a86b6",
+   "non_comment_lines_identical": true,
+   "n_non_comment_src": 124,
+   "n_non_comment_dst": 124
+  },
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x4_block_decomposed.qasm",
+   "source_sha256": "53dbccd2bb000dac752b5e8c4d41ed0c48de886f3a8c304c33fbd3ad32795b8e",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x4_block_decomposed.qasm",
+   "dest_sha256": "33fb3e2d7098abc9c61f2d6593e3bb69adf6129778e18fb505078253cfad4490",
+   "non_comment_lines_identical": true,
+   "n_non_comment_src": 586,
+   "n_non_comment_dst": 586
+  },
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x16_block.qasm",
+   "source_sha256": "4432460b165527838048c9faa8ad07c101bfd923dd8b27e0ca93bc5528923b49",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x16_block.qasm",
+   "dest_sha256": "d904e742595dce5da2294bd4f62c762c44d0ddb5e0721c9c3500f4c226569d88",
+   "non_comment_lines_identical": true,
+   "n_non_comment_src": 124,
+   "n_non_comment_dst": 124
+  },
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/rtof_x16_block_decomposed.qasm",
+   "source_sha256": "088e959be0b7d0bb87f25e5c5f5c773ac9acf76114df4a5804fc3fbb1ecad945",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x16_block_decomposed.qasm",
+   "dest_sha256": "b1127e0a0bdf95249535291bcec137faee6911606def8c310f7dcce940bf6b1e",
+   "non_comment_lines_identical": true,
+   "n_non_comment_src": 586,
+   "n_non_comment_dst": 586
+  },
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/shor21_rtof_full_decomposed.qasm",
+   "source_sha256": "43c6ce6cc296cc0487a0c3d10f5aa89a2b1d2d0f7de38a4a7bdce1af1a6b2d61",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/shor21_rtof_full_decomposed.qasm",
+   "dest_sha256": "f696fa31ba88d48709b0f31cab2e1eb2e26c07a9317014b95553a8fc371d4174",
+   "non_comment_lines_identical": true,
+   "n_non_comment_src": 5307,
+   "n_non_comment_dst": 5307
+  },
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/shor21_rtof_full_ccx.qasm",
+   "source_sha256": "33176f5711087a9bc2dd2129adcf1462ab4bfc369bd0c7f9ddcde2cc03eaa0c3",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/shor21_rtof_full_ccx.qasm",
+   "dest_sha256": "e8134f73de27e0a90fccb9e848138d8af84d38c8a2ffcd456616365f2930e956",
+   "non_comment_lines_identical": true,
+   "n_non_comment_src": 1149,
+   "n_non_comment_dst": 1149
+  },
+  {
+   "source": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/UNDO_PAIRS.md",
+   "source_sha256": "cbef0588fbcdfa2ed47ea01d53daa7f9b029a367d8608ce6bd477527f6446498",
+   "dest": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/UNDO_PAIRS.md",
+   "dest_sha256": "ec6ce89e5e27633a777232bd8730ff68e4baf8b71bd4dfedd5d0fbea83683d2e",
+   "original_body_is_suffix": true,
+   "kind": "markdown"
+  }
+ ]
+}

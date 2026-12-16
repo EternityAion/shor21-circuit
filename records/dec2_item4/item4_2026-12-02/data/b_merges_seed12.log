@@ -1,0 +1,142 @@
+{
+ "seed": 12,
+ "seconds_per_target": 90.0,
+ "a1_source_sha256": "0fd74ae8fbbd88b981df155eab92ee145431cdf17641174cd60947db6d6709c7",
+ "B1": {
+  "ccx": {
+   "gates": 41,
+   "after_merge": 41,
+   "group_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "cx": {
+   "gates": 19,
+   "after_merge": 19,
+   "group_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "B2_block_x4": {
+  "trials": 296392,
+  "gates": 38,
+  "controls_histogram": {
+   "2": 11,
+   "3": 9,
+   "4": 12,
+   "5": 6
+  }
+ },
+ "B2_block_x16": {
+  "trials": 223944,
+  "gates": 38,
+  "controls_histogram": {
+   "2": 11,
+   "3": 14,
+   "4": 13
+  }
+ },
+ "B3_join x4|x16 (Gidney join)": {
+  "trials": 68017,
+  "gates": 115,
+  "controls_histogram": {
+   "2": 19,
+   "3": 23,
+   "4": 42,
+   "5": 25,
+   "6": 6
+  }
+ },
+ "B3_join x16|x4 (Gidney join)": {
+  "trials": 66259,
+  "gates": 118,
+  "controls_histogram": {
+   "2": 19,
+   "3": 23,
+   "4": 39,
+   "5": 29,
+   "6": 8
+  }
+ },
+ "B3_join x4|x4 (swap test)": {
+  "trials": 18606,
+  "gates": 102,
+  "controls_histogram": {
+   "2": 20,
+   "3": 18,
+   "4": 35,
+   "5": 23,
+   "6": 6
+  }
+ },
+ "B3_join x16|x16 (swap test)": {
+  "trials": 57740,
+  "gates": 111,
+  "controls_histogram": {
+   "2": 18,
+   "3": 24,
+   "4": 38,
+   "5": 25,
+   "6": 6
+  }
+ }
+}

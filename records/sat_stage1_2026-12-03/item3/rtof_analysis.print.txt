@@ -1,0 +1,101 @@
+{
+  "gidney": {
+    "name": "gidney_x4_41T_21CX",
+    "cx": 21,
+    "n_case_a": 6,
+    "n_case_b": 0,
+    "n_rtof": 6,
+    "case_a_exact": true,
+    "combined_exact": true,
+    "block_2q": 249,
+    "full_2q": 2243,
+    "saved_vs_2405": 162,
+    "a_pairs": [
+      [
+        41,
+        49,
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      [
+        57,
+        59,
+        [
+          3,
+          2,
+          5
+        ]
+      ],
+      [
+        66,
+        68,
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    ],
+    "b_gates": []
+  },
+  "A1": {
+    "name": "A1_dec1_41T_19CX",
+    "cx": 19,
+    "n_case_a": 8,
+    "n_case_b": 0,
+    "n_rtof": 8,
+    "case_a_exact": true,
+    "combined_exact": true,
+    "block_2q": 241,
+    "full_2q": 2171,
+    "saved_vs_2405": 234,
+    "a_pairs": [
+      [
+        13,
+        16,
+        [
+          2,
+          0,
+          4
+        ]
+      ],
+      [
+        39,
+        48,
+        [
+          5,
+          1,
+          3
+        ]
+      ],
+      [
+        56,
+        58,
+        [
+          3,
+          2,
+          5
+        ]
+      ],
+      [
+        64,
+        66,
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    ],
+    "b_gates": []
+  },
+  "post_mentions_rtof": false,
+  "quotes": {
+    "six_entangling_per_toffoli": "://en.wikipedia.org/wiki/Toffoli_gate#/media/File:Qcircuit_ToffolifromCNOT.svg\">each decompose into 6 two-qubit entangling gates. So there\u2019s a total of 21 entangling gates in this circuit. Now, for comparison, here is a circuit for factoring 21. Sorry for rotating it, but I couldn\u2019t get it to fit otherwise. Try cou",
+    "191_and_369_imply_2405": "ou\u2019re inclined to do so.) In case you lost count: this circuit has 191 cnot gates and 369 Toffoli gates, implying a total of 2405 entangling gates. That\u2019s 115x more entangling gates than the factoring-15 circuit. The factoring-21 circuit is more than one hundred times more expensive than the factoring-15 circuit. When I",
+    "best_41_toffolis": "15. Third, the multiplication by 4 and 16 can\u2019t be implemented with two CSWAPs. The best conditionally-multiply-by-4-mod-21 circuit that I know is the one being used in the diagram above, and it uses 41 Toffolis. These more expensive multiplications add a final bonus ~20x cost blowup vs factoring 15. (Aside: multiplication by 16"
+  }
+}

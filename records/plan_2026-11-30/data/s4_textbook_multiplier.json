@@ -1,0 +1,45 @@
+{
+ "construction": "textbook controlled modular multiplier: out-of-place y+=c*a*x mod N via 5 controlled modular constant additions (each 5 Cuccaro adders), controlled swap, uncompute with a^-1 (extended Euclid)",
+ "results": {
+  "4": {
+   "counts": {
+    "x": 80,
+    "cx": 1374,
+    "ccx": 625
+   },
+   "lines": 21,
+   "ancillas_clean": 15,
+   "verified_all_21_inputs_ctrl01_clean_ancillas": true
+  },
+  "16": {
+   "counts": {
+    "x": 80,
+    "cx": 1374,
+    "ccx": 625
+   },
+   "lines": 21,
+   "ancillas_clean": 15,
+   "verified_all_21_inputs_ctrl01_clean_ancillas": true
+  },
+  "2": {
+   "counts": {
+    "x": 80,
+    "cx": 1374,
+    "ccx": 625
+   },
+   "lines": 21,
+   "ancillas_clean": 15,
+   "verified_all_21_inputs_ctrl01_clean_ancillas": true
+  },
+  "5": {
+   "counts": {
+    "x": 80,
+    "cx": 1422,
+    "ccx": 625
+   },
+   "lines": 21,
+   "ancillas_clean": 15,
+   "verified_all_21_inputs_ctrl01_clean_ancillas": true
+  }
+ }
+}

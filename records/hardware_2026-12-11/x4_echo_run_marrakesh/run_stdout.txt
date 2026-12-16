@@ -1,0 +1,2 @@
+2026-12-11T20:56:15.427557-05:00 x4 echo HW plain job dceajft97ukc738s9740 submitted r0=9225
+2026-12-11T20:58:08.553533-05:00 x4 echo DONE job=dceajft97ukc738s9740 ibm_s=64 remaining=9161 cal_before=2026-12-11 20:43:37-05:00 cal_after=2026-12-11 20:43:37-05:00

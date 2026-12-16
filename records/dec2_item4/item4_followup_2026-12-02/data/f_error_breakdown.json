@@ -1,0 +1,286 @@
+{
+ "doc": "Follow-up (Dec 2, 2026, t1158u item 1): error-source breakdown of the Helios shot need. MODELED.\nModel = Nov 30 S5 Helios model (s5_helios_noise.py, copied unchanged, sha256 6eff925f...89c4) + Dec 1 shot formula\n(s35_lab_standard_shots.py: 5 sigma, B=50, Student t, rho=0.2, 90% power, three comparisons, 2 runs).\nSources switched off one at a time:\n  mem_dephasing : transport/idle memory error, non-leakage (linear) part, 1e-4*s per qubit per 2Q step\n  leakage       : all leakage (2Q gate 2.4e-4 per gate + transport 4.0e-4*s per qubit per step) -> P(no leak)=1\n  gate_2q       : 2Q gate depolarizing part (7.9e-4 - 2.4e-4 = 5.5e-4 avg infidelity)\n  gate_1q       : 1Q gate depolarizing (2.5e-5)\n  readout       : SPAM / readout flips (4.8e-4 per measurement)\n  drift         : batch-to-batch drift rho = 0.2 in the uncertainty model -> rho = 0\n  (extra) transport_total : mem_dephasing AND transport leakage both off (gate leakage kept)\nShare = (N_full - N_without)/N_full. One-at-a-time shares are NOT additive (interactions); a normalized column is also given.\nUsage: python f_error_breakdown.py   (writes data/f_error_breakdown.json)",
+ "rows": [
+  {
+   "circuit": "A2 (1,910)",
+   "s": 0.16666666666666666,
+   "variants": {
+    "none": {
+     "lobe_b2": 0.12619567147404348,
+     "lobe_b4": 0.026166342101098874,
+     "P_no_leak": 0.09363041515927469,
+     "kept_per_arm": 717.2377684529829,
+     "fired_two_runs": 32075.705407899906,
+     "share_of_need": null
+    },
+    "mem_dephasing": {
+     "lobe_b2": 0.1631606840925268,
+     "lobe_b4": 0.015911104595647842,
+     "P_no_leak": 0.09363041515927469,
+     "kept_per_arm": 364.59731801699814,
+     "fired_two_runs": 16305.215201436027,
+     "share_of_need": 0.4916646416942018
+    },
+    "leakage": {
+     "lobe_b2": 0.12619567147404348,
+     "lobe_b4": 0.026166342101098874,
+     "P_no_leak": 1.0,
+     "kept_per_arm": 717.2377684529829,
+     "fired_two_runs": 4303.426610717897,
+     "share_of_need": 0.8658353243991943
+    },
+    "gate_2q": {
+     "lobe_b2": 0.23823098591828357,
+     "lobe_b4": 0.020446111627989982,
+     "P_no_leak": 0.09363041515927469,
+     "kept_per_arm": 220.3590957430104,
+     "fired_two_runs": 9854.71450318271,
+     "share_of_need": 0.6927670217112171
+    },
+    "gate_1q": {
+     "lobe_b2": 0.1303088906846088,
+     "lobe_b4": 0.01996617430181011,
+     "P_no_leak": 0.09363041515927469,
+     "kept_per_arm": 571.4049121044892,
+     "fired_two_runs": 25553.890823154565,
+     "share_of_need": 0.20332567910226185
+    },
+    "readout": {
+     "lobe_b2": 0.12660191687557937,
+     "lobe_b4": 0.02600615759608109,
+     "P_no_leak": 0.09363041515927469,
+     "kept_per_arm": 709.6962229231693,
+     "fired_two_runs": 31738.4387393357,
+     "share_of_need": 0.010514707760133682
+    },
+    "drift": {
+     "lobe_b2": 0.12619567147404348,
+     "lobe_b4": 0.026166342101098874,
+     "P_no_leak": 0.09363041515927469,
+     "kept_per_arm": 670.1863419066921,
+     "fired_two_runs": 29971.51100640389,
+     "share_of_need": 0.06560087688602403
+    },
+    "transport_total": {
+     "lobe_b2": 0.1631606840925268,
+     "lobe_b4": 0.015911104595647842,
+     "P_no_leak": 0.632294507813932,
+     "kept_per_arm": 364.59731801699814,
+     "fired_two_runs": 3035.697782977602,
+     "share_of_need": 0.9053583469366214
+    }
+   }
+  },
+  {
+   "circuit": "A2 (1,910)",
+   "s": 0.14285714285714285,
+   "variants": {
+    "none": {
+     "lobe_b2": 0.13440045349134067,
+     "lobe_b4": 0.022691319053679094,
+     "P_no_leak": 0.12300345222386971,
+     "kept_per_arm": 582.5752282747961,
+     "fired_two_runs": 20110.154608611698,
+     "share_of_need": null
+    },
+    "mem_dephasing": {
+     "lobe_b2": 0.1631606840925268,
+     "lobe_b4": 0.015911104595647842,
+     "P_no_leak": 0.12300345222386971,
+     "kept_per_arm": 364.59731801699814,
+     "fired_two_runs": 12585.685211710552,
+     "share_of_need": 0.37416268265182656
+    },
+    "leakage": {
+     "lobe_b2": 0.13440045349134067,
+     "lobe_b4": 0.022691319053679094,
+     "P_no_leak": 1.0,
+     "kept_per_arm": 582.5752282747961,
+     "fired_two_runs": 3495.4513696487766,
+     "share_of_need": 0.826184759009663
+    },
+    "gate_2q": {
+     "lobe_b2": 0.24801928134880305,
+     "lobe_b4": 0.01608395530684553,
+     "P_no_leak": 0.12300345222386971,
+     "kept_per_arm": 194.62634566464493,
+     "fired_two_runs": 6718.387106529915,
+     "share_of_need": 0.6659206636008196
+    },
+    "gate_1q": {
+     "lobe_b2": 0.132962155460952,
+     "lobe_b4": 0.020751950720983483,
+     "P_no_leak": 0.12300345222386971,
+     "kept_per_arm": 564.062474586376,
+     "fired_two_runs": 19471.10522779994,
+     "share_of_need": 0.031777447426391214
+    },
+    "readout": {
+     "lobe_b2": 0.13528956730794295,
+     "lobe_b4": 0.02266887123056875,
+     "P_no_leak": 0.12300345222386971,
+     "kept_per_arm": 575.6557219597578,
+     "fired_two_runs": 19871.297315927346,
+     "share_of_need": 0.01187744685871618
+    },
+    "drift": {
+     "lobe_b2": 0.13440045349134067,
+     "lobe_b4": 0.022691319053679094,
+     "P_no_leak": 0.12300345222386971,
+     "kept_per_arm": 548.3003038342183,
+     "fired_two_runs": 18927.004353940418,
+     "share_of_need": 0.058833473819471474
+    },
+    "transport_total": {
+     "lobe_b2": 0.1631606840925268,
+     "lobe_b4": 0.015911104595647842,
+     "P_no_leak": 0.632294507813932,
+     "kept_per_arm": 364.59731801699814,
+     "fired_two_runs": 3035.697782977602,
+     "share_of_need": 0.8490465219159661
+    }
+   }
+  },
+  {
+   "circuit": "Gidney same compile (1,928)",
+   "s": 0.16666666666666666,
+   "variants": {
+    "none": {
+     "lobe_b2": 0.1262853645309217,
+     "lobe_b4": 0.022285492095293416,
+     "P_no_leak": 0.09156373424982804,
+     "kept_per_arm": 642.0044705637829,
+     "fired_two_runs": 29330.24256511232,
+     "share_of_need": null
+    },
+    "mem_dephasing": {
+     "lobe_b2": 0.16102060799122694,
+     "lobe_b4": 0.01566345810678106,
+     "P_no_leak": 0.09156373424982804,
+     "kept_per_arm": 369.9964425153731,
+     "fired_two_runs": 16903.44211727164,
+     "share_of_need": 0.4236855668770393
+    },
+    "leakage": {
+     "lobe_b2": 0.1262853645309217,
+     "lobe_b4": 0.022285492095293416,
+     "P_no_leak": 1.0,
+     "kept_per_arm": 642.0044705637829,
+     "fired_two_runs": 3852.0268233826973,
+     "share_of_need": 0.868667065578087
+    },
+    "gate_2q": {
+     "lobe_b2": 0.2379354671450788,
+     "lobe_b4": 0.01989873438793415,
+     "P_no_leak": 0.09156373424982804,
+     "kept_per_arm": 219.05187103336,
+     "fired_two_runs": 10007.476281447238,
+     "share_of_need": 0.6588000846146799
+    },
+    "gate_1q": {
+     "lobe_b2": 0.12744423221434223,
+     "lobe_b4": 0.020973031160944657,
+     "P_no_leak": 0.09156373424982804,
+     "kept_per_arm": 609.4835519599354,
+     "fired_two_runs": 27844.510806494673,
+     "share_of_need": 0.050655283716776765
+    },
+    "readout": {
+     "lobe_b2": 0.12626215433618151,
+     "lobe_b4": 0.022273982523270723,
+     "P_no_leak": 0.09156373424982804,
+     "kept_per_arm": 642.0045166535604,
+     "fired_two_runs": 29330.244670743064,
+     "share_of_need": -7.179043065835867e-08
+    },
+    "drift": {
+     "lobe_b2": 0.1262853645309217,
+     "lobe_b4": 0.022285492095293416,
+     "P_no_leak": 0.09156373424982804,
+     "kept_per_arm": 603.4308157430776,
+     "fired_two_runs": 27567.98902267098,
+     "share_of_need": 0.060083156098323647
+    },
+    "transport_total": {
+     "lobe_b2": 0.16102060799122694,
+     "lobe_b4": 0.01566345810678106,
+     "P_no_leak": 0.6295688871197592,
+     "kept_per_arm": 369.9964425153731,
+     "fired_two_runs": 3090.7853087674725,
+     "share_of_need": 0.8946212155625369
+    }
+   }
+  },
+  {
+   "circuit": "Gidney same compile (1,928)",
+   "s": 0.14285714285714285,
+   "variants": {
+    "none": {
+     "lobe_b2": 0.13008668532164988,
+     "lobe_b4": 0.01799812327924825,
+     "P_no_leak": 0.12059813868814905,
+     "kept_per_arm": 543.9243961530817,
+     "fired_two_runs": 19128.737385441047,
+     "share_of_need": null
+    },
+    "mem_dephasing": {
+     "lobe_b2": 0.16102060799122694,
+     "lobe_b4": 0.01566345810678106,
+     "P_no_leak": 0.12059813868814905,
+     "kept_per_arm": 369.9964425153731,
+     "fired_two_runs": 13012.037762012978,
+     "share_of_need": 0.3197649431939774
+    },
+    "leakage": {
+     "lobe_b2": 0.13008668532164988,
+     "lobe_b4": 0.01799812327924825,
+     "P_no_leak": 1.0,
+     "kept_per_arm": 543.9243961530817,
+     "fired_two_runs": 3263.5463769184903,
+     "share_of_need": 0.8293903925199796
+    },
+    "gate_2q": {
+     "lobe_b2": 0.2497715763759793,
+     "lobe_b4": 0.018564761643957057,
+     "P_no_leak": 0.12059813868814905,
+     "kept_per_arm": 199.2324406279279,
+     "fired_two_runs": 7006.608018294375,
+     "share_of_need": 0.6337129901931149
+    },
+    "gate_1q": {
+     "lobe_b2": 0.13508642734659454,
+     "lobe_b4": 0.020186586227583864,
+     "P_no_leak": 0.12059813868814905,
+     "kept_per_arm": 541.4101375516608,
+     "fired_two_runs": 19040.3159194325,
+     "share_of_need": 0.004622441315747442
+    },
+    "readout": {
+     "lobe_b2": 0.13047675103218578,
+     "lobe_b4": 0.017981653483651508,
+     "P_no_leak": 0.12059813868814905,
+     "kept_per_arm": 541.0817216057344,
+     "fired_two_runs": 19028.76618489725,
+     "share_of_need": 0.0052262310119791915
+    },
+    "drift": {
+     "lobe_b2": 0.13008668532164988,
+     "lobe_b4": 0.01799812327924825,
+     "P_no_leak": 0.12059813868814905,
+     "kept_per_arm": 514.4183892951602,
+     "fired_two_runs": 18091.06990725837,
+     "share_of_need": 0.05424652224942193
+    },
+    "transport_total": {
+     "lobe_b2": 0.16102060799122694,
+     "lobe_b4": 0.01566345810678106,
+     "P_no_leak": 0.6295688871197592,
+     "kept_per_arm": 369.9964425153731,
+     "fired_two_runs": 3090.7853087674725,
+     "share_of_need": 0.8384218860613414
+    }
+   }
+  }
+ ],
+ "seconds": 1743.2776849269867
+}

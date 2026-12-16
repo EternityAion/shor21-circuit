@@ -1,0 +1,152 @@
+{
+ "tag": "MEASURED (both independent simulators passed the 42-point phase checks and the full-circuit distribution check; 2q count parsed from the decomposed QASM)",
+ "file": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/qasm/shor21_rtof_full_decomposed.qasm",
+ "totals_from_parse": {
+  "cx": 2171,
+  "cp": 0,
+  "other_2q": 0,
+  "ccx": 0,
+  "if_u_classical_1q": 45,
+  "quantum_2q": 2171
+ },
+ "claimed_2171": 2171,
+ "confirms_2171": true,
+ "per_block": [
+  {
+   "header": "BLOCK k=0 const=2 nct_cx=2",
+   "k": 0,
+   "const": 2,
+   "kind": "x2",
+   "cx": 2,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 2
+  },
+  {
+   "header": "BLOCK k=1 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 1,
+   "const": 4,
+   "kind": "x4",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=2 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 2,
+   "const": 16,
+   "kind": "x16",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=3 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 3,
+   "const": 4,
+   "kind": "x4",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=4 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 4,
+   "const": 16,
+   "kind": "x16",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=5 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 5,
+   "const": 4,
+   "kind": "x4",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=6 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 6,
+   "const": 16,
+   "kind": "x16",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=7 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 7,
+   "const": 4,
+   "kind": "x4",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=8 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 8,
+   "const": 16,
+   "kind": "x16",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "BLOCK k=9 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+   "k": 9,
+   "const": 4,
+   "kind": "x4",
+   "cx": 241,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 0,
+   "quantum_2q": 241
+  },
+  {
+   "header": "iqft",
+   "k": null,
+   "const": null,
+   "kind": "iqft",
+   "cx": 0,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 45,
+   "quantum_2q": 0
+  }
+ ],
+ "sum_of_block_quantum_2q": 2171,
+ "iqft_quantum_2q": 0,
+ "iqft_classical_feedforward_U": 45,
+ "note": "2,171 is 2 + 9*(19 + 3*8 + 6*33) under Gidney's convention: semiclassical IQFT uses mid-circuit measure + 1q U, which are not quantum two-qubit gates. A deferred-measurement rewrite would add 45 CP gates and would not equal 2,171."
+}

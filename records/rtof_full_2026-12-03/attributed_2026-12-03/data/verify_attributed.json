@@ -1,0 +1,325 @@
+{
+ "attribution": "Circuit and block: Eternity Aion Quantum Lab (Sterling Delano, founder), Dec 3, 2026.",
+ "status_label": "verified in simulation (Eternity Lab, independent simulators); not externally checked",
+ "gidney_qasm": "/workspace/eternity-qjr/research/shor21_plan_2026-11-30/sources/factor21.qasm",
+ "gidney_sha256": "1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068",
+ "numpy_version": "2.5.5",
+ "qiskit_version": "2.5.2",
+ "fixed_nct_compile_block": {
+  "n_ops": 68,
+  "ccx": 41,
+  "cx": 19,
+  "x": 8,
+  "ry": 0,
+  "h": 0,
+  "matches_68_nct": true
+ },
+ "numpy_block_42": {
+  "a1_dec1_block_true_ccx.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/a1_dec1_block_true_ccx.qasm",
+   "const": 4,
+   "max_amplitude_loss": 0.0,
+   "max_relative_phase_dev_all42": 0.0,
+   "phase_spread_control_off": 0.0,
+   "phase_spread_control_on": 0.0,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x4_block.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x4_block.qasm",
+   "const": 4,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 6.661338147750939e-16,
+   "phase_spread_control_off": 7.771561172376096e-16,
+   "phase_spread_control_on": 8.881784197001252e-16,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x4_block_decomposed.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x4_block_decomposed.qasm",
+   "const": 4,
+   "max_amplitude_loss": 7.438494264988549e-15,
+   "max_relative_phase_dev_all42": 3.3416394608833752e-15,
+   "phase_spread_control_off": 1.6807281802948787e-15,
+   "phase_spread_control_on": 3.41753241282357e-15,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x16_block.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x16_block.qasm",
+   "const": 16,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 8.881784197001252e-16,
+   "phase_spread_control_off": 8.881784197001252e-16,
+   "phase_spread_control_on": 7.771561172376096e-16,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  },
+  "rtof_x16_block_decomposed.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x16_block_decomposed.qasm",
+   "const": 16,
+   "max_amplitude_loss": 7.66053886991358e-15,
+   "max_relative_phase_dev_all42": 3.46130640905764e-15,
+   "phase_spread_control_off": 2.6469822714247505e-15,
+   "phase_spread_control_on": 3.3758615262324557e-15,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42
+  }
+ },
+ "qiskit_block_42": {
+  "a1_dec1_block_true_ccx.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/a1_dec1_block_true_ccx.qasm",
+   "const": 4,
+   "max_amplitude_loss": 0.0,
+   "max_relative_phase_dev_all42": 0.0,
+   "phase_spread_control_off": 0.0,
+   "phase_spread_control_on": 0.0,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42,
+   "engine": "qiskit.quantum_info.Operator"
+  },
+  "rtof_x4_block.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x4_block.qasm",
+   "const": 4,
+   "max_amplitude_loss": 7.771561172376096e-16,
+   "max_relative_phase_dev_all42": 6.661338147750939e-16,
+   "phase_spread_control_off": 7.771561172376096e-16,
+   "phase_spread_control_on": 7.771561172376096e-16,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42,
+   "engine": "qiskit.quantum_info.Operator"
+  },
+  "rtof_x4_block_decomposed.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x4_block_decomposed.qasm",
+   "const": 4,
+   "max_amplitude_loss": 1.5987211554602254e-14,
+   "max_relative_phase_dev_all42": 3.774758283725532e-15,
+   "phase_spread_control_off": 3.1086244689504383e-15,
+   "phase_spread_control_on": 2.220446049250313e-15,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42,
+   "engine": "qiskit.quantum_info.Operator"
+  },
+  "rtof_x16_block.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x16_block.qasm",
+   "const": 16,
+   "max_amplitude_loss": 8.881784197001252e-16,
+   "max_relative_phase_dev_all42": 8.881784197001252e-16,
+   "phase_spread_control_off": 7.771561172376096e-16,
+   "phase_spread_control_on": 8.881784197001252e-16,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42,
+   "engine": "qiskit.quantum_info.Operator"
+  },
+  "rtof_x16_block_decomposed.qasm": {
+   "qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/rtof_x16_block_decomposed.qasm",
+   "const": 16,
+   "max_amplitude_loss": 1.6542323066914832e-14,
+   "max_relative_phase_dev_all42": 4.773959005888173e-15,
+   "phase_spread_control_off": 3.9968028886505635e-15,
+   "phase_spread_control_on": 2.3314683517128287e-15,
+   "control_off_on_phase_disagree": false,
+   "helpers": "none (6-line block; control restored in the 42 targets)",
+   "exact_on_42": true,
+   "n_points": 42,
+   "engine": "qiskit.quantum_info.Operator"
+  }
+ },
+ "all_blocks_exact_numpy": true,
+ "all_blocks_exact_qiskit": true,
+ "full_distribution": {
+  "ours_qasm": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/shor21_rtof_full_decomposed.qasm",
+  "ours_sha256": "f696fa31ba88d48709b0f31cab2e1eb2e26c07a9317014b95553a8fc371d4174",
+  "index": "sum m_exp_i * 2^i",
+  "numpy_vs_gidney": {
+   "max_abs_diff_per_outcome": 1.9290125052862095e-14,
+   "total_variation_distance": 5.79671918714904e-14,
+   "ours_l1": 0.9999999999998805,
+   "gidney_l1": 0.9999999999999964,
+   "matches": true
+  },
+  "qiskit_vs_gidney": {
+   "max_abs_diff_per_outcome": 4.3021142204224816e-14,
+   "total_variation_distance": 1.2965052028913034e-13,
+   "ours_l1": 0.9999999999997372,
+   "gidney_l1": 0.9999999999999967,
+   "matches": true
+  },
+  "numpy_vs_qiskit_ours": {
+   "max_abs_diff_per_outcome": 2.373101715136272e-14,
+   "total_variation_distance": 7.160046381968476e-14,
+   "ours_l1": 0.9999999999998805,
+   "gidney_l1": 0.9999999999997372,
+   "matches": true
+  }
+ },
+ "two_qubit_count": {
+  "file": "/workspace/eternity-qjr/research/shor21_2026-12-01/rtof_full_2026-12-03/attributed_2026-12-03/qasm/shor21_rtof_full_decomposed.qasm",
+  "totals_from_parse": {
+   "cx": 2171,
+   "cp": 0,
+   "other_2q": 0,
+   "ccx": 0,
+   "if_u_classical_1q": 45,
+   "quantum_2q": 2171
+  },
+  "confirms_2171": true,
+  "per_block": [
+   {
+    "header": "BLOCK k=0 const=2 nct_cx=2",
+    "k": 0,
+    "const": 2,
+    "kind": "x2",
+    "cx": 2,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 2
+   },
+   {
+    "header": "BLOCK k=1 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 1,
+    "const": 4,
+    "kind": "x4",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=2 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 2,
+    "const": 16,
+    "kind": "x16",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=3 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 3,
+    "const": 4,
+    "kind": "x4",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=4 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 4,
+    "const": 16,
+    "kind": "x16",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=5 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 5,
+    "const": 4,
+    "kind": "x4",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=6 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 6,
+    "const": 16,
+    "kind": "x16",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=7 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 7,
+    "const": 4,
+    "kind": "x4",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=8 const=16 kind=x16 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 8,
+    "const": 16,
+    "kind": "x16",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "BLOCK k=9 const=4 kind=x4 mode=rtof_decomp n_nct=68 n_pairs=4",
+    "k": 9,
+    "const": 4,
+    "kind": "x4",
+    "cx": 241,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 0,
+    "quantum_2q": 241
+   },
+   {
+    "header": "iqft",
+    "k": null,
+    "const": null,
+    "kind": "iqft",
+    "cx": 0,
+    "cp": 0,
+    "other_2q": 0,
+    "ccx": 0,
+    "if_u_classical_1q": 45,
+    "quantum_2q": 0
+   }
+  ],
+  "sum_of_block_quantum_2q": 2171,
+  "iqft_quantum_2q": 0,
+  "iqft_classical_feedforward_U": 45
+ },
+ "wall_s": 5.587,
+ "both_checks_passed": true
+}

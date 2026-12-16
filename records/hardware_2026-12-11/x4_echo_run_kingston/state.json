@@ -1,0 +1,21 @@
+{
+ "status": "DONE",
+ "r0": 9287,
+ "usage_before": {
+  "usage_consumed_seconds": 1513,
+  "usage_limit_seconds": 10800,
+  "usage_remaining_seconds": 9287,
+  "usage_period": {
+   "start_time": "2026-10-25T13:54:22.424Z",
+   "end_time": "2027-10-25T13:54:22.424Z"
+  },
+  "read_ET": "2026-12-11 08:52:50 PM ET"
+ },
+ "guard_file": "guard_output_2026-12-11_205208ET.json",
+ "guard_sha": "8095706f8a0d532b3018426bdaf322be26ed75b02a36d4a0f1ef82eaffa10953",
+ "pre_cal_file": "calibration_pre_submit_2026-12-11_205250ET.json",
+ "submitted_ET": "2026-12-11 08:52:50 PM ET",
+ "jid": "dceahtfamn1s73ar8si0",
+ "ibm_seconds": 62,
+ "remaining_after": 9225
+}

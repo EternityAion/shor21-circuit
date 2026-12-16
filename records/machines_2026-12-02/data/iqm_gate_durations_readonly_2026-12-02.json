@@ -1,0 +1,114 @@
+{
+ "mode": "read-only GET",
+ "checked_at_et": "2026-12-02T19:19:42.156752-05:00",
+ "secret_version_used": "1",
+ "qpus": {
+  "garnet": {
+   "calibration_set_id": "5c36e696-011c-4162-bf8f-7178da78c713",
+   "created": "2026-12-02T02:47:06.928485Z",
+   "n_duration_fields": 64,
+   "duration_patterns": {
+    "gates.measure.constant.X.duration": {
+     "n": 19,
+     "values_unique": [
+      2.04e-07,
+      2.68e-07,
+      3.16e-07,
+      3.64e-07,
+      4.12e-07,
+      4.2e-07,
+      4.44e-07,
+      4.76e-07,
+      4.84e-07,
+      4.92e-07
+     ]
+    },
+    "gates.prx.drag_crf_sx.X.duration": {
+     "n": 19,
+     "values_unique": [
+      1.6e-08
+     ]
+    },
+    "gates.cz.slepian_crf.X__X.duration": {
+     "n": 26,
+     "values_unique": [
+      4e-08
+     ]
+    }
+   }
+  },
+  "emerald": {
+   "calibration_set_id": "8c215443-a061-4841-84fe-e61985adea43",
+   "created": "2026-12-02T05:15:50.454551Z",
+   "n_duration_fields": 196,
+   "duration_patterns": {
+    "gates.measure.constant.X.duration": {
+     "n": 54,
+     "values_unique": [
+      3.6e-07
+     ]
+    },
+    "gates.prx.drag_crf_sx.X.duration": {
+     "n": 54,
+     "values_unique": [
+      2.4e-08
+     ]
+    },
+    "gates.cz.slepian_crf.X__X.duration": {
+     "n": 86,
+     "values_unique": [
+      4e-08,
+      6e-08
+     ]
+    },
+    "gates.cz.slepian_acstarkcrf.X__X.duration": {
+     "n": 2,
+     "values_unique": [
+      4e-08
+     ]
+    }
+   }
+  },
+  "sirius": {
+   "calibration_set_id": "04dcb330-2caf-4f23-85b0-ec9bb570a2c2",
+   "created": "2026-12-02T05:48:23.245809Z",
+   "n_duration_fields": 64,
+   "duration_patterns": {
+    "gates.measure.constant.X.duration": {
+     "n": 16,
+     "values_unique": [
+      4e-07
+     ]
+    },
+    "gates.prx.drag_crf.X.duration": {
+     "n": 16,
+     "values_unique": [
+      4e-08
+     ]
+    },
+    "gates.cz.crf_crf.X__X.duration": {
+     "n": 14,
+     "values_unique": [
+      1.04e-07,
+      1.12e-07,
+      1.36e-07
+     ]
+    },
+    "gates.cz.tgss.X__X.duration": {
+     "n": 2,
+     "values_unique": [
+      8e-08,
+      8.000000000000001e-08
+     ]
+    },
+    "gates.move.crf_crf.X__X.duration": {
+     "n": 16,
+     "values_unique": [
+      6.4e-08,
+      8.8e-08
+     ]
+    }
+   }
+  }
+ }
+}

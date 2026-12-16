@@ -1,0 +1,678 @@
+{
+ "source": "https://algassert.com/assets/2025-08-30-why-no-factor-21/factor21.qasm",
+ "source_sha256": "1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068",
+ "gate_counts": {
+  "x": 73,
+  "h": 20,
+  "cx": 191,
+  "ccx": 369,
+  "meas": 10,
+  "cphase_ff": 45
+ },
+ "entangling_total_gidney_convention": 2405,
+ "qubits": 15,
+ "constants_base2": [
+  2,
+  4,
+  16,
+  4,
+  16,
+  4,
+  16,
+  4,
+  16,
+  4
+ ],
+ "segments": [
+  {
+   "k": 0,
+   "constant": 2,
+   "counts": {
+    "cx": 2
+   },
+   "toffoli": 0,
+   "cnot": 2,
+   "x": 0,
+   "correct_on_all_0_20_ctrl01": false,
+   "correct_on_reachable": false,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     22
+    ],
+    "22": [
+     22,
+     21
+    ],
+    "23": [
+     23,
+     20
+    ],
+    "24": [
+     24,
+     27
+    ],
+    "25": [
+     25,
+     26
+    ],
+    "26": [
+     26,
+     25
+    ],
+    "27": [
+     27,
+     24
+    ],
+    "28": [
+     28,
+     31
+    ],
+    "29": [
+     29,
+     30
+    ],
+    "30": [
+     30,
+     29
+    ],
+    "31": [
+     31,
+     28
+    ]
+   }
+  },
+  {
+   "k": 1,
+   "constant": 4,
+   "counts": {
+    "cx": 21,
+    "ccx": 41,
+    "x": 8
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     30
+    ],
+    "29": [
+     29,
+     28
+    ],
+    "30": [
+     30,
+     29
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 2,
+   "constant": 16,
+   "counts": {
+    "x": 8,
+    "ccx": 41,
+    "cx": 21
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     29
+    ],
+    "29": [
+     29,
+     30
+    ],
+    "30": [
+     30,
+     28
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 3,
+   "constant": 4,
+   "counts": {
+    "cx": 21,
+    "ccx": 41,
+    "x": 8
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     30
+    ],
+    "29": [
+     29,
+     28
+    ],
+    "30": [
+     30,
+     29
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 4,
+   "constant": 16,
+   "counts": {
+    "x": 8,
+    "ccx": 41,
+    "cx": 21
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     29
+    ],
+    "29": [
+     29,
+     30
+    ],
+    "30": [
+     30,
+     28
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 5,
+   "constant": 4,
+   "counts": {
+    "cx": 21,
+    "ccx": 41,
+    "x": 8
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     30
+    ],
+    "29": [
+     29,
+     28
+    ],
+    "30": [
+     30,
+     29
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 6,
+   "constant": 16,
+   "counts": {
+    "x": 8,
+    "ccx": 41,
+    "cx": 21
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     29
+    ],
+    "29": [
+     29,
+     30
+    ],
+    "30": [
+     30,
+     28
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 7,
+   "constant": 4,
+   "counts": {
+    "cx": 21,
+    "ccx": 41,
+    "x": 8
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     30
+    ],
+    "29": [
+     29,
+     28
+    ],
+    "30": [
+     30,
+     29
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 8,
+   "constant": 16,
+   "counts": {
+    "x": 8,
+    "ccx": 41,
+    "cx": 21
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     29
+    ],
+    "29": [
+     29,
+     30
+    ],
+    "30": [
+     30,
+     28
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  },
+  {
+   "k": 9,
+   "constant": 4,
+   "counts": {
+    "cx": 21,
+    "ccx": 41,
+    "x": 8
+   },
+   "toffoli": 41,
+   "cnot": 21,
+   "x": 8,
+   "correct_on_all_0_20_ctrl01": true,
+   "correct_on_reachable": true,
+   "control_restored": true,
+   "action_on_21_31_ctrl0_ctrl1": {
+    "21": [
+     21,
+     21
+    ],
+    "22": [
+     22,
+     22
+    ],
+    "23": [
+     23,
+     23
+    ],
+    "24": [
+     24,
+     24
+    ],
+    "25": [
+     25,
+     25
+    ],
+    "26": [
+     26,
+     26
+    ],
+    "27": [
+     27,
+     27
+    ],
+    "28": [
+     28,
+     30
+    ],
+    "29": [
+     29,
+     28
+    ],
+    "30": [
+     30,
+     29
+    ],
+    "31": [
+     31,
+     31
+    ]
+   }
+  }
+ ],
+ "first_mult_correct_inputs": [
+  1
+ ],
+ "block_relations": [
+  {
+   "k": 2,
+   "is_exact_reverse_of_k1_block": true
+  },
+  {
+   "k": 3,
+   "is_identical_to_k1_block": true
+  },
+  {
+   "k": 4,
+   "is_exact_reverse_of_k1_block": true
+  },
+  {
+   "k": 5,
+   "is_identical_to_k1_block": true
+  },
+  {
+   "k": 6,
+   "is_exact_reverse_of_k1_block": true
+  },
+  {
+   "k": 7,
+   "is_identical_to_k1_block": true
+  },
+  {
+   "k": 8,
+   "is_exact_reverse_of_k1_block": true
+  },
+  {
+   "k": 9,
+   "is_identical_to_k1_block": true
+  }
+ ],
+ "state_vector_TVD_vs_ideal_shor_g2": {
+  "direct": 0.5148320688456822,
+  "bit_reversed": 2.4594435421586064e-14,
+  "negated": 0.5148320688456707
+ }
+}

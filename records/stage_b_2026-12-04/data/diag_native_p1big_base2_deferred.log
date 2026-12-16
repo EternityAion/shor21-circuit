@@ -1,0 +1,1 @@
+{'variant': 'base2_deferred', 'ops': {'rz': 4171, 'cx': 2171, 'sx': 1190, 'x': 73, 'cp': 45, 'measure': 10}, 'native_lobe': np.float64(0.0855), 'native_se': 0.006252589463574272, 'pipeline_lobe_400traj': np.float64(0.08270743641243197)}

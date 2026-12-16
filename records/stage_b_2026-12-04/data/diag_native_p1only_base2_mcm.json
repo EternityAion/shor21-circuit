@@ -1,0 +1,1 @@
+{"variant": "base2_mcm", "ops": {"rz": 4171, "cx": 2171, "sx": 1190, "x": 73, "if_else": 45, "measure": 10}, "native_lobe": 0.278, "native_se": 0.010017884008112692, "pipeline_lobe_400traj": 0.2677697721773126}

@@ -1,0 +1,70 @@
+{
+ "gidney_x4_41T_21CX": {
+  "counts": {
+   "x": 8,
+   "cx": 21,
+   "ccx": 41
+  },
+  "perm_check": true,
+  "compilations": [
+   {
+    "mode": "cx6",
+    "native_2q": 267,
+    "rp_pairs": 0,
+    "max_amplitude_loss": 8.548717289613705e-15,
+    "max_relative_phase_deviation": 3.608231889483605e-15,
+    "exact_including_phases": true
+   },
+   {
+    "mode": "sw5",
+    "native_2q": 226,
+    "rp_pairs": 0,
+    "max_amplitude_loss": 0.0,
+    "max_relative_phase_deviation": 0.0,
+    "exact_including_phases": true
+   },
+   {
+    "mode": "rp",
+    "native_2q": 214,
+    "rp_pairs": 3,
+    "max_amplitude_loss": 7.771561172376096e-16,
+    "max_relative_phase_deviation": 4.440892098500626e-16,
+    "exact_including_phases": true
+   }
+  ]
+ },
+ "window_search_best": {
+  "counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  },
+  "perm_check": true,
+  "compilations": [
+   {
+    "mode": "cx6",
+    "native_2q": 265,
+    "rp_pairs": 0,
+    "max_amplitude_loss": 8.548717289613705e-15,
+    "max_relative_phase_deviation": 3.608231889483605e-15,
+    "exact_including_phases": true
+   },
+   {
+    "mode": "sw5",
+    "native_2q": 224,
+    "rp_pairs": 0,
+    "max_amplitude_loss": 0.0,
+    "max_relative_phase_deviation": 0.0,
+    "exact_including_phases": true
+   },
+   {
+    "mode": "rp",
+    "native_2q": 212,
+    "rp_pairs": 3,
+    "max_amplitude_loss": 7.771561172376096e-16,
+    "max_relative_phase_deviation": 4.440892098500626e-16,
+    "exact_including_phases": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "mode": "read-only",
+ "checked_at_et": "2026-12-02T19:21:24.747621-05:00",
+ "usage": {
+  "instance_id": "[removed]",
+  "plan_id": "[removed]",
+  "usage_consumed_seconds": 1112,
+  "usage_consumed_ru": 18.355874,
+  "usage_period": {
+   "start_time": "2026-10-25T13:54:22.424Z",
+   "end_time": "2027-10-25T13:54:22.424Z"
+  },
+  "usage_limit_seconds": 10800,
+  "usage_limit_ru": 180,
+  "usage_allocation_seconds": 10800,
+  "usage_allocation_ru": 180,
+  "usage_limit_reached": false,
+  "usage_remaining_seconds": 9688
+ },
+ "instances": [
+  {
+   "name": "[removed]",
+   "plan": "open",
+   "pricing_type": "free"
+  }
+ ]
+}

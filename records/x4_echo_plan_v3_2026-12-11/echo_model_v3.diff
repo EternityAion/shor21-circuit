@@ -1,0 +1,16 @@
+14,16c14,18
+< HERE=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(HERE,'..','sources')
+< FEZ=json.load(open(os.path.join(S,'heron_properties_fetched_2026-12-04.json')))['ibm_fez']
+< DUR=json.load(open(os.path.join(S,'fez_durations_fetched_2026-12-04.json')))
+---
+> HERE=os.path.dirname(os.path.abspath(__file__)); S='/workspace/eternity-qjr/research/shor21_2026-12-01/stage_b_2026-12-04/sources'
+> # v3 change (only): calibration inputs and output path come from argv: PROPS_JSON MACHINE DURATIONS_JSON OUT_JSON
+> PROPS,MACHINE,DURF,OUTF=sys.argv[1:5]
+> FEZ=json.load(open(PROPS))[MACHINE]
+> DUR=json.load(open(DURF))
+85c87,89
+<     json.dump(out,open(os.path.join(HERE,'..','data','echo_model_results.json'),'w'),indent=1,default=float)
+---
+>     assert not os.path.exists(OUTF), 'refusing to overwrite'
+>     out['machine']=MACHINE; out['props_file']=PROPS; out['durations_file']=DURF
+>     json.dump(out,open(OUTF,'w'),indent=1,default=float)

@@ -1,0 +1,107 @@
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2026
+c Armin Biere, Mathias Fleury, Nils Froleyks, Katalin Fazekas
+c Florian Pollitt, Tobias Faller, Emil Landbeck
+c JKU Linz, University of Freiburg, TU Wien
+c 
+c Version 3.1.0 e4d9bd93af444c6575a908a24da2c4130cb2a1c7
+c g++ (Debian 14.2.0-19) 14.2.0 -Wall -Wextra -O3 -DNDEBUG
+c Thu Dec 3 13:59:58 EST 2026 Linux [removed] 6.12.113+ x86_64
+c 
+c --- [ limit ] --------------------------------------------------------------
+c 
+c setting time limit to 7200 seconds real time (due to '-t 7200')
+c 
+c --- [ proof tracing ] ------------------------------------------------------
+c 
+c opening file to write '/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/k000.drat'
+c writing non-binary proof trace to '/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/k000.drat'
+c 
+c --- [ parsing input ] ------------------------------------------------------
+c 
+c reading DIMACS file from '/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/k000.cnf'
+c opening file to read '/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/cnf/k000.cnf'
+c found 'p cnf 4038 13068' header
+c parsed 13068 clauses in 0.00 seconds process time
+c 
+c --- [ options ] ------------------------------------------------------------
+c 
+c   --binary=false                 (different from default 'true')
+c   --seed=20261203                (different from default '0')
+c 
+c --- [ solving ] ------------------------------------------------------------
+c 
+c time measured in process time since initialization
+c 
+c  seconds  reduction conflicts       size tier2     variables
+c         MB    restarts   redundant    glue  trail       remaining
+c          level     rate       size/glu tier1 irredundant
+c 
+c 0  0.00  6  0 0   0  0    1    0 0.0 0 0 2 6  0% 7998 1196 30%
+c 
+c --- [ closing proof ] ------------------------------------------------------
+c 
+c DRAT proof file '/workspace/eternity-qjr/research/shor21_2026-12-01/sat_stage1_2026-12-03/proofs/k000.drat' closed
+c DRAT 4397 added clauses 39.90%
+c DRAT 6624 deleted clauses 60.10%
+c DRAT 164028 bytes (0.16 MB)
+c 
+c --- [ result ] -------------------------------------------------------------
+c 
+s UNSATISFIABLE
+c 
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time and ticks taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c       ticks  percent     rate         real   solve
+c 
+c     0.0e+00    0.00%  0.0e+00         0.00 1098.34% parse               
+c     0.0e+00    0.00%  0.0e+00         0.00    0.00% search              
+c     0.0e+00    0.00%  0.0e+00         0.00    0.00% simplify            
+c   ====================================================================
+c     6.2e+03  100.00%  2.1e+07         0.00    7.91% solve               
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c clauses:                          7998
+c conflicts:                           1     3352.06 per second               
+c decisions:                           0        0.00 per second               
+c propagations:                     2560        8.58 M   per second           
+c searches:                            1
+c ticks:                            6199       20.78 M   per second           
+c variables_original:               4038      100.00 %   vars                 
+c vars:                             4038
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 2 used 0 clauses 0.000% accumulated 0.000% tier1
+c focused glue 3 used 0 clauses 0.000% accumulated 0.000%
+c focused glue 4 used 0 clauses 0.000% accumulated 0.000%
+c focused glue 5 used 0 clauses 0.000% accumulated 0.000%
+c focused glue 6 used 0 clauses 0.000% accumulated 0.000% tier2
+c 
+c stable glue 2 used 0 clauses 0.000% accumulated 0.000% tier1
+c stable glue 3 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 4 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 5 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 6 used 0 clauses 0.000% accumulated 0.000% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         0.00    seconds
+c total real time since initialization:            0.00    seconds
+c maximum resident set size of process:            5.77    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 20

@@ -1,0 +1,30 @@
+{
+ "source": "/workspace/eternity-qjr/research/shor21_plan_2026-11-30/sources/factor21.qasm",
+ "source_sha256": "1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068",
+ "qiskit": "2.5.2",
+ "aer": "0.17.2",
+ "count_ops": {
+  "ccx": 369,
+  "cx": 191,
+  "x": 73,
+  "if_else": 45,
+  "h": 20,
+  "measure": 10
+ },
+ "shots": 20000,
+ "seed": 20261201,
+ "exp_i_is_bit_i": {
+  "TVD_vs_ideal": 0.5180040496554972,
+  "lobe_mass_emp": 0.2442,
+  "lobe_mass_ideal": 0.31883847986299596
+ },
+ "exp_i_is_bit_9-i": {
+  "TVD_vs_ideal": 0.015278379133269647,
+  "lobe_mass_emp": 0.3161,
+  "lobe_mass_ideal": 0.31883847986299596
+ },
+ "TVD_sampling_reference_mean_sd": [
+  0.018443406249838177,
+  0.0017157168858872572
+ ]
+}

@@ -1,0 +1,1 @@
+{"variant": "base2_deferred", "ops": {"rz": 4171, "cx": 2171, "sx": 1190, "x": 73, "cp": 45, "measure": 10}, "native_lobe": 0.1135, "native_se": 0.007092874946028584, "pipeline_lobe_400traj": 0.11690410115778847}

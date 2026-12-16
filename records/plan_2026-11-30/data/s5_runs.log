@@ -1,0 +1,70 @@
+== 2 cx6 g central 19:59:15
+ "P_no_error_event": 0.09176047783960886,
+ "lobe_mass_noisy": 0.1019825707743751,
+ "seconds": 86.60290694236755
+== 2 rp ws central 20:00:42
+ "P_no_error_event": 0.16400575667864498,
+ "lobe_mass_noisy": 0.12619567147404348,
+ "seconds": 26.90467929840088
+== 4 cx6 g central 20:01:09
+ "P_no_error_event": 0.09176047783960865,
+ "lobe_mass_noisy": 0.021231925313408274,
+ "seconds": 90.91661238670349
+== 4 rp ws central 20:02:40
+ "P_no_error_event": 0.1640057566786449,
+ "lobe_mass_noisy": 0.026166342101098874,
+ "seconds": 26.61331033706665
+== 2 cx6 nomult central 20:03:07
+Traceback (most recent call last):
+  File "/workspace/eternity-qjr/research/shor21_plan_2026-11-30/code/s5_helios_noise.py", line 148, in <module>
+    ops=OPS_CACHE(circ); p=scenario_params(scen,ops)
+                           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/workspace/eternity-qjr/research/shor21_plan_2026-11-30/code/s5_helios_noise.py", line 118, in scenario_params
+    base['mem_per_2q']=base['mem_deph_per_qubit_layer']*depth_layers/n2
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+ZeroDivisionError: float division by zero
+== 2 cx6 g no_memory 20:03:07
+ "P_no_error_event": 0.1674894888743607,
+ "lobe_mass_noisy": 0.13711313070820388,
+ "seconds": 89.83551716804504
+== 2 rp ws no_memory 20:04:37
+ "P_no_error_event": 0.26448639561594417,
+ "lobe_mass_noisy": 0.1631606840925268,
+ "seconds": 25.83402919769287
+== 2 cx6 g optimistic 20:05:03
+ "P_no_error_event": 0.13982822842330705,
+ "lobe_mass_noisy": 0.12196226386467263,
+ "seconds": 91.86317372322083
+== 2 rp ws optimistic 20:06:35
+ "P_no_error_event": 0.22916353697969907,
+ "lobe_mass_noisy": 0.15350117718346193,
+ "seconds": 23.91215682029724
+== 4 rp ws optimistic 20:06:59
+ "P_no_error_event": 0.22916353697969905,
+ "lobe_mass_noisy": 0.01830458786872617,
+ "seconds": 26.214893579483032
+== 2 rp ws central_coherent 20:07:25
+ "P_no_error_event": 0.16400575667864498,
+ "lobe_mass_noisy": 0.09207306883002186,
+ "seconds": 57.2918381690979
+== 2 rp ws pessimistic 20:08:22
+ "P_no_error_event": 0.015009223465705901,
+ "lobe_mass_noisy": 0.013672077922595253,
+ "seconds": 24.633732318878174
+== 2 cx6 g pessimistic 20:08:47
+ "P_no_error_event": 0.00451871052214944,
+ "lobe_mass_noisy": 0.013671880296933326,
+ "seconds": 90.81786251068115
+== 4 cx6 g no_memory 20:10:18
+ "P_no_error_event": 0.1674894888743607,
+ "lobe_mass_noisy": 0.018099432334589875,
+ "seconds": 88.30585598945618
+== 4 rp ws no_memory 20:11:46
+ "P_no_error_event": 0.26448639561594406,
+ "lobe_mass_noisy": 0.015911104595647842,
+ "seconds": 25.630520582199097
+== 4 cx6 g optimistic 20:12:12
+ "P_no_error_event": 0.13982822842330703,
+ "lobe_mass_noisy": 0.02041652681387222,
+ "seconds": 90.49988007545471
+ALLDONE

@@ -1,0 +1,12 @@
+PASS a1_dec1_block_true_ccx.qasm: x4 on 42 points, largest deviation 0.0e+00; two-qubit gates 265
+PASS rtof_x4_block.qasm: x4 on 42 points, largest deviation 8.9e-16; two-qubit gates 241
+PASS rtof_x4_block_decomposed.qasm: x4 on 42 points, largest deviation 8.2e-15; two-qubit gates 241
+PASS rtof_x16_block.qasm: x16 on 42 points, largest deviation 8.9e-16; two-qubit gates 241
+PASS rtof_x16_block_decomposed.qasm: x16 on 42 points, largest deviation 8.4e-15; two-qubit gates 241
+PASS factor21.qasm: two-qubit gates 2405
+PASS factor21.qasm vs ideal order finding: total variation distance 1.8e-15
+PASS shor21_rtof_full_decomposed.qasm: two-qubit gates 2171; distance to Gidney 6.2e-14, to ideal 6.4e-14
+PASS shor21_rtof_full_ccx.qasm: two-qubit gates 2171; distance to Gidney 1.3e-16, to ideal 1.9e-15
+
+RESULT: all checks passed
+EXIT:0

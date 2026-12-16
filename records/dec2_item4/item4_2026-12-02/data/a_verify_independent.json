@@ -1,0 +1,63 @@
+{
+ "sources": {
+  "factor21.qasm": "1349167dc4e60e4df6f4687b1e4e09550dfc2ba140076400e05a847f69739068",
+  "s4_dontcare_search_run1.json": "0fd74ae8fbbd88b981df155eab92ee145431cdf17641174cd60947db6d6709c7",
+  "s4_window_search.json": "5379c08ca39036fecf68364fdc18dfa41e990bb794f131e0cb0eb1f212f8ce3c"
+ },
+ "gidney_file_totals": {
+  "x": 73,
+  "h": 20,
+  "cx": 191,
+  "ccx": 369,
+  "meas": 10,
+  "ff": 45
+ },
+ "gidney_block": {
+  "counts": {
+   "x": 8,
+   "cx": 21,
+   "ccx": 41
+  },
+  "ok_42": true,
+  "x16_is_reverse": true
+ },
+ "A1_dec1_block": {
+  "counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  },
+  "ok_42": true,
+  "x16_is_reverse": true,
+  "same_function_as_nov30_A1_on_all_64": true,
+  "identical_gate_list_to_nov30_A1": false
+ },
+ "A1_vs_gidney_differs_on_inputs": [],
+ "whole_gidney": {
+  "qubits": 15,
+  "cnot": 191,
+  "toffoli": 369,
+  "entangling_6_per_toffoli": 2405,
+  "helios_native_2q_sw5": 2036,
+  "helios_native_2q_sw5_plus_rp_pairs": 1928
+ },
+ "whole_A1/A2": {
+  "qubits": 15,
+  "cnot": 173,
+  "toffoli": 369,
+  "entangling_6_per_toffoli": 2387,
+  "helios_native_2q_sw5": 2018,
+  "helios_native_2q_sw5_plus_rp_pairs": 1910
+ },
+ "full_15q_statevector": {
+  "gidney": {
+   "tvd_to_ideal": 2.457566241861783e-14,
+   "lobe_mass": 0.3188384798629953
+  },
+  "A1": {
+   "tvd_to_ideal": 2.457566241861783e-14,
+   "lobe_mass": 0.3188384798629953
+  }
+ },
+ "ideal_lobe_mass": 0.31883847986299596
+}

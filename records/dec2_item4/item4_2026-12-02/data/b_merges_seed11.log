@@ -1,0 +1,143 @@
+{
+ "seed": 11,
+ "seconds_per_target": 90.0,
+ "a1_source_sha256": "0fd74ae8fbbd88b981df155eab92ee145431cdf17641174cd60947db6d6709c7",
+ "B1": {
+  "ccx": {
+   "gates": 41,
+   "after_merge": 41,
+   "group_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "cx": {
+   "gates": 19,
+   "after_merge": 19,
+   "group_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "B2_block_x4": {
+  "trials": 293894,
+  "gates": 39,
+  "controls_histogram": {
+   "2": 12,
+   "3": 9,
+   "4": 12,
+   "5": 6
+  }
+ },
+ "B2_block_x16": {
+  "trials": 228928,
+  "gates": 40,
+  "controls_histogram": {
+   "2": 9,
+   "3": 10,
+   "4": 15,
+   "5": 6
+  }
+ },
+ "B3_join x4|x16 (Gidney join)": {
+  "trials": 68130,
+  "gates": 115,
+  "controls_histogram": {
+   "2": 19,
+   "3": 23,
+   "4": 42,
+   "5": 25,
+   "6": 6
+  }
+ },
+ "B3_join x16|x4 (Gidney join)": {
+  "trials": 66045,
+  "gates": 118,
+  "controls_histogram": {
+   "2": 19,
+   "3": 23,
+   "4": 39,
+   "5": 29,
+   "6": 8
+  }
+ },
+ "B3_join x4|x4 (swap test)": {
+  "trials": 18204,
+  "gates": 102,
+  "controls_histogram": {
+   "2": 20,
+   "3": 18,
+   "4": 35,
+   "5": 23,
+   "6": 6
+  }
+ },
+ "B3_join x16|x16 (swap test)": {
+  "trials": 58225,
+  "gates": 111,
+  "controls_histogram": {
+   "2": 18,
+   "3": 24,
+   "4": 38,
+   "5": 25,
+   "6": 6
+  }
+ }
+}

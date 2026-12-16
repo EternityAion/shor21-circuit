@@ -1,0 +1,4151 @@
+{
+ "generated_at_et": "2026-12-02T21:04:03.199366-05:00",
+ "tag": "MODELED (all predictions and costs); balances are figures on file",
+ "circuit": {
+  "name": "A1 conditional x4 mod 21 block",
+  "source": "research/shor21_2026-12-01/data/s4_dontcare_search_run1.json best_circuit",
+  "source_sha256": "0fd74ae8fbbd88b981df155eab92ee145431cdf17641174cd60947db6d6709c7",
+  "logical": {
+   "ccx": 41,
+   "cx": 19,
+   "x": 8,
+   "cx_equiv_at_6_per_toffoli": 265
+  },
+  "logical_qubits": 6,
+  "full_shor21_qubits": 15
+ },
+ "job": {
+  "circuits": 42,
+  "shots_each": 1000,
+  "total_shots": 42000
+ },
+ "random_guess_floor": 0.015625,
+ "balances": {
+  "ibm_open_plan_seconds_remaining": 9688,
+  "ibm_source": "usage() read-only, Wed Dec 2 2026 7:21 PM ET (data/ibm_usage_readonly_2026-12-02.json); 180-min grant, ends Oct 25 2027 9:54 AM ET",
+  "ibm_mermin_thursday": {
+   "estimate_s": 67,
+   "cap_s": 120,
+   "source": "research/ibm_week_2026-12-01/IBM_WEEK_PROPOSAL.md section 4 (identity + Mermin-3 + Mermin-5)"
+  },
+  "iqm_balance_credits": 165.5,
+  "iqm_balance_read_at": "2026-12-02T10:32:00-05:00",
+  "iqm_source": "browser read of resonance.iqm.tech/account/credits after the GHZ-14 phase job (iqm/2026-12-02/balance_check_ghz_14_phases.json); the API does not return a balance",
+  "iqm_december_cap": 40,
+  "iqm_december_used": 10.5,
+  "spark_balance": 25.0,
+  "spark_read_at": "2026-12-02T11:25:50-05:00",
+  "spark_source": "openquantum/spark_balance_log.jsonl (last GET-only read)",
+  "ghz11_repeat_spark": 27,
+  "ghz11_repeat_source": "routine_changes/2026-12-01/spark_expiry_and_proposal.md: Design B, 27 one-circuit 55-shot jobs at the verified 1 Spark/job (AQT IBEX Q1 via Open Quantum, Public/Standard)"
+ },
+ "ranked": [
+  {
+   "rank": 1,
+   "key": "ionq_forte",
+   "label": "IonQ Forte (published)",
+   "dm_success_mean": 0.2818512178545131,
+   "res": {
+    "machine": "ionq_forte",
+    "label": "IonQ Forte (published)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 1,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 7.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 7.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 7.8,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 7.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 6.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 6.6,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 7.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 7.4,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 36,
+    "n2q": 224,
+    "depth": 551,
+    "depth2q": 191,
+    "ops": {
+     "r": 682,
+     "rxx": 224,
+     "rz": 86,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     4,
+     5,
+     0,
+     1,
+     2,
+     3
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.004000000000000002,
+    "esp": {
+     "gates": 0.35532924709365893,
+     "readout": 0.9703725093562657,
+     "idle": 0.7495543439607014,
+     "esp_total": 0.2584476368877209,
+     "esp_no_idle": 0.3448017331499464,
+     "circuit_time_s": 0.15361499999999956,
+     "idle_time_s_by_qubit": {
+      "1": 0.0814499999999993,
+      "0": 0.09161999999999927,
+      "2": 0.10600499999999942,
+      "3": 0.09662999999999933,
+      "4": 0.07978499999999931,
+      "5": 0.1050599999999994
+     }
+    },
+    "dm_success_mean": 0.2818512178545131,
+    "dm_success_min": 0.2775197998345589,
+    "dm_success_max": 0.287618060469332,
+    "dm_success_no_idle_mean": 0.35638484301612694,
+    "dm_success_by_input": [
+     0.287618060469332,
+     0.285248236508101,
+     0.28564233073812395,
+     0.28402489643009166,
+     0.2874659221556081,
+     0.2851994724618263,
+     0.28563742906828044,
+     0.2841671773148594,
+     0.281831065492763,
+     0.2795748811174733,
+     0.2809315238801243,
+     0.27956219655468073,
+     0.28217722041560667,
+     0.2821013044569341,
+     0.28183330601999873,
+     0.28109692351351523,
+     0.28613473550566493,
+     0.28398760858413435,
+     0.2845098556630165,
+     0.28262482694016805,
+     0.2860209417819624,
+     0.2835858998977405,
+     0.2834145297566689,
+     0.28056069104368564,
+     0.2798837172972702,
+     0.28247177462909917,
+     0.282583166617174,
+     0.2781057066563871,
+     0.2775197998345589,
+     0.27895912182566873,
+     0.2776892566134759,
+     0.2784551795645831,
+     0.2783602638445648,
+     0.27785490801782237,
+     0.27913693947964247,
+     0.2791161283074624,
+     0.28037777529621166,
+     0.2819500487194719,
+     0.280400246264555,
+     0.27861407709647434,
+     0.2799487960887728,
+     0.2813732079659944
+    ],
+    "meta": {
+     "source": "IonQ Forte product page https://www.ionq.com/quantum-systems/forte (read Dec 2 2026): 1Q RB error 0.02%, 2Q DRB error 0.4%, SPAM 0.5%, T1 10-100 s, T2 ~1 s, 36 qubits all-to-all. Gate durations 135 us / 600 us from Microsoft Learn IonQ provider page (https://learn.microsoft.com/en-us/azure/quantum/provider-ionq, read Dec 2 2026; table not tied to a named system).",
+     "note": "T1 lower end (10 s) used; MS modeled as RXX"
+    },
+    "wall_s": 141.1,
+    "run_at_et": "2026-12-02T19:37:41.885070-05:00"
+   },
+   "cost": {
+    "usd_equiv_per_circuit": 48.18,
+    "spark_per_circuit_rounded_up": 49,
+    "spark_42_one_task_per_circuit": 2058,
+    "usd_equiv_42_unrounded": 2023.56,
+    "spark_if_one_task_for_all_42": 2017,
+    "spark_balance": 25.0,
+    "spark_after_ghz11_repeat": -2.0,
+    "spark_after_ghz11_and_this": -2060.0,
+    "ghz11_repeat_shares_credits": true,
+    "price_source": "openquantum.com/pricing (read Dec 2 2026), Public Compute; 1 Spark ~ $1 USD-equiv rounded up per job is MODELED from MEASURED charges (AQT 55-shot job $0.96 -> 1 Spark; Garnet-via-OQ 1024-shot job $1.07 -> 2 Spark). A quote is needed."
+   },
+   "access": "Through Open Quantum (Spark, Public Compute only).",
+   "notes": "Spark only runs on Public Compute (\"anonymized runs help advance the industry\"): Sterling to review before any original-research GO."
+  },
+  {
+   "rank": 2,
+   "key": "nighthawk_r1_miami_apr17",
+   "label": "IBM Nighthawk r1 ibm_miami (FakeMiami Apr 17 snapshot)",
+   "dm_success_mean": 0.2816896760605559,
+   "res": {
+    "machine": "nighthawk_r1_miami_apr17",
+    "label": "IBM Nighthawk r1 ibm_miami (FakeMiami Apr 17 snapshot)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 3,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 423,
+      "depth": 1173,
+      "depth2q": 357,
+      "ops": {
+       "sx": 772,
+       "rz": 571,
+       "cz": 423,
+       "x": 44,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 4.4,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 428,
+      "depth": 1173,
+      "depth2q": 364,
+      "ops": {
+       "sx": 766,
+       "rz": 569,
+       "cz": 428,
+       "x": 39,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 418,
+      "depth": 1191,
+      "depth2q": 363,
+      "ops": {
+       "sx": 770,
+       "rz": 568,
+       "cz": 418,
+       "x": 30,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 423,
+      "depth": 1180,
+      "depth2q": 360,
+      "ops": {
+       "sx": 793,
+       "rz": 587,
+       "cz": 423,
+       "x": 35,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 423,
+      "depth": 1167,
+      "depth2q": 362,
+      "ops": {
+       "sx": 785,
+       "rz": 564,
+       "cz": 423,
+       "x": 43,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 426,
+      "depth": 1166,
+      "depth2q": 369,
+      "ops": {
+       "sx": 786,
+       "rz": 583,
+       "cz": 426,
+       "x": 28,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 429,
+      "depth": 1192,
+      "depth2q": 371,
+      "ops": {
+       "sx": 762,
+       "rz": 558,
+       "cz": 429,
+       "x": 38,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 428,
+      "depth": 1192,
+      "depth2q": 374,
+      "ops": {
+       "sx": 766,
+       "rz": 565,
+       "cz": 428,
+       "x": 38,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 120,
+    "n2q": 418,
+    "depth": 1191,
+    "depth2q": 363,
+    "ops": {
+     "sx": 770,
+     "rz": 568,
+     "cz": 418,
+     "x": 30,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     14,
+     2,
+     13,
+     12,
+     4,
+     3
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.0018430633087859899,
+    "esp": {
+     "gates": 0.40701364077603963,
+     "readout": 0.9105415003916351,
+     "idle": 0.5822035651626754,
+     "esp_total": 0.215766277912049,
+     "esp_no_idle": 0.3706028111520771,
+     "circuit_time_s": 7.082400000000081e-05,
+     "idle_time_s_by_qubit": {
+      "2": 5.095200000000085e-05,
+      "3": 3.27760000000007e-05,
+      "13": 2.8624000000000694e-05,
+      "12": 4.938000000000086e-05,
+      "4": 5.560800000000081e-05,
+      "14": 5.125600000000079e-05
+     }
+    },
+    "dm_success_mean": 0.2816896760605559,
+    "dm_success_min": 0.24974625524604815,
+    "dm_success_max": 0.33171373554481115,
+    "dm_success_no_idle_mean": 0.3794163272692953,
+    "dm_success_by_input": [
+     0.33171373554481115,
+     0.307104226063835,
+     0.3045148469581961,
+     0.2830050961670279,
+     0.31982934858765816,
+     0.29674227520780383,
+     0.2970337168815727,
+     0.2766643159839256,
+     0.31596228721991915,
+     0.28172871497070867,
+     0.28985451246554506,
+     0.2882121511314534,
+     0.2899160577716276,
+     0.2903150508778975,
+     0.27693509022345697,
+     0.27286859804951175,
+     0.3095642888604492,
+     0.28738738845212136,
+     0.2845223397183641,
+     0.2676827168554693,
+     0.2985180697285664,
+     0.29909915364347983,
+     0.29646025695615885,
+     0.28578107021749133,
+     0.2702276295961863,
+     0.28140131068141533,
+     0.2791495471305363,
+     0.2645975173810825,
+     0.2532559378337056,
+     0.2653487141197468,
+     0.24974625524604815,
+     0.2519005520699945,
+     0.2623894108588471,
+     0.2530088605711905,
+     0.27181304854984684,
+     0.25830523078568435,
+     0.2527887746939728,
+     0.28003733201735276,
+     0.26795700382596666,
+     0.27644928960435766,
+     0.2732899815936506,
+     0.26788468944671173
+    ],
+    "meta": {
+     "source": "qiskit-ibm-runtime 0.49.0 FakeMiami calibration snapshot props_miami.json, last_update 2026-04-17 04:46:55 ET (IBM, Apache-2.0). Nighthawk r1, 120 qubits, square lattice."
+    },
+    "wall_s": 134.7,
+    "run_at_et": "2026-12-02T19:32:21.391658-05:00"
+   },
+   "cost": {
+    "ibm_seconds_model": 14.1,
+    "available_to_us": false
+   },
+   "access": "NOT in our IBM account (check b: only ibm_fez, ibm_kingston, ibm_marrakesh are listed).",
+   "notes": "Not runnable on our plan today."
+  },
+  {
+   "rank": 3,
+   "key": "nighthawk_r2_phoenix_medians",
+   "label": "IBM Nighthawk r2 ibm_phoenix (published medians, Sep 3)",
+   "dm_success_mean": 0.22747835005570333,
+   "res": {
+    "machine": "nighthawk_r2_phoenix_medians",
+    "label": "IBM Nighthawk r2 ibm_phoenix (published medians, Sep 3)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 3,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 421,
+      "depth": 1165,
+      "depth2q": 354,
+      "ops": {
+       "sx": 772,
+       "rz": 562,
+       "cz": 421,
+       "x": 31,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 428,
+      "depth": 1172,
+      "depth2q": 364,
+      "ops": {
+       "sx": 766,
+       "rz": 562,
+       "cz": 428,
+       "x": 34,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 418,
+      "depth": 1194,
+      "depth2q": 363,
+      "ops": {
+       "sx": 770,
+       "rz": 569,
+       "cz": 418,
+       "x": 31,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 423,
+      "depth": 1176,
+      "depth2q": 360,
+      "ops": {
+       "sx": 793,
+       "rz": 582,
+       "cz": 423,
+       "x": 27,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 421,
+      "depth": 1157,
+      "depth2q": 359,
+      "ops": {
+       "sx": 785,
+       "rz": 569,
+       "cz": 421,
+       "x": 31,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 426,
+      "depth": 1168,
+      "depth2q": 369,
+      "ops": {
+       "sx": 786,
+       "rz": 577,
+       "cz": 426,
+       "x": 31,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 427,
+      "depth": 1189,
+      "depth2q": 368,
+      "ops": {
+       "sx": 762,
+       "rz": 551,
+       "cz": 427,
+       "x": 32,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 428,
+      "depth": 1188,
+      "depth2q": 374,
+      "ops": {
+       "sx": 764,
+       "rz": 556,
+       "cz": 428,
+       "x": 35,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 120,
+    "n2q": 418,
+    "depth": 1194,
+    "depth2q": 363,
+    "ops": {
+     "sx": 770,
+     "rz": 569,
+     "cz": 418,
+     "x": 31,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     54,
+     33,
+     44,
+     34,
+     53,
+     43
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.00203,
+    "esp": {
+     "gates": 0.35836908634691345,
+     "readout": 0.9569916121331288,
+     "idle": 0.43667640314765793,
+     "esp_total": 0.14976088408100638,
+     "esp_no_idle": 0.3429562096818091,
+     "circuit_time_s": 4.332399999999985e-05,
+     "idle_time_s_by_qubit": {
+      "33": 3.0947999999999874e-05,
+      "43": 1.701599999999993e-05,
+      "44": 2.1267999999999905e-05,
+      "34": 3.0287999999999883e-05,
+      "53": 3.4259999999999865e-05,
+      "54": 3.680399999999985e-05
+     }
+    },
+    "dm_success_mean": 0.22747835005570333,
+    "dm_success_min": 0.1883962456305904,
+    "dm_success_max": 0.28988674780072365,
+    "dm_success_no_idle_mean": 0.3518750703073207,
+    "dm_success_by_input": [
+     0.28988674780072365,
+     0.2586606430999556,
+     0.25495396516189406,
+     0.22891027518429446,
+     0.27313238078538843,
+     0.24440193188095666,
+     0.246648450627624,
+     0.22218728161892734,
+     0.2660132581265603,
+     0.22140061773483857,
+     0.23308447922698664,
+     0.23417959104578184,
+     0.2336954674218355,
+     0.23541248070864662,
+     0.21990894119145535,
+     0.21429763923059483,
+     0.26517140790752414,
+     0.23850953056249766,
+     0.2336614717185707,
+     0.21266874989867554,
+     0.2498925807370435,
+     0.2504695143221669,
+     0.24445031377743437,
+     0.23081910108948156,
+     0.2089180496707058,
+     0.23203693646860457,
+     0.2270017898127527,
+     0.20612226262243213,
+     0.19248154016502306,
+     0.2073370564932924,
+     0.1883962456305904,
+     0.1953561068269057,
+     0.20556102980408594,
+     0.19516847115043898,
+     0.2121546698208878,
+     0.19795760978725785,
+     0.19585269842638078,
+     0.22547749769451148,
+     0.21291278095271063,
+     0.2190467006361889,
+     0.21596013058668195,
+     0.21393230493023013
+    ],
+    "meta": {
+     "source": "arXiv:2611.14114 Table 1 (medians from ibm_phoenix calibration at test date 2026-09-03): 1Q 0.022%, 2Q 0.203%, RO 0.73%, gate 40/68 ns, T1/T2 176/140 us. Topology taken from FakeMiami (same 120-qubit Nighthawk square lattice, 218 couplers; r2 coupler set not separately published to us)."
+    },
+    "wall_s": 138.0,
+    "run_at_et": "2026-12-02T19:34:39.423404-05:00"
+   },
+   "cost": {
+    "ibm_seconds_model": 13.0,
+    "available_to_us": false
+   },
+   "access": "NOT in our IBM account (check b: only ibm_fez, ibm_kingston, ibm_marrakesh are listed).",
+   "notes": "Not runnable on our plan today."
+  },
+  {
+   "rank": 4,
+   "key": "ibm_kingston",
+   "label": "IBM Heron r2 ibm_kingston (live Dec 2)",
+   "dm_success_mean": 0.2090190010380483,
+   "res": {
+    "machine": "ibm_kingston",
+    "label": "IBM Heron r2 ibm_kingston (live Dec 2)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 5,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 501,
+      "depth": 1359,
+      "depth2q": 419,
+      "ops": {
+       "sx": 966,
+       "rz": 657,
+       "cz": 501,
+       "x": 32,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.2,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 482,
+      "depth": 1356,
+      "depth2q": 411,
+      "ops": {
+       "sx": 914,
+       "rz": 654,
+       "cz": 482,
+       "x": 43,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 488,
+      "depth": 1360,
+      "depth2q": 413,
+      "ops": {
+       "sx": 926,
+       "rz": 659,
+       "cz": 488,
+       "x": 43,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 482,
+      "depth": 1351,
+      "depth2q": 413,
+      "ops": {
+       "sx": 914,
+       "rz": 657,
+       "cz": 482,
+       "x": 41,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 481,
+      "depth": 1350,
+      "depth2q": 407,
+      "ops": {
+       "sx": 927,
+       "rz": 667,
+       "cz": 481,
+       "x": 45,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 481,
+      "depth": 1350,
+      "depth2q": 407,
+      "ops": {
+       "sx": 927,
+       "rz": 667,
+       "cz": 481,
+       "x": 45,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.2,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 486,
+      "depth": 1360,
+      "depth2q": 413,
+      "ops": {
+       "sx": 920,
+       "rz": 653,
+       "cz": 486,
+       "x": 42,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 492,
+      "depth": 1365,
+      "depth2q": 405,
+      "ops": {
+       "sx": 937,
+       "rz": 649,
+       "cz": 492,
+       "x": 31,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 156,
+    "n2q": 481,
+    "depth": 1350,
+    "depth2q": 407,
+    "ops": {
+     "sx": 927,
+     "rz": 667,
+     "cz": 481,
+     "x": 45,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     141,
+     144,
+     136,
+     143,
+     123,
+     142
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.0011815695031171948,
+    "esp": {
+     "gates": 0.4546392036091283,
+     "readout": 0.9419366264375869,
+     "idle": 0.27842361006281047,
+     "esp_total": 0.1192324936503776,
+     "esp_no_idle": 0.4282413176938535,
+     "circuit_time_s": 4.4508000000000286e-05,
+     "idle_time_s_by_qubit": {
+      "136": 2.4028000000000275e-05,
+      "141": 3.573600000000028e-05,
+      "142": 2.0312000000000333e-05,
+      "143": 1.4412000000000376e-05,
+      "123": 3.7512000000000294e-05,
+      "144": 3.8364000000000285e-05
+     }
+    },
+    "dm_success_mean": 0.2090190010380483,
+    "dm_success_min": 0.17061527004153632,
+    "dm_success_max": 0.2543531399657471,
+    "dm_success_no_idle_mean": 0.4315351403243552,
+    "dm_success_by_input": [
+     0.2543531399657471,
+     0.2311623429019525,
+     0.21749007829363656,
+     0.19803708727603564,
+     0.24545278951164737,
+     0.22254074273795688,
+     0.21851173895047063,
+     0.20083541678882458,
+     0.23624546647292669,
+     0.19612675613160485,
+     0.19909032291561599,
+     0.2140738616949152,
+     0.21597961723803166,
+     0.21747576464283694,
+     0.2035631357025185,
+     0.19394594543642144,
+     0.2489869059829699,
+     0.22914514399369912,
+     0.21316554283600705,
+     0.19642699415420806,
+     0.24018681487146404,
+     0.23373302927651857,
+     0.2301781802722549,
+     0.21435751711014206,
+     0.20043554982529277,
+     0.23121431993108726,
+     0.22807420874779175,
+     0.18319580611666286,
+     0.17314150966138056,
+     0.17961669861185575,
+     0.17061527004153632,
+     0.18188009255917834,
+     0.18378430649242433,
+     0.17856199626379324,
+     0.18349377925979193,
+     0.18383985391241053,
+     0.18483249919912229,
+     0.21372973939527617,
+     0.20805976003318133,
+     0.20395949452470558,
+     0.20522002490860583,
+     0.21407879895552503
+    ],
+    "meta": {
+     "source": "IBM backend.properties() via saved Open Plan account, read-only, Wed Dec 2 2026 ~7:12 PM ET (ibm_fez last_update 7:01 PM ET, ibm_kingston 6:42 PM ET, ibm_marrakesh 6:58 PM ET). data/ibm_backends_readonly_2026-12-02.json"
+    },
+    "wall_s": 167.1,
+    "run_at_et": "2026-12-02T19:35:38.402066-05:00"
+   },
+   "cost": {
+    "ibm_seconds_model": 13.0,
+    "ibm_seconds_plan_cap": 30,
+    "left_now": 9688,
+    "left_after_mermin_and_this": [
+     9538,
+     9608
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "In our IBM account (Open Plan).",
+   "notes": "Raw (no error suppression)."
+  },
+  {
+   "rank": 5,
+   "key": "ibm_fez",
+   "label": "IBM Heron r2 ibm_fez (live Dec 2)",
+   "dm_success_mean": 0.2027450528197644,
+   "res": {
+    "machine": "ibm_fez",
+    "label": "IBM Heron r2 ibm_fez (live Dec 2)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 5,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 501,
+      "depth": 1361,
+      "depth2q": 419,
+      "ops": {
+       "sx": 966,
+       "rz": 662,
+       "cz": 501,
+       "x": 33,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 5.2,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 482,
+      "depth": 1356,
+      "depth2q": 411,
+      "ops": {
+       "sx": 914,
+       "rz": 658,
+       "cz": 482,
+       "x": 47,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 488,
+      "depth": 1360,
+      "depth2q": 413,
+      "ops": {
+       "sx": 926,
+       "rz": 662,
+       "cz": 488,
+       "x": 45,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 482,
+      "depth": 1350,
+      "depth2q": 413,
+      "ops": {
+       "sx": 914,
+       "rz": 661,
+       "cz": 482,
+       "x": 45,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 481,
+      "depth": 1349,
+      "depth2q": 407,
+      "ops": {
+       "sx": 927,
+       "rz": 665,
+       "cz": 481,
+       "x": 45,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 481,
+      "depth": 1349,
+      "depth2q": 407,
+      "ops": {
+       "sx": 927,
+       "rz": 665,
+       "cz": 481,
+       "x": 45,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 486,
+      "depth": 1356,
+      "depth2q": 413,
+      "ops": {
+       "sx": 918,
+       "rz": 650,
+       "cz": 486,
+       "x": 43,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 492,
+      "depth": 1363,
+      "depth2q": 405,
+      "ops": {
+       "sx": 937,
+       "rz": 654,
+       "cz": 492,
+       "x": 30,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 156,
+    "n2q": 481,
+    "depth": 1349,
+    "depth2q": 407,
+    "ops": {
+     "sx": 927,
+     "rz": 665,
+     "cz": 481,
+     "x": 45,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     141,
+     136,
+     144,
+     143,
+     145,
+     142
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.0017257836948091673,
+    "esp": {
+     "gates": 0.33798218723806656,
+     "readout": 0.944863939559392,
+     "idle": 0.4196645790779727,
+     "esp_total": 0.13401870026668114,
+     "esp_no_idle": 0.31934718093465964,
+     "circuit_time_s": 4.027599999999952e-05,
+     "idle_time_s_by_qubit": {
+      "136": 3.457999999999951e-05,
+      "141": 3.2047999999999514e-05,
+      "142": 1.8303999999999634e-05,
+      "143": 1.2467999999999712e-05,
+      "144": 2.1675999999999553e-05,
+      "145": 3.3695999999999516e-05
+     }
+    },
+    "dm_success_mean": 0.2027450528197644,
+    "dm_success_min": 0.16796624269422494,
+    "dm_success_max": 0.2506206933141648,
+    "dm_success_no_idle_mean": 0.32671208953042674,
+    "dm_success_by_input": [
+     0.2506206933141648,
+     0.2233744816231761,
+     0.21506592236105762,
+     0.19236192003125108,
+     0.24315068577155394,
+     0.216879081245731,
+     0.21660766684177682,
+     0.1958551248563942,
+     0.23296444844906586,
+     0.19213914910137597,
+     0.19758478846838526,
+     0.20695330075817056,
+     0.2077460411135429,
+     0.20903591729164264,
+     0.19558199188318495,
+     0.18656767293387982,
+     0.23871692003111086,
+     0.21782649916281338,
+     0.20522087051700563,
+     0.18771865564752627,
+     0.2313680483082488,
+     0.22405169088477278,
+     0.22180472303999152,
+     0.20834099109038998,
+     0.19295001423495287,
+     0.21795318622729742,
+     0.21614523096365054,
+     0.1793997595623577,
+     0.16899546714252206,
+     0.1852313321526319,
+     0.16796624269422494,
+     0.17735015702746246,
+     0.1762367538965717,
+     0.17407867274588093,
+     0.18730646839040002,
+     0.1816966623699601,
+     0.1783191852030962,
+     0.2037649254903434,
+     0.19277944663691793,
+     0.19724617514405915,
+     0.19800557036368327,
+     0.20232968345787894
+    ],
+    "meta": {
+     "source": "IBM backend.properties() via saved Open Plan account, read-only, Wed Dec 2 2026 ~7:12 PM ET (ibm_fez last_update 7:01 PM ET, ibm_kingston 6:42 PM ET, ibm_marrakesh 6:58 PM ET). data/ibm_backends_readonly_2026-12-02.json"
+    },
+    "wall_s": 164.6,
+    "run_at_et": "2026-12-02T19:32:51.261812-05:00"
+   },
+   "cost": {
+    "ibm_seconds_model": 12.8,
+    "ibm_seconds_plan_cap": 30,
+    "left_now": 9688,
+    "left_after_mermin_and_this": [
+     9538,
+     9608
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "In our IBM account (Open Plan).",
+   "notes": "Raw (no error suppression)."
+  },
+  {
+   "rank": 6,
+   "key": "ibm_marrakesh",
+   "label": "IBM Heron r2 ibm_marrakesh (live Dec 2)",
+   "dm_success_mean": 0.10375159772671315,
+   "res": {
+    "machine": "ibm_marrakesh",
+    "label": "IBM Heron r2 ibm_marrakesh (live Dec 2)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 5,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 501,
+      "depth": 1363,
+      "depth2q": 419,
+      "ops": {
+       "sx": 963,
+       "rz": 668,
+       "cz": 501,
+       "x": 40,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 482,
+      "depth": 1346,
+      "depth2q": 411,
+      "ops": {
+       "sx": 914,
+       "rz": 644,
+       "cz": 482,
+       "x": 37,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 488,
+      "depth": 1349,
+      "depth2q": 413,
+      "ops": {
+       "sx": 926,
+       "rz": 645,
+       "cz": 488,
+       "x": 34,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 482,
+      "depth": 1339,
+      "depth2q": 413,
+      "ops": {
+       "sx": 914,
+       "rz": 649,
+       "cz": 482,
+       "x": 29,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 481,
+      "depth": 1339,
+      "depth2q": 407,
+      "ops": {
+       "sx": 927,
+       "rz": 653,
+       "cz": 481,
+       "x": 36,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 481,
+      "depth": 1339,
+      "depth2q": 407,
+      "ops": {
+       "sx": 927,
+       "rz": 653,
+       "cz": 481,
+       "x": 36,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 486,
+      "depth": 1351,
+      "depth2q": 413,
+      "ops": {
+       "sx": 918,
+       "rz": 648,
+       "cz": 486,
+       "x": 35,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 492,
+      "depth": 1367,
+      "depth2q": 405,
+      "ops": {
+       "sx": 939,
+       "rz": 662,
+       "cz": 492,
+       "x": 33,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.2,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 156,
+    "n2q": 481,
+    "depth": 1339,
+    "depth2q": 407,
+    "ops": {
+     "sx": 927,
+     "rz": 653,
+     "cz": 481,
+     "x": 36,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     5,
+     8,
+     17,
+     7,
+     27,
+     6
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.0015572547845578016,
+    "esp": {
+     "gates": 0.35209364383893677,
+     "readout": 0.9152595638313415,
+     "idle": 0.23442416118543014,
+     "esp_total": 0.0755448444666459,
+     "esp_no_idle": 0.32225707488781297,
+     "circuit_time_s": 4.719999999999964e-05,
+     "idle_time_s_by_qubit": {
+      "5": 3.815599999999964e-05,
+      "6": 2.1891999999999573e-05,
+      "7": 1.555199999999961e-05,
+      "8": 4.002799999999963e-05,
+      "17": 2.5863999999999632e-05,
+      "27": 3.9911999999999634e-05
+     }
+    },
+    "dm_success_mean": 0.10375159772671315,
+    "dm_success_min": 0.08559431651258301,
+    "dm_success_max": 0.12722019684730818,
+    "dm_success_no_idle_mean": 0.3293927672054042,
+    "dm_success_by_input": [
+     0.12722019684730818,
+     0.11305671637298023,
+     0.11291215170386039,
+     0.1011137636352227,
+     0.1229758164961112,
+     0.11039387786849823,
+     0.11214162079890948,
+     0.10142365573014835,
+     0.11539617800662295,
+     0.09735695783773055,
+     0.10154302049039157,
+     0.10232580040360569,
+     0.10359548462708781,
+     0.10500345482451226,
+     0.10062584766795568,
+     0.09568167311610581,
+     0.12288627308355086,
+     0.11066889089409047,
+     0.10952617349616253,
+     0.09925910246490463,
+     0.11821425748809475,
+     0.11538956592104085,
+     0.11327243289892049,
+     0.10545555297552374,
+     0.0962086232913538,
+     0.11259980366295332,
+     0.11204235621460262,
+     0.09283209923236022,
+     0.08559431651258301,
+     0.09454980945100526,
+     0.08668628764231705,
+     0.09184741666164216,
+     0.09213303288548771,
+     0.08823972433774104,
+     0.09529017373305136,
+     0.09422998635604475,
+     0.09387646156985884,
+     0.10453165277645045,
+     0.09798463456737141,
+     0.098033654035784,
+     0.09861292690099328,
+     0.10483567904101229
+    ],
+    "meta": {
+     "source": "IBM backend.properties() via saved Open Plan account, read-only, Wed Dec 2 2026 ~7:12 PM ET (ibm_fez last_update 7:01 PM ET, ibm_kingston 6:42 PM ET, ibm_marrakesh 6:58 PM ET). data/ibm_backends_readonly_2026-12-02.json"
+    },
+    "wall_s": 154.6,
+    "run_at_et": "2026-12-02T19:38:12.981591-05:00"
+   },
+   "cost": {
+    "ibm_seconds_model": 13.1,
+    "ibm_seconds_plan_cap": 30,
+    "left_now": 9688,
+    "left_after_mermin_and_this": [
+     9538,
+     9608
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "In our IBM account (Open Plan).",
+   "notes": "Raw (no error suppression)."
+  },
+  {
+   "rank": 7,
+   "key": "iqm_emerald",
+   "label": "IQM Emerald (Crystal 54, live Dec 2)",
+   "dm_success_mean": 0.059464772159897705,
+   "res": {
+    "machine": "iqm_emerald",
+    "label": "IQM Emerald (Crystal 54, live Dec 2)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 1,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 418,
+      "depth": 924,
+      "depth2q": 360,
+      "ops": {
+       "r": 1203,
+       "cz": 418,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 422,
+      "depth": 907,
+      "depth2q": 361,
+      "ops": {
+       "r": 1204,
+       "cz": 422,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.2,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 425,
+      "depth": 926,
+      "depth2q": 360,
+      "ops": {
+       "r": 1233,
+       "cz": 425,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 430,
+      "depth": 927,
+      "depth2q": 370,
+      "ops": {
+       "r": 1217,
+       "cz": 430,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 423,
+      "depth": 921,
+      "depth2q": 365,
+      "ops": {
+       "r": 1200,
+       "cz": 423,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 419,
+      "depth": 922,
+      "depth2q": 362,
+      "ops": {
+       "r": 1211,
+       "cz": 419,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 423,
+      "depth": 925,
+      "depth2q": 359,
+      "ops": {
+       "r": 1235,
+       "cz": 423,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 422,
+      "depth": 914,
+      "depth2q": 361,
+      "ops": {
+       "r": 1214,
+       "cz": 422,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 54,
+    "n2q": 418,
+    "depth": 924,
+    "depth2q": 360,
+    "ops": {
+     "r": 1203,
+     "cz": 418,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     30,
+     37,
+     36,
+     28,
+     38,
+     29
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.0019769404372998282,
+    "esp": {
+     "gates": 0.27987424280515466,
+     "readout": 0.9362500522086855,
+     "idle": 0.03696378971045121,
+     "esp_total": 0.009685705889684582,
+     "esp_no_idle": 0.2620322744381924,
+     "circuit_time_s": 3.511199999999953e-05,
+     "idle_time_s_by_qubit": {
+      "30": 2.614799999999952e-05,
+      "29": 1.16039999999998e-05,
+      "36": 2.6615999999999516e-05,
+      "28": 2.1887999999999544e-05,
+      "37": 1.736399999999963e-05,
+      "38": 2.7515999999999518e-05
+     }
+    },
+    "dm_success_mean": 0.059464772159897705,
+    "dm_success_min": 0.039499225179604885,
+    "dm_success_max": 0.08411202924917664,
+    "dm_success_no_idle_mean": 0.27183484886235426,
+    "dm_success_by_input": [
+     0.08411202924917664,
+     0.07650060629131354,
+     0.07719588579904856,
+     0.07107957957182176,
+     0.07063890067065948,
+     0.06500230992278491,
+     0.06282958066742464,
+     0.05808608069137852,
+     0.0652498447288725,
+     0.05874747325108315,
+     0.06000086161521175,
+     0.06481385549387425,
+     0.055313354092770335,
+     0.05850156537399425,
+     0.05106329206178534,
+     0.05007550351858063,
+     0.07718759505829303,
+     0.06986730321891517,
+     0.07140295403848171,
+     0.06454680289844231,
+     0.06467745202732708,
+     0.0681695263960803,
+     0.05819529799242324,
+     0.06086831558923339,
+     0.05307975325055541,
+     0.06306846662777262,
+     0.0545783903879212,
+     0.053299464469053065,
+     0.046815672631409753,
+     0.04904834157789894,
+     0.040748934564379266,
+     0.04732571214536747,
+     0.05153066923866288,
+     0.039499225179604885,
+     0.05119049896027964,
+     0.04495849193297581,
+     0.05245527914771231,
+     0.06431068413220244,
+     0.05125705362869947,
+     0.05782487877937764,
+     0.052569245748104655,
+     0.05983369809474965
+    ],
+    "meta": {
+     "source": "IQM Resonance quality-metric sets + calibration-set gate durations, read-only GET with GSM secret [removed] v1, Wed Dec 2 2026 7:13-7:20 PM ET. Garnet cal set 5c36e696 (created Dec 1 9:47 PM ET), Emerald 8c215443 (Dec 2 12:15 AM ET), Sirius/Star 24 04dcb330 (Dec 2 12:48 AM ET). data/iqm_backends_readonly_2026-12-02.json, data/iqm_gate_durations_readonly_2026-12-02.json",
+     "qubits": [
+      "QB1",
+      "QB2",
+      "QB3",
+      "QB4",
+      "QB5",
+      "QB6",
+      "QB7",
+      "QB8",
+      "QB9",
+      "QB10",
+      "QB11",
+      "QB12",
+      "QB13",
+      "QB14",
+      "QB15",
+      "QB16",
+      "QB17",
+      "QB18",
+      "QB19",
+      "QB20",
+      "QB21",
+      "QB22",
+      "QB23",
+      "QB24",
+      "QB25",
+      "QB26",
+      "QB27",
+      "QB28",
+      "QB29",
+      "QB30",
+      "QB31",
+      "QB32",
+      "QB33",
+      "QB34",
+      "QB35",
+      "QB36",
+      "QB37",
+      "QB38",
+      "QB39",
+      "QB40",
+      "QB41",
+      "QB42",
+      "QB43",
+      "QB44",
+      "QB45",
+      "QB46",
+      "QB47",
+      "QB48",
+      "QB49",
+      "QB50",
+      "QB51",
+      "QB52",
+      "QB53",
+      "QB54"
+     ],
+     "missing_metrics": [],
+     "n_cal_edges": 88,
+     "n_dqa_loci": 88
+    },
+    "wall_s": 158.2,
+    "run_at_et": "2026-12-02T19:35:20.802987-05:00"
+   },
+   "cost": {
+    "credits_per_second": 0.75,
+    "seconds_model_measured_rate": 20.5,
+    "seconds_iqm_calculator": 33.0,
+    "credits_low": 15.4,
+    "credits_high": 24.8,
+    "credits_high_x1.25_cap_rule": 30.9,
+    "balance_left_after": [
+     140.7,
+     150.1
+    ],
+    "december_cap_left_after_x1.25": [
+     -1.4,
+     10.3
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "Reached by our Resonance token (check a).",
+   "notes": "Lab rule: no Emerald on the direct account (register, Nov 30)."
+  },
+  {
+   "rank": 8,
+   "key": "iqm_garnet",
+   "label": "IQM Garnet (Crystal 20, live Dec 2)",
+   "dm_success_mean": 0.040547731726937666,
+   "res": {
+    "machine": "iqm_garnet",
+    "label": "IQM Garnet (Crystal 20, live Dec 2)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 4,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 423,
+      "depth": 937,
+      "depth2q": 366,
+      "ops": {
+       "r": 1229,
+       "cz": 423,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 5.5,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 435,
+      "depth": 929,
+      "depth2q": 372,
+      "ops": {
+       "r": 1234,
+       "cz": 435,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 421,
+      "depth": 896,
+      "depth2q": 352,
+      "ops": {
+       "r": 1227,
+       "cz": 421,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 416,
+      "depth": 904,
+      "depth2q": 355,
+      "ops": {
+       "r": 1228,
+       "cz": 416,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 421,
+      "depth": 928,
+      "depth2q": 364,
+      "ops": {
+       "r": 1226,
+       "cz": 421,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 419,
+      "depth": 916,
+      "depth2q": 357,
+      "ops": {
+       "r": 1245,
+       "cz": 419,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 428,
+      "depth": 919,
+      "depth2q": 366,
+      "ops": {
+       "r": 1220,
+       "cz": 428,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 438,
+      "depth": 948,
+      "depth2q": 379,
+      "ops": {
+       "r": 1245,
+       "cz": 438,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 20,
+    "n2q": 416,
+    "depth": 904,
+    "depth2q": 355,
+    "ops": {
+     "r": 1228,
+     "cz": 416,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     13,
+     2,
+     7,
+     12,
+     3,
+     8
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.0029889556286147516,
+    "esp": {
+     "gates": 0.15425569270051917,
+     "readout": 0.8886710059932887,
+     "idle": 0.024442995211598102,
+     "esp_total": 0.0033507083970845657,
+     "esp_no_idle": 0.13708256161236199,
+     "circuit_time_s": 2.2968000000000052e-05,
+     "idle_time_s_by_qubit": {
+      "2": 1.5248000000000048e-05,
+      "7": 9.83200000000014e-06,
+      "8": 8.776000000000161e-06,
+      "12": 1.8336000000000053e-05,
+      "13": 1.7064000000000052e-05,
+      "3": 1.532000000000005e-05
+     }
+    },
+    "dm_success_mean": 0.040547731726937666,
+    "dm_success_min": 0.026545367067302542,
+    "dm_success_max": 0.06073935253669339,
+    "dm_success_no_idle_mean": 0.15381118950529776,
+    "dm_success_by_input": [
+     0.06073935253669339,
+     0.05808945211703823,
+     0.055889524413990255,
+     0.05413423531621291,
+     0.0485470465432781,
+     0.047232099241044205,
+     0.043837375313948074,
+     0.043138944030620144,
+     0.050094190697072535,
+     0.045268390247585555,
+     0.04682555044310212,
+     0.048644705206543105,
+     0.041628433753741596,
+     0.042814565943828584,
+     0.038565809487825196,
+     0.038079562664957343,
+     0.050440318181812056,
+     0.04816285832407362,
+     0.04669059682526922,
+     0.04402149753046109,
+     0.040285730959305856,
+     0.044049739740934166,
+     0.03569783597134696,
+     0.0401457935909329,
+     0.03332952279275751,
+     0.03658754960246845,
+     0.03009281220384065,
+     0.03416031689889554,
+     0.02893823977473944,
+     0.03215847923715975,
+     0.02682586497057633,
+     0.028817894699637945,
+     0.0347034556767806,
+     0.026545367067302542,
+     0.034132630511278614,
+     0.029738576524513373,
+     0.03175256802590663,
+     0.042481975251537046,
+     0.033543761630981835,
+     0.038340956833952444,
+     0.032234266730834966,
+     0.035596885016601035
+    ],
+    "meta": {
+     "source": "IQM Resonance quality-metric sets + calibration-set gate durations, read-only GET with GSM secret [removed] v1, Wed Dec 2 2026 7:13-7:20 PM ET. Garnet cal set 5c36e696 (created Dec 1 9:47 PM ET), Emerald 8c215443 (Dec 2 12:15 AM ET), Sirius/Star 24 04dcb330 (Dec 2 12:48 AM ET). data/iqm_backends_readonly_2026-12-02.json, data/iqm_gate_durations_readonly_2026-12-02.json",
+     "qubits": [
+      "QB1",
+      "QB2",
+      "QB3",
+      "QB4",
+      "QB5",
+      "QB6",
+      "QB7",
+      "QB8",
+      "QB9",
+      "QB10",
+      "QB11",
+      "QB12",
+      "QB13",
+      "QB14",
+      "QB15",
+      "QB16",
+      "QB17",
+      "QB18",
+      "QB19",
+      "QB20"
+     ],
+     "missing_metrics": [
+      "QB12"
+     ],
+     "n_cal_edges": 26,
+     "n_dqa_loci": 26
+    },
+    "wall_s": 155.9,
+    "run_at_et": "2026-12-02T19:32:42.604769-05:00"
+   },
+   "cost": {
+    "credits_per_second": 0.5,
+    "seconds_model_measured_rate": 20.5,
+    "seconds_iqm_calculator": 33.0,
+    "credits_low": 10.3,
+    "credits_high": 16.5,
+    "credits_high_x1.25_cap_rule": 20.6,
+    "balance_left_after": [
+     149.0,
+     155.2
+    ],
+    "december_cap_left_after_x1.25": [
+     8.9,
+     16.7
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "Reached by our Resonance token (check a).",
+   "notes": "Allowed (Garnet, on-demand). December cap 40 applies."
+  },
+  {
+   "rank": 9,
+   "key": "aqt_ibex_q1",
+   "label": "AQT IBEX Q1 (published)",
+   "dm_success_mean": 0.04047894427270656,
+   "res": {
+    "machine": "aqt_ibex_q1",
+    "label": "AQT IBEX Q1 (published)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 1,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.2,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.2,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.3,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 224,
+      "depth": 551,
+      "depth2q": 191,
+      "ops": {
+       "r": 682,
+       "rxx": 224,
+       "rz": 86,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.3,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 12,
+    "n2q": 224,
+    "depth": 551,
+    "depth2q": 191,
+    "ops": {
+     "r": 682,
+     "rxx": 224,
+     "rz": 86,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     4,
+     5,
+     0,
+     1,
+     2,
+     3
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.013000000000000003,
+    "esp": {
+     "gates": 0.04226215949214605,
+     "readout": 0.9868723873910751,
+     "idle": 0.41528015737268015,
+     "esp_total": 0.017320238291145724,
+     "esp_no_idle": 0.04170735823431655,
+     "circuit_time_s": 0.07699000000000072,
+     "idle_time_s_by_qubit": {
+      "1": 0.0409200000000007,
+      "0": 0.04593000000000078,
+      "2": 0.05302000000000076,
+      "3": 0.048545000000000775,
+      "4": 0.039960000000000676,
+      "5": 0.05270500000000076
+     }
+    },
+    "dm_success_mean": 0.04047894427270656,
+    "dm_success_min": 0.03710893758623582,
+    "dm_success_max": 0.04498795355212677,
+    "dm_success_no_idle_mean": 0.0633958536947807,
+    "dm_success_by_input": [
+     0.04498795355212677,
+     0.04314615027069966,
+     0.043163096116108676,
+     0.042012255981883406,
+     0.044579952934628166,
+     0.04293282019614144,
+     0.04294201679488375,
+     0.041911800738319814,
+     0.04056705581258843,
+     0.038569510249027585,
+     0.03999820214701454,
+     0.0385668939899759,
+     0.04062499461772203,
+     0.040575754865276675,
+     0.040347721089056605,
+     0.03993480444386717,
+     0.04398514381120374,
+     0.04223710089251773,
+     0.04246799181569333,
+     0.041108819304256985,
+     0.04363082522872189,
+     0.04213280249779788,
+     0.04177861780630523,
+     0.03937515391097145,
+     0.038767663283651124,
+     0.0412137611411251,
+     0.041255327179794826,
+     0.0376769038951253,
+     0.03710893758623582,
+     0.03829480544268977,
+     0.03726326947246794,
+     0.0377624492416323,
+     0.03787061547924539,
+     0.03733544384492131,
+     0.03858159529043366,
+     0.038548730908629196,
+     0.039206170080694804,
+     0.040710676335425425,
+     0.039545648347150054,
+     0.038038975885427886,
+     0.038868551909226674,
+     0.040488695063010394
+    ],
+    "meta": {
+     "source": "AQT IBEX Q1 product page https://www.aqt.eu/products/ibex-q1/ (read Dec 2 2026): avg 1Q error 3.4e-4, avg 2Q error 1.3e-2 (min 0.9%, max 1.8%), 12 qubits all-to-all, basis RZ,R,RXX, max 2000 gates/circuit (text also says up to 1000). Readout 0.22%, T1 1 s, T2 163 ms, gate 45/335 us from arXiv:2611.14114 Table 1 (test date 2026-07-27)."
+    },
+    "wall_s": 79.9,
+    "run_at_et": "2026-12-02T19:29:54.612733-05:00"
+   },
+   "cost": {
+    "usd_equiv_per_circuit": 14.28,
+    "spark_per_circuit_rounded_up": 15,
+    "spark_42_one_task_per_circuit": 630,
+    "usd_equiv_42_unrounded": 599.76,
+    "spark_if_one_task_for_all_42": 593,
+    "spark_balance": 25.0,
+    "spark_after_ghz11_repeat": -2.0,
+    "spark_after_ghz11_and_this": -632.0,
+    "ghz11_repeat_shares_credits": true,
+    "price_source": "openquantum.com/pricing (read Dec 2 2026), Public Compute; 1 Spark ~ $1 USD-equiv rounded up per job is MODELED from MEASURED charges (AQT 55-shot job $0.96 -> 1 Spark; Garnet-via-OQ 1024-shot job $1.07 -> 2 Spark). A quote is needed."
+   },
+   "access": "Through Open Quantum (Spark, Public Compute only).",
+   "notes": "Spark only runs on Public Compute (\"anonymized runs help advance the industry\"): Sterling to review before any original-research GO."
+  },
+  {
+   "rank": 10,
+   "key": "qi_tuna17",
+   "label": "Quantum Inspire Tuna-17 (published BEST-qubit values)",
+   "dm_success_mean": 0.02508487649247103,
+   "res": {
+    "machine": "qi_tuna17",
+    "label": "Quantum Inspire Tuna-17 (published BEST-qubit values)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 5,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 426,
+      "depth": 848,
+      "depth2q": 365,
+      "ops": {
+       "rx": 601,
+       "cz": 426,
+       "rz": 288,
+       "ry": 136,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 425,
+      "depth": 834,
+      "depth2q": 362,
+      "ops": {
+       "rx": 591,
+       "cz": 425,
+       "rz": 287,
+       "ry": 142,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 417,
+      "depth": 838,
+      "depth2q": 362,
+      "ops": {
+       "rx": 585,
+       "cz": 417,
+       "rz": 287,
+       "ry": 138,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 418,
+      "depth": 827,
+      "depth2q": 356,
+      "ops": {
+       "rx": 608,
+       "cz": 418,
+       "rz": 297,
+       "ry": 122,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 415,
+      "depth": 848,
+      "depth2q": 362,
+      "ops": {
+       "rx": 592,
+       "cz": 415,
+       "rz": 302,
+       "ry": 139,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 418,
+      "depth": 846,
+      "depth2q": 364,
+      "ops": {
+       "rx": 591,
+       "cz": 418,
+       "rz": 288,
+       "ry": 133,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 424,
+      "depth": 815,
+      "depth2q": 354,
+      "ops": {
+       "rx": 593,
+       "cz": 424,
+       "rz": 291,
+       "ry": 137,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 418,
+      "depth": 833,
+      "depth2q": 360,
+      "ops": {
+       "rx": 597,
+       "cz": 418,
+       "rz": 295,
+       "ry": 129,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 17,
+    "n2q": 415,
+    "depth": 848,
+    "depth2q": 362,
+    "ops": {
+     "rx": 592,
+     "cz": 415,
+     "rz": 302,
+     "ry": 139,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     2,
+     5,
+     11,
+     7,
+     8,
+     4
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.004999999999999998,
+    "esp": {
+     "gates": 0.02876282290785201,
+     "readout": 0.9414801494009999,
+     "idle": 0.08169787904659359,
+     "esp_total": 0.0022123480756260114,
+     "esp_no_idle": 0.027079626808479012,
+     "circuit_time_s": 2.8699999999999796e-05,
+     "idle_time_s_by_qubit": {
+      "2": 2.37199999999998e-05,
+      "4": 1.257999999999988e-05,
+      "7": 1.8939999999999822e-05,
+      "8": 1.0819999999999896e-05,
+      "11": 1.8659999999999818e-05,
+      "5": 1.8319999999999808e-05
+     }
+    },
+    "dm_success_mean": 0.02508487649247103,
+    "dm_success_min": 0.0162376779222777,
+    "dm_success_max": 0.039058140163233904,
+    "dm_success_no_idle_mean": 0.04635352721400714,
+    "dm_success_by_input": [
+     0.039058140163233904,
+     0.03164509911321304,
+     0.028269156291198604,
+     0.024155351601711315,
+     0.03630252600794511,
+     0.030129726900823682,
+     0.02872860192551684,
+     0.024526725513155895,
+     0.03351500978000147,
+     0.024485535201268904,
+     0.024832743172562878,
+     0.024646431970251792,
+     0.02677848893237089,
+     0.02769420500406939,
+     0.023967732463325744,
+     0.022236925668824528,
+     0.03790241278937699,
+     0.03020648318132788,
+     0.02772466259089812,
+     0.02410827207517731,
+     0.035076834335456566,
+     0.02847627892693884,
+     0.027186434845791092,
+     0.02433742567764436,
+     0.02125118152183875,
+     0.028084996137416576,
+     0.02708161992473578,
+     0.018546285047988244,
+     0.016818491190720514,
+     0.017519246477934094,
+     0.0162376779222777,
+     0.017760719366696105,
+     0.01871142703161662,
+     0.01827036399820526,
+     0.01837805033014242,
+     0.019083715106519523,
+     0.019151795271062092,
+     0.023249818045639768,
+     0.021568976962581105,
+     0.021057611304903016,
+     0.020880396835406715,
+     0.023921236076013822
+    ],
+    "meta": {
+     "source": "Topology: Quantum Inspire public API backend_types (Dec 2 2026). Rates: OpenSuperQPlus page, marked \"(best)\" for CZ 99.5%, readout 1%, T1 33 us, T2 26 us (median NOT published); 1Q RB 99.80% avg; 20/60 ns gates. Optimistic by construction.",
+     "note": "best-qubit figures, optimistic"
+    },
+    "wall_s": 119.4,
+    "run_at_et": "2026-12-02T19:39:41.315801-05:00"
+   },
+   "cost": {
+    "credits": 0,
+    "note": "free, no credit system; access needs an approved QI account; see check (c)"
+   },
+   "access": "Quantum Inspire (no account in use for research).",
+   "notes": "Lab rule: textbook circuits only on QI (clause 14 licence). Non-commercial terms: check (c)."
+  },
+  {
+   "rank": 11,
+   "key": "qi_tuna9",
+   "label": "Quantum Inspire Tuna-9 (published averages)",
+   "dm_success_mean": 0.01922950905210019,
+   "res": {
+    "machine": "qi_tuna9",
+    "label": "Quantum Inspire Tuna-9 (published averages)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 4,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 418,
+      "depth": 831,
+      "depth2q": 355,
+      "ops": {
+       "rx": 587,
+       "cz": 418,
+       "rz": 305,
+       "ry": 139,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 5.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 427,
+      "depth": 837,
+      "depth2q": 363,
+      "ops": {
+       "rx": 605,
+       "cz": 427,
+       "rz": 292,
+       "ry": 133,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 417,
+      "depth": 834,
+      "depth2q": 362,
+      "ops": {
+       "rx": 581,
+       "cz": 417,
+       "rz": 282,
+       "ry": 139,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 414,
+      "depth": 826,
+      "depth2q": 352,
+      "ops": {
+       "rx": 587,
+       "cz": 414,
+       "rz": 292,
+       "ry": 127,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 415,
+      "depth": 846,
+      "depth2q": 362,
+      "ops": {
+       "rx": 590,
+       "cz": 415,
+       "rz": 300,
+       "ry": 139,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 422,
+      "depth": 828,
+      "depth2q": 362,
+      "ops": {
+       "rx": 595,
+       "cz": 422,
+       "rz": 276,
+       "ry": 123,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 419,
+      "depth": 850,
+      "depth2q": 364,
+      "ops": {
+       "rx": 583,
+       "cz": 419,
+       "rz": 295,
+       "ry": 143,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 421,
+      "depth": 832,
+      "depth2q": 359,
+      "ops": {
+       "rx": 596,
+       "cz": 421,
+       "rz": 297,
+       "ry": 136,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 9,
+    "n2q": 414,
+    "depth": 826,
+    "depth2q": 352,
+    "ops": {
+     "rx": 587,
+     "cz": 414,
+     "rz": 292,
+     "ry": 127,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     2,
+     0,
+     1,
+     3,
+     6,
+     4
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.008999999999999998,
+    "esp": {
+     "gates": 0.005643217029384553,
+     "readout": 0.9414801494009999,
+     "idle": 0.11013989612430895,
+     "esp_total": 0.0005851707141765278,
+     "esp_no_idle": 0.005312976811927235,
+     "circuit_time_s": 2.7959999999999803e-05,
+     "idle_time_s_by_qubit": {
+      "0": 1.8359999999999824e-05,
+      "1": 9.999999999999904e-06,
+      "2": 1.895999999999982e-05,
+      "3": 2.0059999999999805e-05,
+      "4": 1.3839999999999867e-05,
+      "6": 2.2559999999999808e-05
+     }
+    },
+    "dm_success_mean": 0.01922950905210019,
+    "dm_success_min": 0.012180182042838893,
+    "dm_success_max": 0.029817893353458916,
+    "dm_success_no_idle_mean": 0.024162004448182103,
+    "dm_success_by_input": [
+     0.029817893353458916,
+     0.023500384147379892,
+     0.02382919695254336,
+     0.019760379214856936,
+     0.024227671712196003,
+     0.019476011422408696,
+     0.018785352933898998,
+     0.01562790174707507,
+     0.0274487313542346,
+     0.021040253004452815,
+     0.022093741937658364,
+     0.02050187544895309,
+     0.020668070120725555,
+     0.019966349746301286,
+     0.017454853282233646,
+     0.015358041302629064,
+     0.028315007485047543,
+     0.021928161496874977,
+     0.02272580818725791,
+     0.01922516972628792,
+     0.02288111906219271,
+     0.022721370851611952,
+     0.01877827720417583,
+     0.021420427690357558,
+     0.016590487038616406,
+     0.02187748141958189,
+     0.018164323956310072,
+     0.015122404312546316,
+     0.012416865331396864,
+     0.01615908082237944,
+     0.012180182042838893,
+     0.014375180827524888,
+     0.017025038734891525,
+     0.013547382834290762,
+     0.01736106989005531,
+     0.014305849793520255,
+     0.016780553683526968,
+     0.01814307009156459,
+     0.014423650473477103,
+     0.01768734664306596,
+     0.015868680546203273,
+     0.018058682361604836
+    ],
+    "meta": {
+     "source": "Topology: Quantum Inspire public API GET https://api.quantum-inspire.com/backend_types (read Dec 2 2026 7:16 PM ET; message: Q8 affected by a TLS). Rates: OpenSuperQPlus demonstrator page (https://opensuperqplus.eu/quantum-demonstrators, read Dec 2 2026; undated averages): 1Q RB 99.80%, CZ native avg 99.10% (2Q Clifford RB 97%), readout 1%, T1 27 us, T2 36 us, 20/60 ns gates."
+    },
+    "wall_s": 130.7,
+    "run_at_et": "2026-12-02T19:28:34.736139-05:00"
+   },
+   "cost": {
+    "credits": 0,
+    "note": "free, no credit system; access needs an approved QI account; see check (c)"
+   },
+   "access": "Quantum Inspire (no account in use for research).",
+   "notes": "Lab rule: textbook circuits only on QI (clause 14 licence). Non-commercial terms: check (c)."
+  },
+  {
+   "rank": 12,
+   "key": "iqm_star24_hold_lazy_control",
+   "label": "IQM Star 24, best \"hold\" variant (hold_lazy_control)",
+   "dm_success_mean": 0.018187137750686068,
+   "res": {
+    "n2q": 741,
+    "cz": 265,
+    "move": 476,
+    "depth": 806,
+    "depth2q": 741,
+    "esp": {
+     "gates": 0.0009855029250809579,
+     "readout": 0.8983254920454384,
+     "idle": 0.000563193450708968,
+     "esp_total": 4.985965136251238e-07,
+     "esp_no_idle": 0.0008853024000855704,
+     "circuit_time_s": 8.052800000000106e-05,
+     "idle_time_s_by_qubit": {
+      "0": 6.075200000000109e-05,
+      "2": 6.748800000000107e-05,
+      "5": 6.43040000000011e-05,
+      "6": 6.404000000000109e-05,
+      "13": 6.19120000000011e-05,
+      "8": 6.816000000000107e-05
+     }
+    },
+    "dm_success_mean": 0.018187137750686068,
+    "dm_success_no_idle_mean": 0.019979058933180256,
+    "dm_success_min": 0.007011852904814847,
+    "dm_success_max": 0.03472670053240696,
+    "physical_qubits_used": 6,
+    "device_qubits": 24,
+    "logical_qubits": 6,
+    "ideal_check_wrong_inputs": 0,
+    "label": "IQM Star 24, best \"hold\" variant (hold_lazy_control)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "cost": {
+    "credits_per_second": 0.3,
+    "seconds_model_measured_rate": 20.5,
+    "seconds_iqm_calculator": 27.6,
+    "credits_low": 6.2,
+    "credits_high": 8.3,
+    "credits_high_x1.25_cap_rule": 10.3,
+    "balance_left_after": [
+     157.2,
+     159.3
+    ],
+    "december_cap_left_after_x1.25": [
+     19.2,
+     21.8
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "Reached by our Resonance token as alias \"sirius\" (24 qubits, 16 calibrated, resonator COMPR1); IQM labels Sirius as \"Star 24\".",
+   "notes": "Lab rule: no Sirius on the direct account (register, Nov 30). Star 24 is listed as beta."
+  },
+  {
+   "rank": 13,
+   "key": "iqm_star24_plain",
+   "label": "IQM Star 24 (sirius), plain MOVE mapping",
+   "dm_success_mean": 0.017743503330785983,
+   "res": {
+    "n2q": 739,
+    "cz": 265,
+    "move": 474,
+    "depth": 803,
+    "depth2q": 739,
+    "esp": {
+     "gates": 0.0001764719626745599,
+     "readout": 0.8914412924110696,
+     "idle": 0.0010139160008740275,
+     "esp_total": 1.5950358173202142e-07,
+     "esp_no_idle": 0.00015731439448092772,
+     "circuit_time_s": 8.0312000000001e-05,
+     "idle_time_s_by_qubit": {
+      "10": 5.991200000000105e-05,
+      "11": 6.696800000000103e-05,
+      "15": 6.572800000000103e-05,
+      "12": 6.334400000000104e-05,
+      "13": 6.232000000000104e-05,
+      "14": 6.713600000000102e-05
+     }
+    },
+    "dm_success_mean": 0.017743503330785983,
+    "dm_success_no_idle_mean": 0.01771357823621402,
+    "dm_success_min": 0.008018507176881942,
+    "dm_success_max": 0.03116275387606243,
+    "physical_qubits_used": 6,
+    "device_qubits": 24,
+    "logical_qubits": 6,
+    "ideal_check_wrong_inputs": 0,
+    "label": "IQM Star 24 (sirius), plain MOVE mapping",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "cost": {
+    "credits_per_second": 0.3,
+    "seconds_model_measured_rate": 20.5,
+    "seconds_iqm_calculator": 27.6,
+    "credits_low": 6.2,
+    "credits_high": 8.3,
+    "credits_high_x1.25_cap_rule": 10.3,
+    "balance_left_after": [
+     157.2,
+     159.3
+    ],
+    "december_cap_left_after_x1.25": [
+     19.2,
+     21.8
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "Reached by our Resonance token as alias \"sirius\" (24 qubits, 16 calibrated, resonator COMPR1); IQM labels Sirius as \"Star 24\".",
+   "notes": "Lab rule: no Sirius on the direct account (register, Nov 30). Star 24 is listed as beta."
+  },
+  {
+   "rank": 14,
+   "key": "rigetti_cepheus_108q",
+   "label": "Rigetti Cepheus-1-108Q (published medians)",
+   "dm_success_mean": 0.016705550726097196,
+   "res": {
+    "machine": "rigetti_cepheus_108q",
+    "label": "Rigetti Cepheus-1-108Q (published medians)",
+    "tag": "MODELED",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 4,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 419,
+      "depth": 892,
+      "depth2q": 359,
+      "ops": {
+       "rx": 640,
+       "cz": 419,
+       "rz": 399,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 423,
+      "depth": 898,
+      "depth2q": 358,
+      "ops": {
+       "rx": 648,
+       "cz": 423,
+       "rz": 400,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 418,
+      "depth": 894,
+      "depth2q": 363,
+      "ops": {
+       "rx": 633,
+       "cz": 418,
+       "rz": 383,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 414,
+      "depth": 886,
+      "depth2q": 352,
+      "ops": {
+       "rx": 623,
+       "cz": 414,
+       "rz": 389,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 421,
+      "depth": 902,
+      "depth2q": 359,
+      "ops": {
+       "rx": 639,
+       "cz": 421,
+       "rz": 395,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 427,
+      "depth": 915,
+      "depth2q": 370,
+      "ops": {
+       "rx": 640,
+       "cz": 427,
+       "rz": 393,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 422,
+      "depth": 901,
+      "depth2q": 365,
+      "ops": {
+       "rx": 635,
+       "cz": 422,
+       "rz": 395,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 425,
+      "depth": 899,
+      "depth2q": 361,
+      "ops": {
+       "rx": 648,
+       "cz": 425,
+       "rz": 391,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.1,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "physical_qubits_used": 6,
+    "device_qubits": 108,
+    "n2q": 414,
+    "depth": 886,
+    "depth2q": 352,
+    "ops": {
+     "rx": 623,
+     "cz": 414,
+     "rz": 389,
+     "measure": 6,
+     "barrier": 1
+    },
+    "initial_layout_phys": [
+     25,
+     26,
+     14,
+     2,
+     1,
+     13
+    ],
+    "ideal_check_wrong_inputs": 0,
+    "mean_2q_error_on_used_ops": 0.013119999999999996,
+    "esp": {
+     "gates": 0.0008129387402255438,
+     "readout": 0.8278328619275975,
+     "idle": 0.004999188185887585,
+     "esp_total": 3.364340686909821e-06,
+     "esp_no_idle": 0.0006729774038927276,
+     "circuit_time_s": 3.3439999999999856e-05,
+     "idle_time_s_by_qubit": {
+      "1": 2.7219999999999858e-05,
+      "14": 1.2319999999999987e-05,
+      "2": 2.419999999999987e-05,
+      "25": 2.2819999999999887e-05,
+      "13": 1.6919999999999943e-05,
+      "26": 2.2479999999999886e-05
+     }
+    },
+    "dm_success_mean": 0.016705550726097196,
+    "dm_success_min": 0.010068984378012681,
+    "dm_success_max": 0.026584536519529665,
+    "dm_success_no_idle_mean": 0.017764038649288775,
+    "dm_success_by_input": [
+     0.026584536519529665,
+     0.021122837449415996,
+     0.020680235006633452,
+     0.0174149117075545,
+     0.016748847509533975,
+     0.013704578424676293,
+     0.0143603918915455,
+     0.011803262176211315,
+     0.02644316032227738,
+     0.021372630630159286,
+     0.02038219782136402,
+     0.018496657034472112,
+     0.01603522315571175,
+     0.014628760356580275,
+     0.01444389392627835,
+     0.012272697149757057,
+     0.024853511826978304,
+     0.019419572195341205,
+     0.01948591723153219,
+     0.016785394022647872,
+     0.0156606851715264,
+     0.021527294611896942,
+     0.014203354552905017,
+     0.021682945875011125,
+     0.013528450963236963,
+     0.020670194770546126,
+     0.01366266150431515,
+     0.014939246189480842,
+     0.010068984378012681,
+     0.015274600735957019,
+     0.010333240520694476,
+     0.014098829618970165,
+     0.01683757010922956,
+     0.012100923080128759,
+     0.016796199837992534,
+     0.01227791935953664,
+     0.01620206993242655,
+     0.016659904146380435,
+     0.011667357873324374,
+     0.01774738784184944,
+     0.012308347662525613,
+     0.016345745401934914
+    ],
+    "meta": {
+     "source": "arXiv:2611.14114 Table 1 (Cepheus-1-108Q medians, test date 2026-07-11): 1Q 0.263%, 2Q 1.312%, RO 3.10%, gate 40/60 ns (vendor doc), T1/T2 25/9 us; <k>=3.61. Topology: 3x4 array of 3x3 chiplets = 9x12 square lattice (AWS Braket blog Jun 1 2026; 195 edges gives <k>=3.61, matching the paper). AWS blog: median 2Q fidelity 99.1% at launch (Apr 2026). Native CZ, RX, RZ."
+    },
+    "wall_s": 129.6,
+    "run_at_et": "2026-12-02T19:36:49.057624-05:00"
+   },
+   "cost": {
+    "usd_equiv_per_circuit": 0.435,
+    "spark_per_circuit_rounded_up": 1,
+    "spark_42_one_task_per_circuit": 42,
+    "usd_equiv_42_unrounded": 18.27,
+    "spark_if_one_task_for_all_42": 11,
+    "spark_balance": 25.0,
+    "spark_after_ghz11_repeat": -2.0,
+    "spark_after_ghz11_and_this": -44.0,
+    "ghz11_repeat_shares_credits": true,
+    "price_source": "openquantum.com/pricing (read Dec 2 2026), Public Compute; 1 Spark ~ $1 USD-equiv rounded up per job is MODELED from MEASURED charges (AQT 55-shot job $0.96 -> 1 Spark; Garnet-via-OQ 1024-shot job $1.07 -> 2 Spark). A quote is needed."
+   },
+   "access": "Through Open Quantum (Spark, Public Compute only).",
+   "notes": "Spark only runs on Public Compute (\"anonymized runs help advance the industry\"): Sterling to review before any original-research GO."
+  }
+ ],
+ "unranked": [
+  {
+   "key": "ibm_fez_fireopal",
+   "label": "IBM Heron ibm_fez via Q-CTRL Fire Opal (error-suppressed)",
+   "res": null,
+   "cost": {
+    "ibm_seconds_model": 15.3,
+    "ratio_used": 1.188,
+    "ratio_source": "MEASURED IBM seconds Fire Opal vs plain: GHZ-16 95/80, GHZ-18 103/88 (job_record.week5/6 aggregates)",
+    "fire_opal_trial": "10 workloads/day, trial ends Sun Dec 13 2026",
+    "left_after_mermin_and_this": [
+     9528,
+     9606
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "Fire Opal lists ibm_fez/kingston/marrakesh as supported (Q-CTRL docs).",
+   "notes": "Counts and success NOT modeled: Fire Opal compiles and suppresses errors server-side; there is no published error model to apply locally. Our only Fire Opal data are GHZ fidelity gains (GHZ-16 0.6046 -> 0.6382, GHZ-18 0.5742 -> 0.5900, ibm_fez), which do not transfer to this arithmetic block. Sterling holds Fire Opal runs unless they serve a planned test.",
+   "error_suppressed": true
+  },
+  {
+   "key": "ibm_kingston_fireopal",
+   "label": "IBM Heron ibm_kingston via Q-CTRL Fire Opal (error-suppressed)",
+   "res": null,
+   "cost": {
+    "ibm_seconds_model": 15.5,
+    "ratio_used": 1.188,
+    "ratio_source": "MEASURED IBM seconds Fire Opal vs plain: GHZ-16 95/80, GHZ-18 103/88 (job_record.week5/6 aggregates)",
+    "fire_opal_trial": "10 workloads/day, trial ends Sun Dec 13 2026",
+    "left_after_mermin_and_this": [
+     9528,
+     9606
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "Fire Opal lists ibm_fez/kingston/marrakesh as supported (Q-CTRL docs).",
+   "notes": "Counts and success NOT modeled: Fire Opal compiles and suppresses errors server-side; there is no published error model to apply locally. Our only Fire Opal data are GHZ fidelity gains (GHZ-16 0.6046 -> 0.6382, GHZ-18 0.5742 -> 0.5900, ibm_fez), which do not transfer to this arithmetic block. Sterling holds Fire Opal runs unless they serve a planned test.",
+   "error_suppressed": true
+  },
+  {
+   "key": "ibm_marrakesh_fireopal",
+   "label": "IBM Heron ibm_marrakesh via Q-CTRL Fire Opal (error-suppressed)",
+   "res": null,
+   "cost": {
+    "ibm_seconds_model": 15.6,
+    "ratio_used": 1.188,
+    "ratio_source": "MEASURED IBM seconds Fire Opal vs plain: GHZ-16 95/80, GHZ-18 103/88 (job_record.week5/6 aggregates)",
+    "fire_opal_trial": "10 workloads/day, trial ends Sun Dec 13 2026",
+    "left_after_mermin_and_this": [
+     9528,
+     9605
+    ],
+    "ghz11_repeat_shares_credits": false
+   },
+   "access": "Fire Opal lists ibm_fez/kingston/marrakesh as supported (Q-CTRL docs).",
+   "notes": "Counts and success NOT modeled: Fire Opal compiles and suppresses errors server-side; there is no published error model to apply locally. Our only Fire Opal data are GHZ fidelity gains (GHZ-16 0.6046 -> 0.6382, GHZ-18 0.5742 -> 0.5900, ibm_fez), which do not transfer to this arithmetic block. Sterling holds Fire Opal runs unless they serve a planned test.",
+   "error_suppressed": true
+  },
+  {
+   "key": "nighthawk_fireopal",
+   "label": "IBM Nighthawk via Fire Opal (error-suppressed)",
+   "res": null,
+   "cost": {
+    "available_to_us": false
+   },
+   "access": "Fire Opal supports ibm_miami/ibm_phoenix (Q-CTRL, Sep 2026) but our IBM account does not list Nighthawk.",
+   "notes": "Not runnable on our plan today; not modeled.",
+   "error_suppressed": true
+  },
+  {
+   "key": "callisto",
+   "label": "C12 Callisto emulator (13 qubits, all-to-all, iSWAP)",
+   "res": {
+    "machine": "callisto",
+    "label": "C12 Callisto emulator (13 qubits, all-to-all, iSWAP)",
+    "tag": "MODELED (counts only)",
+    "seeds": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "best_seed": 1,
+    "compile_rows": [
+     {
+      "seed": 1,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 2,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 3,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 4,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 5,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 6,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 7,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     },
+     {
+      "seed": 8,
+      "n2q": 448,
+      "depth": 1099,
+      "depth2q": 382,
+      "ops": {
+       "rz": 853,
+       "ry": 651,
+       "iswap": 448,
+       "rx": 249,
+       "measure": 6,
+       "barrier": 1
+      },
+      "secs": 0.0,
+      "phys_used": 6
+     }
+    ],
+    "logical_qubits": 6,
+    "device_qubits": 13,
+    "physical_qubits_used": 6,
+    "n2q": 448,
+    "depth": 1099,
+    "depth2q": 382,
+    "ops": {
+     "rz": 853,
+     "ry": 651,
+     "iswap": 448,
+     "rx": 249,
+     "measure": 6,
+     "barrier": 1
+    },
+    "success": "not modeled: Callisto error rates are not published as text (proprietary noise model)",
+    "meta": {
+     "source": "C12 Callisto docs https://c12qe.github.io/c12-callisto-clients/2.%20Using_the_C12_emulator.html (read Dec 2 2026): 13 qubits, all-to-all, basis rx/ry/rz + iswap (and squared_iswap), max 10 circuits per batch. Error rates are a proprietary noise model; the fidelity table on that page is an image, not text. No rate used."
+    },
+    "wall_s": 0.3,
+    "run_at_et": "2026-12-02T19:29:54.948839-05:00"
+   },
+   "cost": {
+    "credits": 0,
+    "usd": 0,
+    "batches_needed": 5,
+    "note": "free emulator; max 10 circuits per batch; web builder only (no API token on the box)"
+   },
+   "access": "C12 web builder (signed-in session by Sterling, as for jobs 9/10).",
+   "notes": "Emulator: simulated section only. Block (6 qubits) fits 13; the full 15-qubit Shor-21 circuit does not.",
+   "error_suppressed": false
+  }
+ ],
+ "star24": {
+  "machine": "iqm_star24",
+  "label": "IQM Star 24 (Resonance alias sirius), live Dec 2 metrics, offline compile",
+  "tag": "MODELED",
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "seed_note": "initial layout is fixed (top-6 qubits); all 8 seeds gave identical counts (logs/run_star24.log)",
+  "best_seed_by_plain_total": 1,
+  "qubits_chosen_top6": [
+   "QB1",
+   "QB3",
+   "QB9",
+   "QB20",
+   "QB11",
+   "QB8"
+  ],
+  "qubit_choice_rule": "Requested initial layout: top 6 by cz(q,COMPR1) fid x sqrt(MOVE-pair fid) x prx fid x (1-readout err). Star is all-to-all via the resonator so no SWAPs are needed.",
+  "plain_layout_note": "IQM transpile_to_IQM MOVE routing did not keep the requested top-6 initial_layout. The compiled plain circuit acts on the six qubits in measA (the measure_all map). That measurement-derived layout is used for plain ESP/DM/ideal-check. The Qiskit initial_layout field still lists the requested top-6 and does not match the ops; using it makes 40/42 ideal-check inputs fail (states are prepared on unused qubits). Hold variants are built from the fictional (no-MOVE-routing) circuit, which does keep the requested top-6.",
+  "calibrated_qubits": [
+   "QB1",
+   "QB2",
+   "QB3",
+   "QB4",
+   "QB5",
+   "QB8",
+   "QB9",
+   "QB10",
+   "QB11",
+   "QB13",
+   "QB15",
+   "QB17",
+   "QB19",
+   "QB20",
+   "QB21",
+   "QB23"
+  ],
+  "n_calibrated": 16,
+  "move_counted_as_two_qubit": true,
+  "move_counted_as_two_qubit_note": "Each MOVE is counted in n2q_total (CZ + MOVE) and is given a two-qubit depolarizing error in ESP and DM success. Per-MOVE error = 1 - sqrt(F_irb.move, n_interleaved_gates=2); the IRB figure is read as a MOVE pair (in+out). This is a MODELED interpretation.",
+  "move_error_model": "per-MOVE error = 1 - sqrt(F_irb.move, n_interleaved_gates=2), i.e. the IRB figure is read as a MOVE pair (in+out); MODELED interpretation",
+  "resonator_idle": "no decoherence applied while a state sits in COMPR1 (resonator T1/T2 not in the quality-metric set): optimistic for the hold variants",
+  "error_rate_source": "IQM Resonance quality-metric sets + calibration-set gate durations, read-only GET with GSM secret [removed] v1, Wed Dec 2 2026 7:13-7:20 PM ET. Garnet cal set 5c36e696 (created Dec 1 9:47 PM ET), Emerald 8c215443 (Dec 2 12:15 AM ET), Sirius/Star 24 04dcb330 (Dec 2 12:48 AM ET). data/iqm_backends_readonly_2026-12-02.json, data/iqm_gate_durations_readonly_2026-12-02.json",
+  "unavailable_rates": "COMPR1 (central resonator) T1 and T2 are not in the Dec 2 quality-metric set, so resonator idle is not modeled. 8 of 24 qubits (QB6, QB7, QB12, QB14, QB16, QB18, QB22, QB24) have no CZ/MOVE/PRX/readout/T1/T2 metrics and were not used. A published device-wide median set separate from this live calibration was not used.",
+  "per_seed": [
+   {
+    "seed": 1,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   },
+   {
+    "seed": 2,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   },
+   {
+    "seed": 3,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   },
+   {
+    "seed": 4,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   },
+   {
+    "seed": 5,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   },
+   {
+    "seed": 6,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   },
+   {
+    "seed": 7,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   },
+   {
+    "seed": 8,
+    "plain_cz": 265,
+    "plain_move": 474,
+    "fictional_cz": 265,
+    "control_phys": "QB8",
+    "busiest_phys": "QB20",
+    "hold_lazy_control_move": 476,
+    "hold_lazy_control_cz": 265,
+    "hold_strict_control_move": 770,
+    "hold_strict_control_cz": 265,
+    "hold_lazy_busiest_move": 484,
+    "hold_lazy_busiest_cz": 265,
+    "hold_strict_busiest_move": 534,
+    "hold_strict_busiest_cz": 265,
+    "plain_depth": 803,
+    "plain_depth2q": 739,
+    "busy_cz_by_qubit": {
+     "QB20": 109,
+     "QB1": 106,
+     "QB9": 90,
+     "QB8": 88,
+     "QB3": 70,
+     "QB11": 67
+    }
+   }
+  ],
+  "durations_s": {
+   "prx": 4e-08,
+   "cz": 1.36e-07,
+   "move": 8.8e-08
+  },
+  "logical_qubits": 6,
+  "physical_qubits_used": 6,
+  "device_qubits": 24,
+  "busiest_qubit": {
+   "phys": "QB20",
+   "logical": 3,
+   "control_phys": "QB8",
+   "control_logical": 5
+  },
+  "busiest_is_control_all_seeds": false,
+  "plain_qubits_used": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "plain": {
+   "variant": "plain mapping (IQM transpile_to_IQM MOVE routing)",
+   "cz": 265,
+   "move": 474,
+   "n2q_total": 739,
+   "depth": 803,
+   "depth2q": 739,
+   "esp": {
+    "gates": 0.0001764719626745599,
+    "readout": 0.8914412924110696,
+    "idle": 0.0010139160008740275,
+    "esp_total": 1.5950358173202142e-07,
+    "esp_no_idle": 0.00015731439448092772,
+    "circuit_time_s": 8.0312000000001e-05,
+    "idle_time_s_by_qubit": {
+     "10": 5.991200000000105e-05,
+     "11": 6.696800000000103e-05,
+     "15": 6.572800000000103e-05,
+     "12": 6.334400000000104e-05,
+     "13": 6.232000000000104e-05,
+     "14": 6.713600000000102e-05
+    }
+   },
+   "mean_2q_error_on_used_ops": 0.011024714267275658,
+   "n2q": 739,
+   "ideal_check_wrong_inputs": 0,
+   "dm_success_by_input": [
+    0.03116275387606243,
+    0.029437459707030163,
+    0.02782887574837141,
+    0.025683735585630862,
+    0.014491220798086008,
+    0.013482503608179172,
+    0.01157096600027226,
+    0.010911017119574635,
+    0.03011385124760659,
+    0.02757418802989926,
+    0.027450865738837243,
+    0.024228591833235117,
+    0.014289389813621944,
+    0.012686398390334057,
+    0.01126674001513325,
+    0.010349089235827167,
+    0.02443751945451684,
+    0.023977032764032083,
+    0.021561958279506754,
+    0.018798160185892865,
+    0.011325065796548057,
+    0.023861866795005782,
+    0.010949838579583027,
+    0.02310738203816426,
+    0.010952716722635033,
+    0.018706224506424247,
+    0.008594773756430698,
+    0.017996366926459586,
+    0.008146723294488263,
+    0.01846730046524696,
+    0.008018507176881942,
+    0.014830002369704321,
+    0.02091461772702974,
+    0.008763129444885186,
+    0.020986879473968968,
+    0.008673235651917448,
+    0.01650166435300552,
+    0.023849012762729348,
+    0.010269268616269462,
+    0.02136813698738044,
+    0.00976014901447409,
+    0.017881960002128737
+   ],
+   "dm_success_mean": 0.017743503330785983,
+   "dm_success_min": 0.008018507176881942,
+   "dm_success_max": 0.03116275387606243,
+   "dm_success_no_idle_by_input": [
+    0.02019197824755807,
+    0.01897364045851555,
+    0.019060943228944874,
+    0.018070496151446395,
+    0.019224877054911126,
+    0.01810804564037122,
+    0.01819791058197636,
+    0.017233264724187645,
+    0.018946036952692057,
+    0.01771772782493216,
+    0.018279015651938596,
+    0.017178538027325094,
+    0.018075357356351834,
+    0.017254097466880305,
+    0.01746963888301237,
+    0.016662309894463444,
+    0.019373856813632205,
+    0.01815784899147396,
+    0.018318040447660115,
+    0.01729933638127667,
+    0.018446843334777734,
+    0.0192621831791305,
+    0.018306513314926602,
+    0.017973742672121016,
+    0.017150920214638505,
+    0.018442602159261086,
+    0.017623343846386395,
+    0.016793442733899627,
+    0.015961162701281,
+    0.016621338062305577,
+    0.01575151753182105,
+    0.01610756462591169,
+    0.017612020278188773,
+    0.016618793389885988,
+    0.017431349792309637,
+    0.016757489470659505,
+    0.01711023557377511,
+    0.018064969468856686,
+    0.017140116970843174,
+    0.017140170863938303,
+    0.01641448706640429,
+    0.017446517890116666
+   ],
+   "dm_success_no_idle_mean": 0.01771357823621402
+  },
+  "hold_lazy_control": {
+   "variant": "held qubit goes into COMPR1 whenever it takes part in a CZ and stays; leaves only for its own 1q gates/readout or a CZ not involving it (held qubit = control, QB8)",
+   "cz": 265,
+   "move": 476,
+   "n2q_total": 741,
+   "depth": 806,
+   "depth2q": 741,
+   "esp": {
+    "gates": 0.0009855029250809579,
+    "readout": 0.8983254920454384,
+    "idle": 0.000563193450708968,
+    "esp_total": 4.985965136251238e-07,
+    "esp_no_idle": 0.0008853024000855704,
+    "circuit_time_s": 8.052800000000106e-05,
+    "idle_time_s_by_qubit": {
+     "0": 6.075200000000109e-05,
+     "2": 6.748800000000107e-05,
+     "5": 6.43040000000011e-05,
+     "6": 6.404000000000109e-05,
+     "13": 6.19120000000011e-05,
+     "8": 6.816000000000107e-05
+    }
+   },
+   "mean_2q_error_on_used_ops": 0.008624483989150793,
+   "n2q": 741,
+   "ideal_check_wrong_inputs": 0,
+   "dm_success_by_input": [
+    0.03472670053240696,
+    0.033161233098083755,
+    0.031712703853873564,
+    0.029425916677550797,
+    0.018378059180760426,
+    0.017198691700123402,
+    0.01464968790186023,
+    0.013966217037406515,
+    0.03456792384442167,
+    0.03159824340274037,
+    0.032629265231115756,
+    0.028139296527823945,
+    0.01876788670724816,
+    0.016246289215707244,
+    0.014577629788221769,
+    0.01346316627966538,
+    0.02300804279081074,
+    0.022934240349786302,
+    0.020666684238156416,
+    0.01781474095852446,
+    0.012083533405040552,
+    0.02106967941557413,
+    0.010769057220352105,
+    0.02032345724552633,
+    0.010949116374182683,
+    0.013643238533947248,
+    0.007011852904814847,
+    0.016034424252681378,
+    0.008078167479231256,
+    0.016482065641016744,
+    0.007996137614482144,
+    0.011028448282857225,
+    0.018818931310423885,
+    0.008635577070972136,
+    0.01908934402616082,
+    0.008576368933047387,
+    0.012306185376029006,
+    0.021590576110706007,
+    0.010200887844884796,
+    0.018859762192505167,
+    0.009534914043093496,
+    0.013145440934997582
+   ],
+   "dm_success_mean": 0.018187137750686068,
+   "dm_success_min": 0.007011852904814847,
+   "dm_success_max": 0.03472670053240696,
+   "dm_success_no_idle_by_input": [
+    0.023245520888331143,
+    0.0219031324243896,
+    0.02185418938923154,
+    0.020913562144248738,
+    0.022298171539664468,
+    0.021090964700833586,
+    0.02109922157854309,
+    0.0201779299624416,
+    0.02113898941034759,
+    0.01972336707986454,
+    0.020504016218585393,
+    0.019257580586300976,
+    0.020480973041927402,
+    0.01987948089498374,
+    0.01990433711541027,
+    0.019295963805081213,
+    0.021950904669594266,
+    0.02066096773105359,
+    0.020745351243933906,
+    0.01971896123931422,
+    0.02112888915849852,
+    0.02140605766221293,
+    0.020527308097639124,
+    0.019734084924326625,
+    0.018965853931301957,
+    0.02020763688708051,
+    0.01958427625998041,
+    0.018750473824027614,
+    0.017928433477774796,
+    0.018651657373173293,
+    0.017653509300744025,
+    0.01779931260123561,
+    0.019358469036138852,
+    0.018456087202366703,
+    0.019273675333267057,
+    0.01869754653112419,
+    0.018813096636911934,
+    0.020246417637069285,
+    0.01918154555507431,
+    0.018950397524577386,
+    0.018502241207771983,
+    0.01945991936719276
+   ],
+   "dm_success_no_idle_mean": 0.019979058933180256
+  },
+  "hold_strict_control": {
+   "variant": "as hold_lazy, plus the held qubit is put back into COMPR1 right after every CZ not involving it, when its next operation is a CZ (held qubit = control, QB8)",
+   "cz": 265,
+   "move": 770,
+   "n2q_total": 1035,
+   "depth": 1070,
+   "depth2q": 1035,
+   "esp": {
+    "gates": 0.0002911608068198357,
+    "readout": 0.8983254920454384,
+    "idle": 0.00037614816612611317,
+    "esp_total": 9.838425173247607e-08,
+    "esp_no_idle": 0.0002615571750507758,
+    "circuit_time_s": 0.00010520000000000185,
+    "idle_time_s_by_qubit": {
+     "0": 8.542400000000188e-05,
+     "2": 9.208000000000187e-05,
+     "5": 6.627200000000163e-05,
+     "6": 8.832000000000188e-05,
+     "13": 8.437600000000189e-05,
+     "8": 9.216800000000187e-05
+    }
+   },
+   "mean_2q_error_on_used_ops": 0.00735028276264476,
+   "n2q": 1035,
+   "ideal_check_wrong_inputs": 0
+  },
+  "hold_lazy_busiest": {
+   "variant": "held qubit goes into COMPR1 whenever it takes part in a CZ and stays; leaves only for its own 1q gates/readout or a CZ not involving it (held qubit = busiest, QB20)",
+   "cz": 265,
+   "move": 484,
+   "n2q_total": 749,
+   "depth": 820,
+   "depth2q": 749,
+   "esp": {
+    "gates": 0.0009819820849779287,
+    "readout": 0.8983254920454384,
+    "idle": 0.0005549309728454627,
+    "esp_total": 4.895265529331918e-07,
+    "esp_no_idle": 0.0008821395396676033,
+    "circuit_time_s": 8.147200000000103e-05,
+    "idle_time_s_by_qubit": {
+     "0": 6.179200000000106e-05,
+     "2": 6.876800000000105e-05,
+     "5": 6.564800000000105e-05,
+     "6": 6.486400000000105e-05,
+     "13": 6.157600000000108e-05,
+     "8": 6.896800000000104e-05
+    }
+   },
+   "mean_2q_error_on_used_ops": 0.008537297024958437,
+   "n2q": 749,
+   "ideal_check_wrong_inputs": 0
+  },
+  "hold_strict_busiest": {
+   "variant": "as hold_lazy, plus the held qubit is put back into COMPR1 right after every CZ not involving it, when its next operation is a CZ (held qubit = busiest, QB20)",
+   "cz": 265,
+   "move": 534,
+   "n2q_total": 799,
+   "depth": 864,
+   "depth2q": 799,
+   "esp": {
+    "gates": 0.0008043285231131276,
+    "readout": 0.8983254920454384,
+    "idle": 0.0005211879551656063,
+    "esp_total": 3.765837400704427e-07,
+    "esp_no_idle": 0.0007225488162917811,
+    "circuit_time_s": 8.563200000000116e-05,
+    "idle_time_s_by_qubit": {
+     "0": 6.58160000000012e-05,
+     "2": 7.288800000000118e-05,
+     "5": 6.980800000000119e-05,
+     "6": 6.902400000000119e-05,
+     "13": 6.151200000000122e-05,
+     "8": 7.312800000000117e-05
+    }
+   },
+   "mean_2q_error_on_used_ops": 0.008252306617768206,
+   "n2q": 799,
+   "ideal_check_wrong_inputs": 0
+  },
+  "best_hold_variant": "hold_lazy_control",
+  "stage": "done",
+  "transpile_wall_s": 0.8,
+  "run_at_et": "2026-12-02T21:03:47.384498-05:00",
+  "ideal_wall_s": 4.5,
+  "plain_qubit_names": [
+   "QB15",
+   "QB17",
+   "QB19",
+   "QB20",
+   "QB21",
+   "QB23"
+  ]
+ }
+}

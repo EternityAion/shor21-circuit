@@ -1,0 +1,241 @@
+{
+ "doc": "S4: compact numeric extract from don't-care search JSONs. Run when the JSONs exist. MEASURED.",
+ "items": [
+  {
+   "file": "s4_dontcare_search_run1.json",
+   "sha256": "0fd74ae8fbbd88b981df155eab92ee145431cdf17641174cd60947db6d6709c7",
+   "label": "no_ancilla",
+   "seconds_per_worker": 10800.0,
+   "n_workers": 4,
+   "iterations_per_worker": [
+    473530,
+    474750,
+    473064,
+    470780
+   ],
+   "iterations_total": 1892124,
+   "start_counts": {
+    "x": 8,
+    "cx": 21,
+    "ccx": 41
+   },
+   "best_counts": {
+    "x": 8,
+    "cx": 19,
+    "ccx": 41
+   },
+   "per_worker_best": [
+    {
+     "x": 8,
+     "cx": 19,
+     "ccx": 41
+    },
+    {
+     "x": 8,
+     "cx": 19,
+     "ccx": 41
+    },
+    {
+     "x": 8,
+     "cx": 19,
+     "ccx": 41
+    },
+    {
+     "x": 8,
+     "cx": 19,
+     "ccx": 41
+    }
+   ],
+   "improvements": [
+    [
+     [
+      1.8,
+      {
+       "x": 8,
+       "cx": 20,
+       "ccx": 41
+      }
+     ],
+     [
+      1.9,
+      {
+       "x": 8,
+       "cx": 19,
+       "ccx": 41
+      }
+     ]
+    ],
+    [
+     [
+      3.2,
+      {
+       "x": 8,
+       "cx": 20,
+       "ccx": 41
+      }
+     ],
+     [
+      3.3,
+      {
+       "x": 8,
+       "cx": 19,
+       "ccx": 41
+      }
+     ]
+    ],
+    [
+     [
+      1.6,
+      {
+       "x": 8,
+       "cx": 20,
+       "ccx": 41
+      }
+     ],
+     [
+      1.7,
+      {
+       "x": 8,
+       "cx": 19,
+       "ccx": 41
+      }
+     ]
+    ],
+    [
+     [
+      0.3,
+      {
+       "x": 8,
+       "cx": 20,
+       "ccx": 41
+      }
+     ],
+     [
+      0.3,
+      {
+       "x": 8,
+       "cx": 19,
+       "ccx": 41
+      }
+     ]
+    ]
+   ],
+   "verified_42_spec_points": true,
+   "ctrl0_identity_on_all_32": true,
+   "reverse_is_x16_on_0_20": true,
+   "action_on_21_31_ctrl1": {
+    "21": 21,
+    "22": 22,
+    "23": 23,
+    "24": 24,
+    "25": 25,
+    "26": 26,
+    "27": 27,
+    "28": 30,
+    "29": 28,
+    "30": 29,
+    "31": 31
+   },
+   "keys": [
+    "action_on_21_31_ctrl1",
+    "best_circuit",
+    "best_counts",
+    "ctrl0_identity_on_all_32",
+    "method",
+    "reverse_is_x16_on_0_20",
+    "seconds_per_worker",
+    "start_counts",
+    "verified_42_spec_points",
+    "workers"
+   ]
+  },
+  {
+   "file": "s4_dontcare_search_anc_run1.json",
+   "sha256": "f7d253f6b19ffe1cc6d955acd48328386a20e01c490935b46c9815e6de85f61b",
+   "label": "one_clean_ancilla",
+   "seconds_per_worker": 10800.0,
+   "n_workers": 2,
+   "iterations_per_worker": [
+    453317,
+    452881
+   ],
+   "iterations_total": 906198,
+   "start_counts": {
+    "x": 8,
+    "cx": 21,
+    "ccx": 41
+   },
+   "best_counts": {
+    "x": 8,
+    "cx": 19,
+    "ccx": 41
+   },
+   "per_worker_best": [
+    {
+     "x": 8,
+     "cx": 19,
+     "ccx": 41
+    },
+    {
+     "x": 8,
+     "cx": 19,
+     "ccx": 41
+    }
+   ],
+   "improvements": [
+    [
+     [
+      1.3,
+      {
+       "x": 8,
+       "cx": 20,
+       "ccx": 41
+      }
+     ],
+     [
+      1.4,
+      {
+       "x": 8,
+       "cx": 19,
+       "ccx": 41
+      }
+     ]
+    ],
+    [
+     [
+      0.1,
+      {
+       "x": 8,
+       "cx": 20,
+       "ccx": 41
+      }
+     ],
+     [
+      0.2,
+      {
+       "x": 8,
+       "cx": 19,
+       "ccx": 41
+      }
+     ]
+    ]
+   ],
+   "verified_42_spec_points": true,
+   "ctrl0_identity_on_all_32": null,
+   "reverse_is_x16_on_0_20": true,
+   "action_on_21_31_ctrl1": null,
+   "keys": [
+    "ancilla_used",
+    "best_circuit",
+    "best_counts",
+    "ctrl0_identity_on_all_32_anc0",
+    "method",
+    "reverse_is_x16_on_0_20",
+    "seconds_per_worker",
+    "start_counts",
+    "verified_42_spec_points",
+    "workers"
+   ]
+  }
+ ]
+}

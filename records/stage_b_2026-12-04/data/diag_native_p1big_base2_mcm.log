@@ -1,0 +1,1 @@
+{'variant': 'base2_mcm', 'ops': {'rz': 4171, 'cx': 2171, 'sx': 1190, 'x': 73, 'if_else': 45, 'measure': 10}, 'native_lobe': np.float64(0.0765), 'native_se': 0.005943389184631947, 'pipeline_lobe_400traj': np.float64(0.08270743641243197)}

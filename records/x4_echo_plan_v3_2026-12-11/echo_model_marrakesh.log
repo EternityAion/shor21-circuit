@@ -1,0 +1,14 @@
+/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_v3_2026-12-11/echo_model_v3.py:68: DeprecationWarning: The property ``qiskit.circuit.quantumcircuit.QuantumCircuit.duration`` is deprecated as of Qiskit 1.3.0. It will be removed in Qiskit 3.0.0.
+  info['duration_s']=sc.duration if sc.duration is None else sc.duration*(DUR['dt_s'] if sc.unit=='dt' else 1)
+/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_v3_2026-12-11/echo_model_v3.py:68: DeprecationWarning: The property ``qiskit.circuit.quantumcircuit.QuantumCircuit.unit`` is deprecated as of Qiskit 1.3.0. It will be removed in Qiskit 3.0.0.
+  info['duration_s']=sc.duration if sc.duration is None else sc.duration*(DUR['dt_s'] if sc.unit=='dt' else 1)
+ideal echo returns all 42 inputs: True routed cz 918 qubits used 6 [1, 2, 3, 4, 5, 16] init [5, 16, 2, 3, 1, 4] final [4, 5, 2, 16, 1, 3]
+p2x0.75_DDon_T2x1.0 0.0642 0.0612 0.0672 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 1125, 'delays': 1666} 57
+p2x0.75_DDoff_T2x1.0 0.0715 0.0595 0.0836 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 73, 'delays': 614} 28
+p2x0.75_DDoff_T2x0.5 0.0547 0.0448 0.0645 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 73, 'delays': 614} 29
+p2x1.0_DDon_T2x1.0 0.0485 0.0462 0.0509 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 1125, 'delays': 1666} 55
+p2x1.0_DDoff_T2x1.0 0.0536 0.0447 0.0626 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 73, 'delays': 614} 28
+p2x1.0_DDoff_T2x0.5 0.0426 0.0352 0.0501 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 73, 'delays': 614} 27
+p2x1.5_DDon_T2x1.0 0.0313 0.0298 0.0328 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 1125, 'delays': 1666} 54
+p2x1.5_DDoff_T2x1.0 0.034 0.0287 0.0392 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 73, 'delays': 614} 28
+p2x1.5_DDoff_T2x0.5 0.0291 0.0246 0.0337 {'duration_s': 9.097200000000001e-05, 'n_x_gates': 73, 'delays': 614} 27

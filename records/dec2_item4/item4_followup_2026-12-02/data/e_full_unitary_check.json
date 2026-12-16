@@ -1,0 +1,53 @@
+{
+ "U1_A1_equals_gidney_exact": {
+  "max_abs_diff": 0.0,
+  "equal": true
+ },
+ "U2_A1_42cases": {
+  "max_amplitude_loss": 0.0,
+  "max_relative_phase_dev": 0.0,
+  "global_phase_rad": 0.0
+ },
+ "U3_rp_vs_A1_full64": {
+  "max_abs_diff_after_global_phase": 3.0873900847240913e-14,
+  "global_phase_rad": -1.8996654402446947e-13,
+  "equivalent": true,
+  "is_unitary": true,
+  "42cases": {
+   "max_amplitude_loss": 8.43769498715119e-15,
+   "max_relative_phase_dev": 3.087390084724093e-14,
+   "global_phase_rad": -1.8996654402446947e-13
+  }
+ },
+ "U3_sw5_vs_A1_full64": {
+  "max_abs_diff_after_global_phase": 3.2896237860551404e-14,
+  "global_phase_rad": -2.3781641932324933e-13,
+  "equivalent": true,
+  "is_unitary": true,
+  "42cases": {
+   "max_amplitude_loss": 7.771561172376096e-15,
+   "max_relative_phase_dev": 3.2896237860551246e-14,
+   "global_phase_rad": -2.3781641932324933e-13
+  }
+ },
+ "U3_cx6_vs_A1_full64": {
+  "max_abs_diff_after_global_phase": 1.2826024558884033e-14,
+  "global_phase_rad": 2.4780858204045616e-14,
+  "equivalent": true,
+  "is_unitary": true,
+  "42cases": {
+   "max_amplitude_loss": 9.325873406851315e-15,
+   "max_relative_phase_dev": 1.199092264707665e-14,
+   "global_phase_rad": 2.4780858204045616e-14
+  }
+ },
+ "U4_reverse": {
+  "x16_on_42": true,
+  "rev_is_dagger": true
+ },
+ "U5_ancilla_variant": {
+  "ancilla_line_used": false,
+  "ancilla_returns_0_for_all_64_inputs": true,
+  "restricted_equals_gidney": true
+ }
+}

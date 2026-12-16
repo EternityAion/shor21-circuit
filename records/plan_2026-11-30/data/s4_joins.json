@@ -1,0 +1,77 @@
+{
+ "merge_inside_block": {
+  "merges_applied": 0,
+  "counts_after": {
+   "x": 8,
+   "cx": 21,
+   "ccx": 41
+  },
+  "verified": true
+ },
+ "generic_optimise_block": {
+  "counts": {
+   "x": 8,
+   "cx": 19,
+   "ccx": 41
+  },
+  "verified": true
+ },
+ "joins": {
+  "x4 then x16 (Gidney join, mirror)": {
+   "before": {
+    "x": 16,
+    "cx": 42,
+    "ccx": 82
+   },
+   "after_generic_optimisation": {
+    "x": 14,
+    "cx": 40,
+    "ccx": 81
+   },
+   "toffoli_saved": 1,
+   "cnot_saved": 2
+  },
+  "x16 then x4 (Gidney join, mirror)": {
+   "before": {
+    "x": 16,
+    "cx": 42,
+    "ccx": 82
+   },
+   "after_generic_optimisation": {
+    "x": 16,
+    "cx": 37,
+    "ccx": 81
+   },
+   "toffoli_saved": 1,
+   "cnot_saved": 5
+  },
+  "x4 then x4 (constant-swap test)": {
+   "before": {
+    "x": 16,
+    "cx": 42,
+    "ccx": 82
+   },
+   "after_generic_optimisation": {
+    "x": 16,
+    "cx": 40,
+    "ccx": 82
+   },
+   "toffoli_saved": 0,
+   "cnot_saved": 2
+  },
+  "x16 then x16 (constant-swap test)": {
+   "before": {
+    "x": 16,
+    "cx": 42,
+    "ccx": 82
+   },
+   "after_generic_optimisation": {
+    "x": 16,
+    "cx": 38,
+    "ccx": 82
+   },
+   "toffoli_saved": 0,
+   "cnot_saved": 4
+  }
+ }
+}

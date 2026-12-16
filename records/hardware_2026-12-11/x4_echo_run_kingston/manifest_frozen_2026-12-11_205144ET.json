@@ -1,0 +1,1543 @@
+{
+ "record": "x4_echo_ibm_kingston_2026-12-11",
+ "authority": "Sterling t1246u, Fri Dec 11 2026 8:49 PM ET: GO. Run plan v3 (sha256 59fba14f...) exactly as written: ibm_kingston first, then ibm_marrakesh, one job each...",
+ "plan": {
+  "path": "/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_v3_2026-12-11/PLAN_X4_ECHO_KINGSTON_MARRAKESH_2026-12-11_v3.md",
+  "sha256": "59fba14f29a3ccdc80dbe4427a10be26e5a7a6c8a34db8856d0a6f5d0d0c1dbd"
+ },
+ "prediction": {
+  "path": "/workspace/eternity-qjr/research/shor21_2026-12-01/x4_echo_plan_v3_2026-12-11/X4_ECHO_PREDICTION_IBM_KINGSTON_2026-12-11.md",
+  "sha256": "edc10c212a263e7a95a2bc3bb70474eb1b1554730aaee293bfc0b804905b22ea"
+ },
+ "machine": "ibm_kingston",
+ "prepared_ET": "2026-12-11 08:51:44 PM ET",
+ "calibration_last_update": "2026-12-11 19:52:25-05:00",
+ "calibration_file": {
+  "name": "calibration_prepare_2026-12-11_205144ET.json",
+  "sha256": "dc3958bdc8e41e4b68783fcef10fba9b85854fd8bff781572cdf1d52faf3a1d5"
+ },
+ "compile": {
+  "rule": "transpile(core, coupling_map=ibm_kingston, basis_gates=[cz,rz,sx,x], optimization_level=2, seed_transpiler=2026)",
+  "routed_ops": {
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "x": 70,
+   "barrier": 1
+  },
+  "sabre_qubits": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   16
+  ],
+  "initial_layout": [
+   5,
+   16,
+   2,
+   3,
+   1,
+   4
+  ],
+  "final_layout": [
+   4,
+   5,
+   2,
+   16,
+   1,
+   3
+  ],
+  "cz_per_edge": {
+   "1-2": 144,
+   "2-3": 234,
+   "3-4": 256,
+   "3-16": 136,
+   "4-5": 148
+  }
+ },
+ "qubit_rule": {
+  "pick": {
+   "phys_for_used": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    79
+   ],
+   "eligible": true,
+   "why": null,
+   "score": 0.28200344196482463,
+   "ro_sum": 0.056396484375
+  },
+  "mapping_old_to_new": {
+   "1": 91,
+   "2": 92,
+   "3": 93,
+   "4": 94,
+   "5": 95,
+   "16": 79
+  },
+  "n_placements": 264,
+  "n_eligible": 36,
+  "top5": [
+   {
+    "phys_for_used": [
+     91,
+     92,
+     93,
+     94,
+     95,
+     79
+    ],
+    "eligible": true,
+    "why": null,
+    "score": 0.28200344196482463,
+    "ro_sum": 0.056396484375
+   },
+   {
+    "phys_for_used": [
+     95,
+     94,
+     93,
+     92,
+     91,
+     79
+    ],
+    "eligible": true,
+    "why": null,
+    "score": 0.2805227868029651,
+    "ro_sum": 0.056396484375
+   },
+   {
+    "phys_for_used": [
+     91,
+     92,
+     93,
+     79,
+     73,
+     94
+    ],
+    "eligible": true,
+    "why": null,
+    "score": 0.27798894027229315,
+    "ro_sum": 0.06591796875
+   },
+   {
+    "phys_for_used": [
+     73,
+     79,
+     93,
+     92,
+     91,
+     94
+    ],
+    "eligible": true,
+    "why": null,
+    "score": 0.2759828374571612,
+    "ro_sum": 0.06591796875
+   },
+   {
+    "phys_for_used": [
+     95,
+     94,
+     93,
+     79,
+     73,
+     92
+    ],
+    "eligible": true,
+    "why": null,
+    "score": 0.2695658749891915,
+    "ro_sum": 0.060302734375
+   }
+  ],
+  "tie": false,
+  "medians": {
+   "t1_us": 250.5238747238668,
+   "t2_us": 146.46220222591398
+  }
+ },
+ "physical_qubits": [
+  79,
+  91,
+  92,
+  93,
+  94,
+  95
+ ],
+ "measure_map": {
+  "c[0]": 94,
+  "c[1]": 95,
+  "c[2]": 92,
+  "c[3]": 79,
+  "c[4]": 91,
+  "c[5]": 93
+ },
+ "bit_order": "get_counts string = c[5]..c[0]; recorded 6-bit int = input xin (bit b = logical b)",
+ "fingerprint": "{\"cz\": {\"79-93\": 0.001046288139912005, \"91-92\": 0.00120591923276972, \"92-93\": 0.0014835803402960257, \"93-94\": 0.0011584454787271492, \"94-95\": 0.0016797621320011336}, \"ro\": {\"79\": 0.0042724609375, \"91\": 0.0103759765625, \"92\": 0.0198974609375, \"93\": 0.00927734375, \"94\": 0.0078125, \"95\": 0.0047607421875}}",
+ "shots": 2048,
+ "order": [
+  {
+   "i": 0,
+   "name": "echo_x00_ddon",
+   "xin": 0,
+   "dd": "on"
+  },
+  {
+   "i": 1,
+   "name": "echo_x00_ddoff",
+   "xin": 0,
+   "dd": "off"
+  },
+  {
+   "i": 2,
+   "name": "echo_x01_ddoff",
+   "xin": 1,
+   "dd": "off"
+  },
+  {
+   "i": 3,
+   "name": "echo_x01_ddon",
+   "xin": 1,
+   "dd": "on"
+  },
+  {
+   "i": 4,
+   "name": "echo_x02_ddon",
+   "xin": 2,
+   "dd": "on"
+  },
+  {
+   "i": 5,
+   "name": "echo_x02_ddoff",
+   "xin": 2,
+   "dd": "off"
+  },
+  {
+   "i": 6,
+   "name": "echo_x03_ddoff",
+   "xin": 3,
+   "dd": "off"
+  },
+  {
+   "i": 7,
+   "name": "echo_x03_ddon",
+   "xin": 3,
+   "dd": "on"
+  },
+  {
+   "i": 8,
+   "name": "echo_x04_ddon",
+   "xin": 4,
+   "dd": "on"
+  },
+  {
+   "i": 9,
+   "name": "echo_x04_ddoff",
+   "xin": 4,
+   "dd": "off"
+  },
+  {
+   "i": 10,
+   "name": "echo_x05_ddoff",
+   "xin": 5,
+   "dd": "off"
+  },
+  {
+   "i": 11,
+   "name": "echo_x05_ddon",
+   "xin": 5,
+   "dd": "on"
+  },
+  {
+   "i": 12,
+   "name": "echo_x06_ddon",
+   "xin": 6,
+   "dd": "on"
+  },
+  {
+   "i": 13,
+   "name": "echo_x06_ddoff",
+   "xin": 6,
+   "dd": "off"
+  },
+  {
+   "i": 14,
+   "name": "echo_x07_ddoff",
+   "xin": 7,
+   "dd": "off"
+  },
+  {
+   "i": 15,
+   "name": "echo_x07_ddon",
+   "xin": 7,
+   "dd": "on"
+  },
+  {
+   "i": 16,
+   "name": "echo_x08_ddon",
+   "xin": 8,
+   "dd": "on"
+  },
+  {
+   "i": 17,
+   "name": "echo_x08_ddoff",
+   "xin": 8,
+   "dd": "off"
+  },
+  {
+   "i": 18,
+   "name": "echo_x09_ddoff",
+   "xin": 9,
+   "dd": "off"
+  },
+  {
+   "i": 19,
+   "name": "echo_x09_ddon",
+   "xin": 9,
+   "dd": "on"
+  },
+  {
+   "i": 20,
+   "name": "echo_x10_ddon",
+   "xin": 10,
+   "dd": "on"
+  },
+  {
+   "i": 21,
+   "name": "echo_x10_ddoff",
+   "xin": 10,
+   "dd": "off"
+  },
+  {
+   "i": 22,
+   "name": "echo_x11_ddoff",
+   "xin": 11,
+   "dd": "off"
+  },
+  {
+   "i": 23,
+   "name": "echo_x11_ddon",
+   "xin": 11,
+   "dd": "on"
+  },
+  {
+   "i": 24,
+   "name": "echo_x12_ddon",
+   "xin": 12,
+   "dd": "on"
+  },
+  {
+   "i": 25,
+   "name": "echo_x12_ddoff",
+   "xin": 12,
+   "dd": "off"
+  },
+  {
+   "i": 26,
+   "name": "echo_x13_ddoff",
+   "xin": 13,
+   "dd": "off"
+  },
+  {
+   "i": 27,
+   "name": "echo_x13_ddon",
+   "xin": 13,
+   "dd": "on"
+  },
+  {
+   "i": 28,
+   "name": "echo_x14_ddon",
+   "xin": 14,
+   "dd": "on"
+  },
+  {
+   "i": 29,
+   "name": "echo_x14_ddoff",
+   "xin": 14,
+   "dd": "off"
+  },
+  {
+   "i": 30,
+   "name": "echo_x15_ddoff",
+   "xin": 15,
+   "dd": "off"
+  },
+  {
+   "i": 31,
+   "name": "echo_x15_ddon",
+   "xin": 15,
+   "dd": "on"
+  },
+  {
+   "i": 32,
+   "name": "echo_x16_ddon",
+   "xin": 16,
+   "dd": "on"
+  },
+  {
+   "i": 33,
+   "name": "echo_x16_ddoff",
+   "xin": 16,
+   "dd": "off"
+  },
+  {
+   "i": 34,
+   "name": "echo_x17_ddoff",
+   "xin": 17,
+   "dd": "off"
+  },
+  {
+   "i": 35,
+   "name": "echo_x17_ddon",
+   "xin": 17,
+   "dd": "on"
+  },
+  {
+   "i": 36,
+   "name": "echo_x18_ddon",
+   "xin": 18,
+   "dd": "on"
+  },
+  {
+   "i": 37,
+   "name": "echo_x18_ddoff",
+   "xin": 18,
+   "dd": "off"
+  },
+  {
+   "i": 38,
+   "name": "echo_x19_ddoff",
+   "xin": 19,
+   "dd": "off"
+  },
+  {
+   "i": 39,
+   "name": "echo_x19_ddon",
+   "xin": 19,
+   "dd": "on"
+  },
+  {
+   "i": 40,
+   "name": "echo_x20_ddon",
+   "xin": 20,
+   "dd": "on"
+  },
+  {
+   "i": 41,
+   "name": "echo_x20_ddoff",
+   "xin": 20,
+   "dd": "off"
+  },
+  {
+   "i": 42,
+   "name": "echo_x32_ddoff",
+   "xin": 32,
+   "dd": "off"
+  },
+  {
+   "i": 43,
+   "name": "echo_x32_ddon",
+   "xin": 32,
+   "dd": "on"
+  },
+  {
+   "i": 44,
+   "name": "echo_x33_ddon",
+   "xin": 33,
+   "dd": "on"
+  },
+  {
+   "i": 45,
+   "name": "echo_x33_ddoff",
+   "xin": 33,
+   "dd": "off"
+  },
+  {
+   "i": 46,
+   "name": "echo_x34_ddoff",
+   "xin": 34,
+   "dd": "off"
+  },
+  {
+   "i": 47,
+   "name": "echo_x34_ddon",
+   "xin": 34,
+   "dd": "on"
+  },
+  {
+   "i": 48,
+   "name": "echo_x35_ddon",
+   "xin": 35,
+   "dd": "on"
+  },
+  {
+   "i": 49,
+   "name": "echo_x35_ddoff",
+   "xin": 35,
+   "dd": "off"
+  },
+  {
+   "i": 50,
+   "name": "echo_x36_ddoff",
+   "xin": 36,
+   "dd": "off"
+  },
+  {
+   "i": 51,
+   "name": "echo_x36_ddon",
+   "xin": 36,
+   "dd": "on"
+  },
+  {
+   "i": 52,
+   "name": "echo_x37_ddon",
+   "xin": 37,
+   "dd": "on"
+  },
+  {
+   "i": 53,
+   "name": "echo_x37_ddoff",
+   "xin": 37,
+   "dd": "off"
+  },
+  {
+   "i": 54,
+   "name": "echo_x38_ddoff",
+   "xin": 38,
+   "dd": "off"
+  },
+  {
+   "i": 55,
+   "name": "echo_x38_ddon",
+   "xin": 38,
+   "dd": "on"
+  },
+  {
+   "i": 56,
+   "name": "echo_x39_ddon",
+   "xin": 39,
+   "dd": "on"
+  },
+  {
+   "i": 57,
+   "name": "echo_x39_ddoff",
+   "xin": 39,
+   "dd": "off"
+  },
+  {
+   "i": 58,
+   "name": "echo_x40_ddoff",
+   "xin": 40,
+   "dd": "off"
+  },
+  {
+   "i": 59,
+   "name": "echo_x40_ddon",
+   "xin": 40,
+   "dd": "on"
+  },
+  {
+   "i": 60,
+   "name": "echo_x41_ddon",
+   "xin": 41,
+   "dd": "on"
+  },
+  {
+   "i": 61,
+   "name": "echo_x41_ddoff",
+   "xin": 41,
+   "dd": "off"
+  },
+  {
+   "i": 62,
+   "name": "echo_x42_ddoff",
+   "xin": 42,
+   "dd": "off"
+  },
+  {
+   "i": 63,
+   "name": "echo_x42_ddon",
+   "xin": 42,
+   "dd": "on"
+  },
+  {
+   "i": 64,
+   "name": "echo_x43_ddon",
+   "xin": 43,
+   "dd": "on"
+  },
+  {
+   "i": 65,
+   "name": "echo_x43_ddoff",
+   "xin": 43,
+   "dd": "off"
+  },
+  {
+   "i": 66,
+   "name": "echo_x44_ddoff",
+   "xin": 44,
+   "dd": "off"
+  },
+  {
+   "i": 67,
+   "name": "echo_x44_ddon",
+   "xin": 44,
+   "dd": "on"
+  },
+  {
+   "i": 68,
+   "name": "echo_x45_ddon",
+   "xin": 45,
+   "dd": "on"
+  },
+  {
+   "i": 69,
+   "name": "echo_x45_ddoff",
+   "xin": 45,
+   "dd": "off"
+  },
+  {
+   "i": 70,
+   "name": "echo_x46_ddoff",
+   "xin": 46,
+   "dd": "off"
+  },
+  {
+   "i": 71,
+   "name": "echo_x46_ddon",
+   "xin": 46,
+   "dd": "on"
+  },
+  {
+   "i": 72,
+   "name": "echo_x47_ddon",
+   "xin": 47,
+   "dd": "on"
+  },
+  {
+   "i": 73,
+   "name": "echo_x47_ddoff",
+   "xin": 47,
+   "dd": "off"
+  },
+  {
+   "i": 74,
+   "name": "echo_x48_ddoff",
+   "xin": 48,
+   "dd": "off"
+  },
+  {
+   "i": 75,
+   "name": "echo_x48_ddon",
+   "xin": 48,
+   "dd": "on"
+  },
+  {
+   "i": 76,
+   "name": "echo_x49_ddon",
+   "xin": 49,
+   "dd": "on"
+  },
+  {
+   "i": 77,
+   "name": "echo_x49_ddoff",
+   "xin": 49,
+   "dd": "off"
+  },
+  {
+   "i": 78,
+   "name": "echo_x50_ddoff",
+   "xin": 50,
+   "dd": "off"
+  },
+  {
+   "i": 79,
+   "name": "echo_x50_ddon",
+   "xin": 50,
+   "dd": "on"
+  },
+  {
+   "i": 80,
+   "name": "echo_x51_ddon",
+   "xin": 51,
+   "dd": "on"
+  },
+  {
+   "i": 81,
+   "name": "echo_x51_ddoff",
+   "xin": 51,
+   "dd": "off"
+  },
+  {
+   "i": 82,
+   "name": "echo_x52_ddoff",
+   "xin": 52,
+   "dd": "off"
+  },
+  {
+   "i": 83,
+   "name": "echo_x52_ddon",
+   "xin": 52,
+   "dd": "on"
+  }
+ ],
+ "circuits_file": {
+  "name": "circuits_84_2026-12-11_205144ET.qpy",
+  "sha256": "1f8980fbd3ba7231b7aa2cbf816bb1e94b906aba7925335dbc4cf95e9239abe8"
+ },
+ "circuit_counts": [
+  {
+   "name": "echo_x00_ddon",
+   "sx": 1920,
+   "delay": 1814,
+   "rz": 1152,
+   "x": 1132,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x00_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 762,
+   "x": 70,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x01_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 71,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x01_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1133,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x02_ddon",
+   "sx": 1920,
+   "delay": 1814,
+   "rz": 1152,
+   "x": 1133,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x02_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 762,
+   "x": 71,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x03_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x03_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x04_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1133,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x04_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 71,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x05_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x05_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x06_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x06_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x07_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x07_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x08_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1133,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x08_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 71,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x09_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x09_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x10_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x10_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x11_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x11_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x12_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x12_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x13_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x13_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x14_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x14_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x15_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 74,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x15_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1136,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x16_ddon",
+   "sx": 1920,
+   "delay": 1814,
+   "rz": 1152,
+   "x": 1133,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x16_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 762,
+   "x": 71,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x17_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x17_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x18_ddon",
+   "sx": 1920,
+   "delay": 1814,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x18_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 762,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x19_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x19_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x20_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x20_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x32_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 71,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x32_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1133,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x33_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x33_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x34_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x34_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x35_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x35_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x36_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x36_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x37_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x37_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x38_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x38_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x39_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1136,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x39_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 74,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x40_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x40_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x41_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x41_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x42_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x42_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x43_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1136,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x43_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 74,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x44_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x44_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x45_ddon",
+   "sx": 1920,
+   "delay": 1814,
+   "rz": 1152,
+   "x": 1136,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x45_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 762,
+   "x": 74,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x46_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 763,
+   "x": 74,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x46_ddon",
+   "sx": 1920,
+   "delay": 1815,
+   "rz": 1152,
+   "x": 1136,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x47_ddon",
+   "sx": 1920,
+   "delay": 1814,
+   "rz": 1152,
+   "x": 1137,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x47_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 762,
+   "x": 75,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x48_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 72,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x48_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1134,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x49_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x49_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x50_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 765,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x50_ddon",
+   "sx": 1920,
+   "delay": 1817,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x51_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1136,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x51_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 74,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x52_ddoff",
+   "sx": 1920,
+   "rz": 1152,
+   "cz": 918,
+   "delay": 764,
+   "x": 73,
+   "measure": 6,
+   "barrier": 2
+  },
+  {
+   "name": "echo_x52_ddon",
+   "sx": 1920,
+   "delay": 1816,
+   "rz": 1152,
+   "x": 1135,
+   "cz": 918,
+   "measure": 6,
+   "barrier": 2
+  }
+ ],
+ "options": {
+  "dynamical_decoupling": false,
+  "twirling_gates": false,
+  "twirling_measure": false,
+  "max_execution_time": 120,
+  "mitigation": "none",
+  "fire_opal": "none"
+ },
+ "model_rerun": "dropped (plan v3; Sterling t1238u)"
+}
